@@ -1,5 +1,7 @@
 # アストラぺ
 
+![アストラペ](../assets/images/database/hires/magic/アストラペ.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![とらぺ](../assets/images/magic/astrape/とらぺ.png){ width="1003" height="1620" }

@@ -1,5 +1,7 @@
 # 雷の息吹
 
+![雷の息吹](../assets/images/database/hires/magic/雷の息吹.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![いぶき](../assets/images/magic/thunder-breath/いぶき.png){ width="1003" height="1620" }

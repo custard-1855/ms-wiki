@@ -1,5 +1,7 @@
 # 嵐の支配者
 
+![嵐の支配者](../assets/images/database/hires/magic/嵐の支配者.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![あらし](../assets/images/magic/storm-ruler/あらし.png){ width="1003" height="1620" }

@@ -1,5 +1,7 @@
 # 火の息
 
+![火の息](../assets/images/database/hires/magic/火の息.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![ひの](../assets/images/magic/fire-breath/ひの.png){ width="1003" height="1620" }

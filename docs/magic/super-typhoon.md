@@ -1,5 +1,7 @@
 # スーパー台風
 
+![スーパー台風](../assets/images/database/hires/magic/スーパー台風.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![すぱたい](../assets/images/magic/super-typhoon/すぱたい.png){ width="1003" height="1620" }

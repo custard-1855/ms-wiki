@@ -1,5 +1,7 @@
 # 反作用
 
+![反作用](../assets/images/database/hires/magic/反作用.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![はんしゃ](../assets/images/magic/reaction/はんしゃ.png){ width="1003" height="1620" }

@@ -1,5 +1,7 @@
 # 戦争気候
 
+![戦争気候](../assets/images/database/hires/magic/戦争気候.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![せんそう](../assets/images/magic/war-climate/せんそう.png){ width="1003" height="1620" }

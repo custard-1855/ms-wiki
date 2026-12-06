@@ -1,5 +1,7 @@
 # 以気御剣
 
+![以気御剣](../assets/images/database/hires/magic/以気御剣.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![いき](../assets/images/magic/flying-swords/いき.png){ width="1032" height="1620" }

@@ -1,5 +1,7 @@
 # 軌道爆撃
 
+![軌道爆撃](../assets/images/database/hires/magic/軌道爆撃.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![きどう](../assets/images/magic/orbital-bombardment/きどう.png){ width="1003" height="1620" }

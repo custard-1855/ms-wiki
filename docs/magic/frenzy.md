@@ -1,5 +1,7 @@
 # フレンジー
 
+![フレンジー](../assets/images/database/hires/magic/フレンジー.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![ふれんじ](../assets/images/magic/frenzy/ふれんじ.png){ width="1046" height="1620" }

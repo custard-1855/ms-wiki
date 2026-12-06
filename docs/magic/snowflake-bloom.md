@@ -1,5 +1,7 @@
 # 雪花開花
 
+![雪花開花](../assets/images/database/hires/magic/雪花開花.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![せか](../assets/images/magic/snowflake-bloom/せか.png){ width="1039" height="1620" }

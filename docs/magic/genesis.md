@@ -1,5 +1,7 @@
 # ジェネシス
 
+![ジェネシス](../assets/images/database/hires/magic/ジェネシス.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![じぇね](../assets/images/magic/genesis/じぇね.png){ width="1003" height="1620" }

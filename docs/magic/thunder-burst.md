@@ -1,5 +1,7 @@
 # 雷炸裂
 
+![雷炸裂](../assets/images/database/hires/magic/雷炸裂.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![さくれつ](../assets/images/magic/thunder-burst/さくれつ.png){ width="1003" height="1620" }

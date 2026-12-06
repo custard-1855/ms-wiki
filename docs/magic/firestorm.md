@@ -1,5 +1,7 @@
 # 炎の嵐
 
+![炎の嵐](../assets/images/database/hires/magic/炎の嵐.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![Screenshot\_20250811-204631](../assets/images/magic/firestorm/screenshot_20250811-204631.png){ width="1037" height="1525" }

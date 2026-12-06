@@ -1,5 +1,7 @@
 # 不死鳥
 
+![不死鳥](../assets/images/database/hires/magic/不死鳥.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![ふぇに](../assets/images/magic/phoenix/ふぇに.png){ width="1003" height="1620" }

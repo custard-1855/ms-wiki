@@ -1,5 +1,7 @@
 # 量子爆発
 
+![量子爆発](../assets/images/database/hires/magic/量子爆発.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![りょうし](../assets/images/magic/quantum-explosion/りょうし.png){ width="1003" height="1620" }

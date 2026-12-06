@@ -1,5 +1,7 @@
 # プラズマ光線
 
+![プラズマ光線](../assets/images/database/hires/magic/プラズマ光線.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![ぷらこ](../assets/images/magic/plasma-ray/ぷらこ.png){ width="1031" height="1620" }

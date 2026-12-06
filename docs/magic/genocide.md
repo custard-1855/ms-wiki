@@ -1,5 +1,7 @@
 # ジェノサイド
 
+![ジェノサイド](../assets/images/database/hires/magic/ジェノサイド.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![じぇの](../assets/images/magic/genocide/じぇの.png){ width="1003" height="1620" }

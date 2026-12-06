@@ -1,5 +1,7 @@
 # 大衝突
 
+![大衝突](../assets/images/database/hires/magic/大衝突.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![Screenshot\_20250811-204811](../assets/images/magic/great-collision/screenshot_20250811-204811.png){ width="1034" height="1565" }

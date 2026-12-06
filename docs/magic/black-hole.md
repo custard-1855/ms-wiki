@@ -1,5 +1,7 @@
 # ブラックホール
 
+![ブラックホール](../assets/images/database/hires/magic/ブラックホール.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![ブラホ](../assets/images/magic/black-hole/ブラホ.png){ width="1003" height="1620" }

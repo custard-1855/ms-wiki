@@ -1,5 +1,7 @@
 # 溶鉱炉
 
+![溶鉱炉](../assets/images/database/hires/magic/溶鉱炉.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![ようこうろ](../assets/images/magic/furnace/ようこうろ.png){ width="1003" height="1620" }

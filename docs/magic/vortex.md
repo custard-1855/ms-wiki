@@ -1,5 +1,7 @@
 # ボルテックス
 
+![ボルテックス](../assets/images/database/hires/magic/ボルテックス.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![ぼる](../assets/images/magic/vortex/ぼる.png){ width="1003" height="1620" }

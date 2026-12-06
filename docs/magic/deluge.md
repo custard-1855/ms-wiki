@@ -1,5 +1,7 @@
 # 大洪水
 
+![大洪水](../assets/images/database/hires/magic/大洪水.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![こうずい](../assets/images/magic/deluge/こうずい.png){ width="1003" height="1620" }

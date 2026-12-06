@@ -1,5 +1,7 @@
 # デーモンの方程式
 
+![デーモンの方程式](../assets/images/database/hires/magic/デーモンの方程式.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![でーもん](../assets/images/magic/demon-equation/でーもん.png){ width="1003" height="1620" }

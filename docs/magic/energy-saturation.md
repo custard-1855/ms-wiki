@@ -1,5 +1,7 @@
 # エネルギー飽和
 
+![エネルギー飽和](../assets/images/database/hires/magic/エネルギー飽和.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![えねほう](../assets/images/magic/energy-saturation/えねほう.png){ width="1003" height="1620" }

@@ -1,5 +1,7 @@
 # 百鬼夜行
 
+![百鬼夜行](../assets/images/database/hires/magic/百鬼夜行.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![ひゃっき](../assets/images/magic/night-parade/ひゃっき.png){ width="1003" height="1620" }

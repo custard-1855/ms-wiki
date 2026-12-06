@@ -1,5 +1,7 @@
 # ヒュペリオン
 
+![ヒュペリオン](../assets/images/database/hires/magic/ヒュペリオン.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![Screenshot\_20250811-204843](../assets/images/magic/hyperion/screenshot_20250811-204843.png){ width="1052" height="1579" }

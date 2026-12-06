@@ -1,5 +1,7 @@
 # ブラスター
 
+![ブラスター](../assets/images/database/hires/magic/ブラスター.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![ぶらす](../assets/images/magic/blaster/ぶらす.png){ width="1003" height="1620" }

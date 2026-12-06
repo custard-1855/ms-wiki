@@ -1,5 +1,7 @@
 # インフェルノ
 
+![インフェルノ](../assets/images/database/hires/magic/インフェルノ.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![いんふぇ](../assets/images/magic/inferno/いんふぇ.png){ width="1003" height="1620" }

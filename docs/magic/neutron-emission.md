@@ -1,5 +1,7 @@
 # 中性子発生
 
+![中性子発生](../assets/images/database/hires/magic/中性子発生.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![ちゅうせい](../assets/images/magic/neutron-emission/ちゅうせい.png){ width="1003" height="1620" }

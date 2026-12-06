@@ -1,5 +1,7 @@
 # 黒死病
 
+![黒死病](../assets/images/database/hires/magic/黒死病.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![Screenshot\_20250811-204438](../assets/images/magic/black-death/screenshot_20250811-204438.png){ width="1023" height="1779" }

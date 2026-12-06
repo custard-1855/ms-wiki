@@ -1,5 +1,7 @@
 # 光弾乱射
 
+![光弾乱射](../assets/images/database/hires/magic/光弾乱射.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![こうだん](../assets/images/magic/light-barrage/こうだん.png){ width="1003" height="1620" }

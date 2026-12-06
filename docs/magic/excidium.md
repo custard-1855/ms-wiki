@@ -1,5 +1,7 @@
 # エクシディウム
 
+![エクシディウム](../assets/images/database/hires/magic/エクシディウム.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![えくし](../assets/images/magic/excidium/えくし.png){ width="1003" height="1620" }

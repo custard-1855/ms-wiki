@@ -1,5 +1,7 @@
 # テラ電流
 
+![テラ電流](../assets/images/database/hires/magic/テラ電流.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![てらでん](../assets/images/magic/tera-current/てらでん.png){ width="1003" height="1620" }

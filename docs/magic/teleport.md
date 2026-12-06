@@ -1,5 +1,7 @@
 # テレポート
 
+![テレポート](../assets/images/database/hires/magic/テレポート.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![Screenshot\_20250811-204742](../assets/images/magic/teleport/screenshot_20250811-204742.png){ width="1044" height="1597" }

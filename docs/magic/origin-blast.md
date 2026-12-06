@@ -1,5 +1,7 @@
 # 原点爆発
 
+![原点爆発](../assets/images/database/hires/magic/原点爆発.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![Screenshot\_20250811-204932](../assets/images/magic/origin-blast/screenshot_20250811-204932.png){ width="1000" height="1608" }

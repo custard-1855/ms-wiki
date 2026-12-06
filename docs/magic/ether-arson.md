@@ -1,5 +1,7 @@
 # エーテル放火
 
+![エーテル放火](../assets/images/database/hires/magic/エーテル放火.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![えーてる](../assets/images/magic/ether-arson/えーてる.png){ width="1003" height="1620" }

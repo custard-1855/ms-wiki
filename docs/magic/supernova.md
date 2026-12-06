@@ -1,5 +1,7 @@
 # 超新星
 
+![超新星](../assets/images/database/hires/magic/超新星.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![ちょう](../assets/images/magic/supernova/ちょう.png){ width="1003" height="1620" }

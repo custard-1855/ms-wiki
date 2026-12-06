@@ -1,5 +1,7 @@
 # 冬の嵐
 
+![冬の嵐](../assets/images/database/hires/magic/冬の嵐.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![ふゆ](../assets/images/magic/winter-storm/ふゆ.png){ width="1003" height="1620" }

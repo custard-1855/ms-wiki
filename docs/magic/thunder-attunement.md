@@ -1,5 +1,7 @@
 # 雷の調律
 
+![雷の調律](../assets/images/database/hires/magic/雷の調律.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![ちょうり](../assets/images/magic/thunder-attunement/ちょうり.png){ width="1003" height="1620" }

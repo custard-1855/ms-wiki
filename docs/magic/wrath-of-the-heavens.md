@@ -1,5 +1,7 @@
 # 蒼天の怒り
 
+![蒼天の怒り](../assets/images/database/hires/magic/蒼天の怒り.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![そうてん](../assets/images/magic/wrath-of-the-heavens/そうてん.png){ width="1003" height="1620" }

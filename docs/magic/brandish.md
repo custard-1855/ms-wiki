@@ -1,5 +1,7 @@
 # ブランディッシュ
 
+![ブランディッシュ](../assets/images/database/hires/magic/ブランディッシュ.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![ぶらん](../assets/images/magic/brandish/ぶらん.png){ width="1029" height="1620" }

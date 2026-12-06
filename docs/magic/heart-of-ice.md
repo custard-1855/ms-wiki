@@ -1,5 +1,7 @@
 # 氷の心臓
 
+![氷の心臓](../assets/images/database/hires/magic/氷の心臓.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![こしん](../assets/images/magic/heart-of-ice/こしん.png){ width="1038" height="1620" }

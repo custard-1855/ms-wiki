@@ -1,5 +1,7 @@
 # マイスナー効果
 
+![マイスナー効果](../assets/images/database/hires/magic/マイスナー効果.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![まいす](../assets/images/magic/meissner-effect/まいす.png){ width="1003" height="1620" }

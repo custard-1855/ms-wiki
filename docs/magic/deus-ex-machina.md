@@ -1,5 +1,7 @@
 # デウス・エクス・マキナ
 
+![デウス・エクス・マキナ](../assets/images/database/hires/magic/デウス・エクス・マキナ.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![Screenshot\_20251123-181118](../assets/images/magic/deus-ex-machina/screenshot_20251123-181118.png){ width="1080" height="2340" }

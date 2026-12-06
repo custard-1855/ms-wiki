@@ -1,5 +1,7 @@
 # デストロイヤー
 
+![デストロイヤー](../assets/images/database/hires/magic/デストロイヤー.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![ですと](../assets/images/magic/destroyer/ですと.png){ width="1003" height="1620" }

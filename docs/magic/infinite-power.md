@@ -1,5 +1,7 @@
 # 無限動力
 
+![無限動力](../assets/images/database/hires/magic/無限動力.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![むげん](../assets/images/magic/infinite-power/むげん.png){ width="1003" height="1620" }

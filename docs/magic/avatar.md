@@ -1,5 +1,7 @@
 # アバター
 
+![アバター](../assets/images/database/hires/magic/アバター.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![あば](../assets/images/magic/avatar/あば.png){ width="1003" height="1620" }

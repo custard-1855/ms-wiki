@@ -1,5 +1,7 @@
 # 花火
 
+![花火](../assets/images/database/hires/magic/花火.png){ width="160" height="160" }
+
 ## 基本情報
 
 ![はなび](../assets/images/magic/fireworks/はなび.png){ width="1003" height="1620" }
