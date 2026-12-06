@@ -1145,3 +1145,16 @@
 [data-md-color-scheme="slate"] .diff-c,
 [data-md-color-scheme="slate"] .diff-d,
 [data-md-color-scheme="slate"] .diff-e { --diff-fg: #eceff1; }
+
+/* AF 一覧の表のアイコン: 四角で、枠の色がレア度 (Normal は灰) */
+.md-typeset img.af-icon {
+  --af-ring: var(--md-default-fg-color--lighter);
+  box-sizing: border-box;
+  border: 2px solid var(--af-ring);
+  border-radius: 0.4rem;
+  display: block;
+}
+.md-typeset img.af-icon.r-rare { --af-ring: var(--rank-yellow-text); }
+.md-typeset img.af-icon.r-epic { --af-ring: var(--rank-red-text); }
+.md-typeset img.af-icon.r-special { --af-ring: var(--rank-blue-text); }
+.md-typeset img.af-icon.r-legend { --af-ring: var(--rank-purple-text); }
