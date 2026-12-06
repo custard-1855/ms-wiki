@@ -98,7 +98,7 @@
 
 | tier | 優先度 | 入手難易度 |
 | --- | --- | --- |
-| <span style="color: #0068b7">**S**</span> | 4 | B |
+| <span class="rank-a">**S**</span> | 4 | B |
 
 | 必要アーティファクト |
 | --- |
@@ -115,7 +115,7 @@
 
 | tier | 優先度 | 入手難易度 |
 | --- | --- | --- |
-| <span style="color: #0068b7">**A**</span> | 3 | B |
+| <span class="rank-a">**A**</span> | 3 | B |
 
 | 必要アーティファクト |
 | --- |
@@ -166,7 +166,7 @@
 
 | tier | 優先度 | 入手難易度 |
 | --- | --- | --- |
-| D | ✕ | <span style="color: #0068b7">**D**</span> |
+| D | ✕ | <span class="rank-a">**D**</span> |
 
 | 必要アーティファクト |
 | --- |
@@ -217,7 +217,7 @@
 
 | tier | 優先度 | 入手難易度 |
 | --- | --- | --- |
-| B | 4 | <span style="color: #0068b7">**D**</span> |
+| B | 4 | <span class="rank-a">**D**</span> |
 
 | 必要アーティファクト |
 | --- |
@@ -236,7 +236,7 @@
 
 | tier | 優先度 | 入手難易度 |
 | --- | --- | --- |
-| D | 1 | <span style="color: #0068b7">**D**</span> |
+| D | 1 | <span class="rank-a">**D**</span> |
 
 | 必要アーティファクト |
 | --- |
@@ -288,7 +288,7 @@
 
 | tier | 優先度 | 入手難易度 |
 | --- | --- | --- |
-| B | 1 | <span style="color: #b33e5c">**E**</span> |
+| B | 1 | <span class="rank-s">**E**</span> |
 
 | 必要アーティファクト |
 | --- |
@@ -458,7 +458,7 @@
 
 | tier | 優先度 | 入手難易度 |
 | --- | --- | --- |
-| <span style="color: #0068b7">**A**</span> | 1 | B |
+| <span class="rank-a">**A**</span> | 1 | B |
 
 | 必要アーティファクト |
 | --- |
@@ -511,7 +511,7 @@
 
 | tier | 優先度 | 入手難易度 |
 | --- | --- | --- |
-| <span style="color: #b33e5c">**S**</span> | 2 | C |
+| <span class="rank-s">**S**</span> | 2 | C |
 
 | 必要アーティファクト |
 | --- |
@@ -528,7 +528,7 @@
 
 | tier | 優先度 | 入手難易度 |
 | --- | --- | --- |
-| <span style="color: #b33e5c">**S**</span> | 1 | B |
+| <span class="rank-s">**S**</span> | 1 | B |
 
 | 必要アーティファクト |
 | --- |
