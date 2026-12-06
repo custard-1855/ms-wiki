@@ -12,6 +12,8 @@ theme:
   name: material
   custom_dir: overrides
   language: ja
+  favicon: assets/images/brand/icon.png
+  logo: assets/images/brand/icon.png
   font:
     text: Noto Sans JP
   palette:

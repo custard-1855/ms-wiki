@@ -921,3 +921,8 @@
     display: none;
   }
 }
+
+/* ヘッダーのロゴ (公式アイコン)。角丸はストアの表示に合わせる */
+.md-header__button.md-logo img {
+  border-radius: 22%;
+}
