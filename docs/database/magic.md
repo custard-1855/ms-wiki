@@ -126,7 +126,7 @@ wiki内記事へのご意見・ご要望はdiscordにて受付中です。
 | ![1000006408](../assets/images/database/magic/1000006408.png){ width="30" height="35" } | 博士 | D | 最大レベル+3 |
 | ![1000006409](../assets/images/database/magic/1000006409.png){ width="30" height="35" } | 血魔法 | E | 攻撃力増幅+10%、毎秒体力回復率-0.25% |
 | ![1000006410](../assets/images/database/magic/1000006410.png){ width="30" height="35" } | アドレナリン | <span class="rank-s">**S**</span> | 攻撃力&クリティカル率&移動速度+5% |
-| ![1000006411](../assets/images/database/magic/1000006411.png){ width="30" height="35" } | ジャガーノート | <span style="color: #a111cc">**A**</span> | 攻撃力+10%、受けるダメージ-15% |
+| ![1000006411](../assets/images/database/magic/1000006411.png){ width="30" height="35" } | ジャガーノート | <span class="rank-a">**A**</span> | 攻撃力+10%、受けるダメージ-15% |
 | ![1000006412](../assets/images/database/magic/1000006412.png){ width="30" height="35" } | プリースト | C | すべての敵の最大HP-3%、毎秒体力回復率+0.3% |
 | ![1000006413](../assets/images/database/magic/1000006413.png){ width="30" height="35" } | エルドリッチ | D | エリートモンスターの最大HP-10% |
 | ![1000006414](../assets/images/database/magic/1000006414.png){ width="30" height="35" } | ノーブレス | <span class="rank-s">**S**</span> | 近くに通常宝箱を1つ作成する |

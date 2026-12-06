@@ -10,6 +10,7 @@ Magic Survival (マジックサバイバル) の非公式攻略wiki。@wiki か�
 | パス | 内容 |
 | --- | --- |
 | `docs/` | ページの Markdown (これが正) |
+| `DESIGN.md` | 見た目 (色・表・画像) の決定記録。変えるときは先に読む |
 | `mkdocs.yml` | サイトの設定とサイドバー (`nav`) |
 | `overrides/` | Material のテンプレートの上書き (ヘッダーの Discord アイコン、Search Console の確認タグ) |
 | `hooks/` | MkDocs のフック (各ページの meta description を本文から作る) |
