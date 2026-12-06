@@ -13,8 +13,14 @@
 /* 元 wiki の origin.css の配色を Material の CSS 変数に移したもの */
 
 :root {
-  --ms-link: #4caf50;
-  --ms-link-hover: #43a047;
+  --ms-link: #00695c;
+  --ms-link-hover: #004d40;
+  --ms-link-hover-bg: rgba(0, 105, 92, 0.1);
+}
+[data-md-color-scheme="slate"] {
+  --ms-link: #4db6ac;
+  --ms-link-hover: #80cbc4;
+  --ms-link-hover-bg: rgba(77, 182, 172, 0.15);
 }
 
 [data-md-color-scheme="default"] {
@@ -54,7 +60,7 @@
 }
 [data-md-color-accent="custom"] {
   --md-accent-fg-color: var(--ms-link-hover);
-  --md-accent-fg-color--transparent: rgba(67, 160, 71, 0.1);
+  --md-accent-fg-color--transparent: var(--ms-link-hover-bg);
 }
 
 ::selection {
@@ -82,20 +88,20 @@
    tier (S A B C D E) と、AF のレア度 (レジェンド スペシャル エピック レア) は、同じ色の並びを使う。
    高い方から: 紫 > 青 > 赤 > 黄 > 白 > 黒 */
 :root {
-  --rank-purple: #6d3fb2;
+  --rank-purple: #86377f;
   --rank-blue: #2b62c8;
   --rank-red: #c0392b;
   --rank-yellow: #e3b100;
   --rank-white: #e6e6e6;
   --rank-black: #2e2e2e;
   /* 文字の色 (背景が明るい/暗いときに読める濃さ) */
-  --rank-purple-text: #6d3fb2;
+  --rank-purple-text: #86377f;
   --rank-blue-text: #1f5bc4;
   --rank-red-text: #c0392b;
   --rank-yellow-text: #8a6700;
 }
 [data-md-color-scheme="slate"] {
-  --rank-purple-text: #bba0f2;
+  --rank-purple-text: #e6a8e1;
   --rank-blue-text: #86b4ff;
   --rank-red-text: #ff8f84;
   --rank-yellow-text: #f0c94a;
