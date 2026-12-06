@@ -18,7 +18,7 @@
 | --- |
 | <span class="af-chip"><a href="../../artifacts/demon-sword/"><img src="../../assets/images/database/artifacts/af/魔剣.png" width="48" height="48" alt=""><span class="rarity-legend">魔剣</span></a></span><span class="af-chip"><span class="af-in"><img src="../../assets/images/database/artifacts/af/インプ.png" width="48" height="48" alt=""><span class="rarity-epic">インプ</span></span></span><span class="af-chip"><a href="../../artifacts/watchers-eye/"><img src="../../assets/images/database/artifacts/af/注視者の目.png" width="48" height="48" alt=""><span class="rarity-epic">注視者の目</span></a></span><span class="af-chip"><a href="../../artifacts/mana-crystal/"><img src="../../assets/images/database/artifacts/af/魔晶石.png" width="48" height="48" alt=""><span class="rarity-epic">魔晶石</span></a></span> |
 | 効果 |
-| HPが25％以下になった敵を即死させる。 |
+| 魔剣の即時処理発動基準が25%に増加する。 |
 
 - 素材が結構重い、ただ現環境だと魔剣は輝くため再評価。硬い敵をより早く倒せるようになる。
 - 黒魔術師やアイアンメイデンの死体爆発を使うときは持ってて損はない、作れるかはわからないが。
@@ -309,7 +309,7 @@
 | --- |
 | <span class="af-chip"><a href="../../artifacts/spear-of-longinus/"><img src="../../assets/images/database/artifacts/af/ロンギヌスの槍.png" width="48" height="48" alt=""><span class="rarity-special">ロンギヌスの槍</span></a></span><span class="af-chip"><span class="af-in"><img src="../../assets/images/database/artifacts/af/スターライト.png" width="48" height="48" alt=""><span class="rarity-epic">スターライト</span></span></span><span class="af-chip"><span class="af-in"><img src="../../assets/images/database/artifacts/af/聖杯.png" width="48" height="48" alt=""><span class="rarity-rare">聖杯</span></span></span><span class="af-chip"><a href="../../artifacts/cross/"><img src="../../assets/images/database/artifacts/af/十字架.png" width="48" height="48" alt=""><span class="rarity-rare">十字架</span></a></span> |
 | 効果 |
-| ロンギヌスの窓による雷が1つに統合され、強化される。 |
+| ロンギヌスの槍による雷が1つに統合され、強化される。 |
 
 - ぶっちゃけクールタイムが減らないからそんなに感、気絶できるのはちょいえらい。
 - 遺物箱の中身がサイボーグ、ネクロノミコン、ロンギヌスだったら窓とって目指してもいい。
@@ -358,7 +358,7 @@
 | --- |
 | <span class="af-chip"><a href="../../artifacts/treasure-map/"><img src="../../assets/images/database/artifacts/af/宝の地図.png" width="48" height="48" alt=""><span class="rarity-special">宝の地図</span></a></span><span class="af-chip"><a href="../../artifacts/key-ring/"><img src="../../assets/images/database/artifacts/af/鍵束.png" width="48" height="48" alt=""><span class="rarity-epic">鍵束</span></a></span><span class="af-chip"><a href="../../artifacts/mimic/"><img src="../../assets/images/database/artifacts/af/ミミック.png" width="48" height="48" alt=""><span class="rarity-rare">ミミック</span></a></span><span class="af-chip"><a href="../../artifacts/spell-backpack/"><img src="../../assets/images/database/artifacts/af/呪文のリュック.png" width="48" height="48" alt=""><span>呪文のリュック</span></a></span> |
 | 効果 |
-| ランダムな地点に通常宝箱を2つ生成する。 |
+| ランダムな地点に宝箱を2つ生成する。 |
 
 - 宝箱生成は嬉しい、しかも二つも。だけどせめて近くに出してほしい。
 - アーティファクト要求が地味に高い、まぁ仕方なし。
@@ -444,7 +444,7 @@
 | --- |
 | <span class="af-chip"><a href="../../artifacts/plasma/"><img src="../../assets/images/database/artifacts/af/プラズマ.png" width="48" height="48" alt=""><span class="rarity-special">プラズマ</span></a></span><span class="af-chip"><a href="../../artifacts/cyborg/"><img src="../../assets/images/database/artifacts/af/サイボーグ.png" width="48" height="48" alt=""><span class="rarity-special">サイボーグ</span></a></span><span class="af-chip"><a href="../../artifacts/gear/"><img src="../../assets/images/database/artifacts/af/歯車.png" width="48" height="48" alt=""><span class="rarity-rare">歯車</span></a></span> |
 | 効果 |
-| プラズマ、サイボーグのデメリットが消滅する。 |
+| プラズマとサイボーグのデバフが解除される。 |
 
 - まごうことなきカス、ヒーファク殺し、どこ見とんねん。
 - なぜかサイボーグのデメリットを取ることができない。ほんとになんでなん？
@@ -479,7 +479,7 @@
 | --- |
 | <span class="af-chip"><a href="../../artifacts/geometry/"><img src="../../assets/images/database/artifacts/af/幾何学.png" width="48" height="48" alt=""><span class="rarity-special">幾何学</span></a></span><span class="af-chip"><a href="../../artifacts/owl/"><img src="../../assets/images/database/artifacts/af/フクロウ.png" width="48" height="48" alt=""><span class="rarity-rare">フクロウ</span></a></span><span class="af-chip"><a href="../../artifacts/graduation-cap/"><img src="../../assets/images/database/artifacts/af/学士帽.png" width="48" height="48" alt=""><span class="rarity-rare">学士帽</span></a></span><span class="af-chip"><a href="../../artifacts/ancient-grimoire/"><img src="../../assets/images/database/artifacts/af/魔法の古書.png" width="48" height="48" alt=""><span>魔法の古書</span></a></span> |
 | 効果 |
-| 成長強化魔法のレベル上限+10。　マナ獲得量+25% |
+| 最大レベル以降に適用される追加レベルの上限が10増加する。　マナ獲得量+25% |
 
 - こいつはすごいですよ！最大レベルまでの必要経験値がめちゃくちゃ増えるのでマナシールドやマーリンのマントをフルで使うのが困難になります！ジーニアス！！
 - 評価の低い幾何学を全然救えてないうえ学士帽を取らされます！幾何学を救ってくれ！
