@@ -1,6 +1,6 @@
 # 霜柱
 
-![Frost Nova.n](../assets/images/magic/frost-nova/frost-nova.n.png){ width="475" height="456" }
+![霜柱](../assets/images/database/hires/magic/霜柱.png){ width="160" height="160" }
 
 ### 基本情報
 

@@ -1,6 +1,6 @@
 # 精霊
 
-![Spirit.n](../assets/images/magic/spirit/spirit.n.png){ width="475" height="456" }
+![精霊](../assets/images/database/hires/magic/精霊.png){ width="160" height="160" }
 
 ### 基本情報
 

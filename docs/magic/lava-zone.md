@@ -1,6 +1,6 @@
 # 溶岩地帯
 
-![Lava Zone.n](../assets/images/magic/lava-zone/lava-zone.n.png){ width="475" height="456" }
+![熔岩地帯](../assets/images/database/hires/magic/熔岩地帯.png){ width="160" height="160" }
 
 ### 基本情報
 

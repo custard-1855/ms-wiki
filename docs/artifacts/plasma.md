@@ -1,5 +1,7 @@
 # プラズマ
 
+![プラズマ](../assets/images/database/hires/af/プラズマ.png){ width="160" height="160" }
+
 ## 評価…E
 
 ゴミ

@@ -1,6 +1,6 @@
 # 電気ショック
 
-![Electric Shock.n](../assets/images/magic/electric-shock/electric-shock.n.png){ width="475" height="456" }
+![電気ショック](../assets/images/database/hires/magic/電気ショック.png){ width="160" height="160" }
 
 ### 基本情報
 

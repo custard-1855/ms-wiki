@@ -1,6 +1,6 @@
 # 焼却
 
-![Incineration.n](../assets/images/magic/incineration/incineration.n.png){ width="475" height="456" }
+![焼却](../assets/images/database/hires/magic/焼却.png){ width="160" height="160" }
 
 ### 基本情報
 

@@ -1,6 +1,6 @@
 # 隕石落下
 
-![Meteor.n](../assets/images/magic/meteor/meteor.n.png){ width="475" height="456" }
+![隕石落下](../assets/images/database/hires/magic/隕石落下.png){ width="160" height="160" }
 
 ### 基本情報
 

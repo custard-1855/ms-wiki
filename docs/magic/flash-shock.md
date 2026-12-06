@@ -1,6 +1,6 @@
 # 閃光ショック
 
-![Flash Shock.n](../assets/images/magic/flash-shock/flash-shock.n.png){ width="475" height="456" }
+![閃光ショック](../assets/images/database/hires/magic/閃光ショック.png){ width="160" height="160" }
 
 ### 基本情報
 

@@ -1,5 +1,7 @@
 # ステンドグラス
 
+![ステンドグラス](../assets/images/database/hires/af/ステンドグラス.png){ width="160" height="160" }
+
 評価…A
 
 ルーン効果を長くするのはめちゃ偉い。

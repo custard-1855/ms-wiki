@@ -1,6 +1,6 @@
 # 魔法陣
 
-![Magic Circle.n](../assets/images/magic/magic-circle/magic-circle.n.png){ width="475" height="456" }
+![魔法陣](../assets/images/database/hires/magic/魔法陣.png){ width="160" height="160" }
 
 ### 基本情報
 

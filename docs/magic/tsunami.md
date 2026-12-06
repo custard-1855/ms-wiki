@@ -1,6 +1,6 @@
 # 津波
 
-![Tsunami.n](../assets/images/magic/tsunami/tsunami.n.png){ width="475" height="456" }
+![津波](../assets/images/database/hires/magic/津波.png){ width="160" height="160" }
 
 ### 基本情報
 

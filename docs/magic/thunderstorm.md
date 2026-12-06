@@ -1,6 +1,6 @@
 # 落雷
 
-![Thunderstorm.n](../assets/images/magic/thunderstorm/thunderstorm.n.png){ width="475" height="456" }
+![落雷](../assets/images/database/hires/magic/落雷.png){ width="160" height="160" }
 
 ### 基本情報
 

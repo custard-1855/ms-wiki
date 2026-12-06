@@ -1,5 +1,7 @@
 # ウイルス
 
+![ウイルス](../assets/images/database/hires/af/ウイルス.png){ width="160" height="160" }
+
 ## 評価…C
 
 敵のHPを減少させること自体は良い効果だが、エリートモンスター限定なのがよろしくない。

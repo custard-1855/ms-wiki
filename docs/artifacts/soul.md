@@ -1,5 +1,7 @@
 # 霊魂
 
+![霊魂](../assets/images/database/hires/af/霊魂.png){ width="160" height="160" }
+
 ## 評価…S
 
 敵を通り抜けられるようになります。
