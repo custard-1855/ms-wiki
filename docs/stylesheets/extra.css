@@ -914,3 +914,10 @@
     transition: none;
   }
 }
+
+/* スマホ幅 (76.25em 未満) では編集ボタン (鉛筆アイコン) を出さない。PC では残す */
+@media screen and (max-width: 76.24em) {
+  .md-content__button[rel="edit"] {
+    display: none;
+  }
+}
