@@ -1,8 +1,11 @@
-// 表の列ヘッダのクリックで並べ替える。tier 列は色付きバッジにし、S→× の順で並べ替える。
+// 表の列ヘッダのクリックで並べ替える (tier・優先度・シナジーの列だけ)。tier 列は色付きバッジにし、S→× の順で並べ替える。
 
 const TIERS = ["S", "A", "B", "C", "D", "E", "×"];
 // 「A」「A(S)」(ゲーム終盤での評価を括弧で書く) の形。全角の括弧・× の異体字も受け付ける
 const TIER_RE = /^([SABCDE×xX✕])\s*(?:[(（]\s*([SABCDE×xX✕])\s*[)）])?$/;
+
+// 並べ替えてよい列の見出し (tier を含む見出しは別に判定する)。画像・名前・効果などは並べ替えない
+const SORTABLE_HEADERS = ["優先度", "シナジー"];
 
 function tierRank(letter) {
   return TIERS.indexOf(/[xX✕]/.test(letter) ? "×" : letter);
@@ -79,12 +82,16 @@ document$.subscribe(() => {
       decorateTraitColumn(table, traitCol);
       continue;
     }
+    let sortable = false;
     [...head.cells].forEach((th, col) => {
-      if (/tier/i.test(th.textContent)) {
+      const isTier = /tier/i.test(th.textContent);
+      if (isTier) {
         th.dataset.sortMethod = "tier";
         decorateTierColumn(table, col);
       }
+      if (isTier || SORTABLE_HEADERS.includes(th.textContent.trim())) sortable = true;
+      else th.dataset.sortMethod = "none"; // 許可した列以外は並べ替えない
     });
-    new Tablesort(table);
+    if (sortable) new Tablesort(table);
   }
 });
