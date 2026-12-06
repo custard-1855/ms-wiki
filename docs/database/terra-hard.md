@@ -2,7 +2,7 @@
 
 [テラ](terra.md) >テラ(ハード)
 
-**<span style="color: #F54738">注意！非公式用語を多用しているページです！分からない用語があれば[用語集](glossary.md)までどうぞ！</span>**
+**<span class="em">注意！非公式用語を多用しているページです！分からない用語があれば[用語集](glossary.md)までどうぞ！</span>**
 
 ![テラハード](../assets/images/database/terra-hard/テラハード.png){ width="720" height="1612" }
 

@@ -1064,3 +1064,84 @@
     margin-left: 1em;
   }
 }
+
+/* 強調: 橙のマーカー (文字の下半分に色を引く)。文字色は変えない */
+.em {
+  --em-mark: rgba(245, 158, 11, .38);
+  background: linear-gradient(transparent 55%, var(--em-mark) 55%);
+}
+[data-md-color-scheme="slate"] .em { --em-mark: rgba(247, 163, 100, .30); }
+
+/* シナジー評価の「必要アーティファクト」: AF のアイコンと名前のカプセル (pill) */
+.af-chip {
+  --af-ring: var(--md-default-fg-color--lighter);
+  position: relative;
+  margin: 0.15rem 0.1rem;
+  vertical-align: middle;
+}
+.af-chip:has(.rarity-legend) { --af-ring: var(--rank-purple-text); }
+.af-chip:has(.rarity-special) { --af-ring: var(--rank-blue-text); }
+.af-chip:has(.rarity-epic) { --af-ring: var(--rank-red-text); }
+.af-chip:has(.rarity-rare) { --af-ring: var(--rank-yellow-text); }
+.af-chip a { color: inherit; text-decoration: none; }
+.af-chip img { display: block; }
+
+.af-chip { display: inline-block; }
+.af-chip > * {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0 0.7rem 0 0;
+  white-space: nowrap;
+  border: 2px solid var(--af-ring);
+  border-radius: 999px;
+  font-size: 0.72rem;
+  line-height: 1.2;
+}
+.af-chip img {
+  /* pill の枠線 (2px) の真上に重ねる。左で二重にならず、内側には円の輪郭だけが残る */
+  width: calc(2rem + 4px);
+  height: calc(2rem + 4px);
+  flex: none;
+  aspect-ratio: 1;
+  box-sizing: border-box;
+  border: 2px solid var(--af-ring);
+  border-radius: 50%;
+  margin: -2px 0 -2px -2px;
+}
+
+/* 融合魔法の表で、強化される魔法 (強化主体) の派生。強調 (.em) とは別。太字の橙 */
+.main-magic, .main-magic a {
+  color: #b45309;
+  font-weight: 700;
+}
+[data-md-color-scheme="slate"] .main-magic,
+[data-md-color-scheme="slate"] .main-magic a { color: #f7a364; }
+
+/* シナジー評価の入手難易度のバッジ。濃いほど難しい。tier の色 (紫・青・赤…) とは別の灰青 */
+.diff {
+  --diff-base: #546e7a;
+  --diff-lv: 100%;
+  --diff-fg: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 1.7em;
+  height: 1.7em;
+  border-radius: 0.3em;
+  background: color-mix(in srgb, var(--diff-base) var(--diff-lv), transparent);
+  color: var(--diff-fg);
+  font-weight: 700;
+  line-height: 1;
+}
+[data-md-color-scheme="slate"] .diff { --diff-base: #90a4ae; --diff-fg: #10202a; }
+.diff-s { --diff-lv: 100%; }
+.diff-a { --diff-lv: 82%; }
+.diff-b { --diff-lv: 64%; }
+.diff-c { --diff-lv: 46%; --diff-fg: #1f2d33; }
+.diff-d { --diff-lv: 30%; --diff-fg: #1f2d33; }
+.diff-e { --diff-lv: 16%; --diff-fg: #1f2d33; }
+[data-md-color-scheme="slate"] .diff-c,
+[data-md-color-scheme="slate"] .diff-d,
+[data-md-color-scheme="slate"] .diff-e { --diff-fg: #eceff1; }

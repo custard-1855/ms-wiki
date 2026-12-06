@@ -16,9 +16,9 @@
 | --- |
 | 回転速度が3倍まで徐々に速くなっては、<br>元の速度に戻ることを繰り返す。<br>融合魔法:[ボルテックス](vortex.md)の習得に必要。 |
 | 鬼火 |
-| 衛星が2重の円状に生成される。<br>数2倍、回転速度+33%、サイズ<span style="color: #F54738">-33%</span><br>融合魔法:[百鬼夜行](night-parade.md)、[雷の調律](thunder-attunement.md)の習得に必要。 |
+| 衛星が2重の円状に生成される。<br>数2倍、回転速度+33%、サイズ<span class="em">-33%</span><br>融合魔法:[百鬼夜行](night-parade.md)、[雷の調律](thunder-attunement.md)の習得に必要。 |
 | 核融合 |
-| 衛星が1つに統合され、0.3秒間隔でダメージを与える。<br>合成前の衛星の数がnなら、ダメージ&サイズn倍<br>回転速度-<span style="color: #F54738">50%</span><br>融合魔法:[中性子発生](neutron-emission.md)、[プラズマ光線](plasma-ray.md)、[ヒペリオン](hyperion-old.md)の習得に必要。 |
+| 衛星が1つに統合され、0.3秒間隔でダメージを与える。<br>合成前の衛星の数がnなら、ダメージ&サイズn倍<br>回転速度-<span class="em">50%</span><br>融合魔法:[中性子発生](neutron-emission.md)、[プラズマ光線](plasma-ray.md)、[ヒペリオン](hyperion-old.md)の習得に必要。 |
 
 ### 使い方
 

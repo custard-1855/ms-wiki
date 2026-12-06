@@ -1,6 +1,6 @@
 # 魔法(紹介&tier)
 
-**<span style="color: #F54738">大体の疑問は[よくある質問](../guide/faq.md)で解決しますよ！</span>**
+**<span class="em">大体の疑問は[よくある質問](../guide/faq.md)で解決しますよ！</span>**
 
 解決しなければこっちまで > [初心者向け情報まとめ](../guide/beginners.md)
 
@@ -188,11 +188,11 @@ wiki内記事へのご意見・ご要望はdiscordにて受付中です。
 
 - **Lv.7**の魔法を**2つ**融合し[^1]、より強力な魔法を習得します。
 - キャラクタのレベルが25/50/75になった時、融合可能数が1増えます。
-  - そのため、通常は融合魔法を**<span style="color: red">3回</span>**習得できます。
+  - そのため、通常は融合魔法を**<span class="em">3回</span>**習得できます。
     - 一部の融合魔法やAFによって融合可能回数を増加させることもできます。
 - レベルアップ時、上部のボタンから行えます.
   - ただし、**最大レベル到達後は実行不可**です。
-- **<span style="color: red">基本的に、通常の攻撃魔法に比べて格段に強力です。</span>**
+- **<span class="em">基本的に、通常の攻撃魔法に比べて格段に強力です。</span>**
 
 **融合する魔法の扱い**
 
@@ -245,72 +245,73 @@ wiki内記事へのご意見・ご要望はdiscordにて受付中です。
 - 評価にはatomonによる独断と偏見が多分に含まれます。
 - ゲーム終盤で評価が変わる場合は<span class="rank-a">**A**</span>(<span class="rank-s">**S**</span>)という風に、ゲーム終盤での評価を()の中に表記しています。
 - ×はEより下、最悪、ゴミという意味です。
+- 素材魔法のうち、強化される魔法 (強化主体) の派生は、太字の橙で示しています。
 
-| 融合魔法 | tier | 素材魔法[^2] | 対応アーティファクト/究極強化 |
+| 融合魔法 | tier | 素材魔法 | 対応アーティファクト/究極強化 |
 | --- | --- | --- | --- |
-| [蒼天の怒り](../magic/wrath-of-the-heavens.md) | E | <span style="color: #F54738">[落雷](../magic/thunderstorm.md)/雷爆発</span>　[隕石落下](../magic/meteor.md)/流星群 | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ミョルニル</span> |
-| [以気御剣](../magic/flying-swords.md) | E | <span style="color: #F54738">[精霊](../magic/spirit.md)/魔力の刃</span>　[電気ショック](../magic/electric-shock.md)/連鎖する雷 | 蛍、<span class="rarity-rare">手裏剣</span>、<span class="rarity-epic">ワンド</span>、<span class="rarity-epic">エーテルの矢</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
-| [光弾乱射](../magic/light-barrage.md) | E | <span style="color: #F54738">[エネルギー弾](../magic/energy-bolt.md)/荷電粒子</span>　[精霊](../magic/spirit.md)/使い魔 | <span class="rarity-rare">魔法工学モジュール</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">機械の腕</span>、<span class="rarity-epic">鏡</span> |
-| [テラ電流](../magic/tera-current.md) | D | <span style="color: #F54738">[怪光線](../magic/arcane-ray.md)/電磁波放射</span>　[電気ショック](../magic/electric-shock.md)/超伝導 | 水晶プリズム、<span class="rarity-epic">異界の触手</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
-| [戦争気候](../magic/war-climate.md) | E | <span style="color: #F54738">[隕石落下](../magic/meteor.md)/流星群</span>　[吹雪](../magic/blizzard.md)/流れ星 | <span class="rarity-rare">天体カレンダー</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">次元の扉</span>、<span class="rarity-epic">燭台</span> |
-| [デーモンの方程式](../magic/demon-equation.md) | E | <span style="color: #F54738">[火炎球](../magic/fireball.md)/大爆発</span>　[エネルギー弾](../magic/energy-bolt.md)/フレア | たいまつ、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">フェニックスの弓</span>、<span class="rarity-epic">燭台</span> |
-| [フレンジー](../magic/frenzy.md) | E | <span style="color: #F54738">[閃光ショック](../magic/flash-shock.md)/悪魔の爪</span>　[魔力弾](../magic/magic-bolt.md)/乱射 | <span class="rarity-epic">雷</span>、<span class="rarity-epic">ゲイ・ボルグ</span>、<span class="rarity-epic">キメラ</span> |
-| [百鬼夜行](../magic/night-parade.md) | D | <span style="color: #F54738">[火炎球](../magic/fireball.md)/星座</span>　[衛星](../magic/satellite.md)/鬼火 | たいまつ、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">フェニックスの弓</span>、<span class="rarity-epic">燭台</span> |
-| [反作用](../magic/reaction.md) | E | <span style="color: #F54738">[エネルギー弾](../magic/energy-bolt.md)/スパーク</span>　[シールド](../magic/shield.md)/破壊場 | <span class="rarity-rare">魔法工学モジュール</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">機械の腕</span>、<span class="rarity-epic">鏡</span> |
-| [ボルテックス](../magic/vortex.md) | E | <span style="color: #F54738">[つむじ風](../magic/cyclone.md)/ボイド</span>　[衛星](../magic/satellite.md)/反重力 | <span class="rarity-rare">トーテム</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">芭蕉扇</span> |
-| [火の息](../magic/fire-breath.md) | D | <span style="color: #F54738">[焼却](../magic/incineration.md)/ケルベロスの炎</span>　[怪光線](../magic/arcane-ray.md)/反射 | たいまつ、<span class="rarity-rare">サラマンダー</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">龍の息吹</span> |
-| [エーテル放火](../magic/ether-arson.md) | E | <span style="color: #F54738">[吹雪](../magic/blizzard.md)/火災</span>　[焼却](../magic/incineration.md)/火炎強打 | 雪だるま、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">雪花の冠</span> |
-| [軌道爆撃](../magic/orbital-bombardment.md) | E | <span style="color: #F54738">[落雷](../magic/thunderstorm.md)/審判</span>　[吹雪](../magic/blizzard.md)/流れ星 | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ミョルニル</span> |
-| [中性子発生](../magic/neutron-emission.md) | E | <span style="color: #F54738">[つむじ風](../magic/cyclone.md)/電気球体</span>　[衛星](../magic/satellite.md)/核融合 | <span class="rarity-rare">トーテム</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">芭蕉扇</span> |
-| [冬の嵐](../magic/winter-storm.md) | D | <span style="color: #F54738">[吹雪](../magic/blizzard.md)/極寒期</span>　[火炎球](../magic/fireball.md)/毒ガス | 雪だるま、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">雪花の冠</span> |
-| [プラズマ光線](../magic/plasma-ray.md) | E | <span style="color: #F54738">[怪光線](../magic/arcane-ray.md)/破壊光線</span>　[衛星](../magic/satellite.md)/核融合 | 水晶プリズム、<span class="rarity-epic">異界の触手</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
-| [雷炸裂](../magic/thunder-burst.md) | E | <span style="color: #F54738">[落雷](../magic/thunderstorm.md)/晴天の霹靂</span>　[電気ショック](../magic/electric-shock.md)/連鎖する雷 | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ミョルニル</span> |
-| [量子爆発](../magic/quantum-explosion.md) | E | <span style="color: #F54738">[シールド](../magic/shield.md)/破壊場</span>　パッシブ魔法/魔力発散 |  |
-| [インフェルノ](../magic/inferno.md) | D | <span style="color: #F54738">[焼却](../magic/incineration.md)/火炎強打</span>　[溶岩地帯](../magic/lava-zone.md)/融解 | たいまつ、<span class="rarity-rare">サラマンダー</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">龍の息吹</span> |
-| [雷の調律](../magic/thunder-attunement.md) | × | <span style="color: #F54738">[感電地帯](../magic/electric-zone.md)/電荷放出</span>　[衛星](../magic/satellite.md)/鬼火 | <span class="rarity-rare">バッテリー</span>、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ロボット</span> |
-| [溶鉱炉](../magic/furnace.md) | E | <span style="color: #F54738">[溶岩地帯](../magic/lava-zone.md)/マグマ噴出</span>　[隕石落下](../magic/meteor.md)/火山爆発 | <span class="rarity-rare">サラマンダー</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">硫黄</span>、<span class="rarity-epic">キメラ</span> |
-| [電流暴走](../magic/power-surge.md) | E | <span style="color: #F54738">[電気ショック](../magic/electric-shock.md)/連鎖する雷</span>　[精霊](../magic/spirit.md)/使い魔 | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ケーブル</span> |
-| [大洪水](../magic/deluge.md) | E | <span style="color: #F54738">[津波](../magic/tsunami.md)/セイレーンの歌</span>　[つむじ風](../magic/cyclone.md)/気象異変 | <span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">萬波息笛</span>、<span class="rarity-epic">キメラ</span> |
-| [雪花開花](../magic/snowflake-bloom.md) | E | <span style="color: #F54738">[霜柱](../magic/frost-nova.md)/氷河期</span>　[津波](../magic/tsunami.md)/極点 | 雪だるま,<span class="rarity-epic">ムーンクリスタル</span>,<span class="rarity-epic">気象調節器</span> |
-| [嵐の支配者](../magic/storm-ruler.md) | E | <span style="color: #F54738">[つむじ風](../magic/cyclone.md)/気象異変</span>　[魔力弾](../magic/magic-bolt.md)/乱射 | <span class="rarity-rare">トーテム</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">芭蕉扇</span> |
-| [オーバーマインド](../magic/overmind.md)[^3] | × | <span style="color: #F54738">[魔法陣](../magic/magic-circle.md)/大魔法陣</span>　強化魔法:知能 |  |
-| [無限動力](../magic/infinite-power.md)[^4] | <span class="rank-s">**S**</span> | <span style="color: #F54738">[魔法陣](../magic/magic-circle.md)/魔力開放</span>　強化魔法:知能 | <span class="rarity-rare">古木の杖</span> |
-| [創造の扉](../magic/door-of-creation.md)[^5] | × | <span style="color: #F54738">[魔法陣](../magic/magic-circle.md)/物質錬成</span>　強化魔法:知能 |  |
-| [原点爆発](../magic/origin-blast.md) | E | <span style="color: #F54738">[エネルギー弾](../magic/energy-bolt.md)/フレア</span>　[火炎球](../magic/fireball.md)/星座 | <span class="rarity-rare">魔法工学モジュール</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">機械の腕</span>、<span class="rarity-epic">鏡</span> |
-| [プリズム乱射](../magic/prism-barrage.md) | E | <span style="color: #F54738">[怪光線](../magic/arcane-ray.md)/反射</span>　[魔力弾](../magic/magic-bolt.md)/乱射 | 水晶プリズム、<span class="rarity-epic">異界の触手</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
-| [大亀裂](../magic/great-rift.md) | E | <span style="color: #F54738">[霜柱](../magic/frost-nova.md)/地震</span>　[隕石落下](../magic/meteor.md)/火山爆発 | 雪だるま,<span class="rarity-epic">ムーンクリスタル</span>,<span class="rarity-epic">気象調節器</span> |
-| [ヒュペリオン](../magic/hyperion.md) | C | <span style="color: #F54738">[衛星](../magic/satellite.md)/核融合</span>　[隕石落下](../magic/meteor.md)/小惑星 | ガラス玉、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">コアエネルギー</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">丸のこ</span>、<span class="rarity-epic">鏡</span> |
+| [蒼天の怒り](../magic/wrath-of-the-heavens.md) | E | <span class="main-magic">[落雷](../magic/thunderstorm.md)/雷爆発</span>　[隕石落下](../magic/meteor.md)/流星群 | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ミョルニル</span> |
+| [以気御剣](../magic/flying-swords.md) | E | <span class="main-magic">[精霊](../magic/spirit.md)/魔力の刃</span>　[電気ショック](../magic/electric-shock.md)/連鎖する雷 | 蛍、<span class="rarity-rare">手裏剣</span>、<span class="rarity-epic">ワンド</span>、<span class="rarity-epic">エーテルの矢</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
+| [光弾乱射](../magic/light-barrage.md) | E | <span class="main-magic">[エネルギー弾](../magic/energy-bolt.md)/荷電粒子</span>　[精霊](../magic/spirit.md)/使い魔 | <span class="rarity-rare">魔法工学モジュール</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">機械の腕</span>、<span class="rarity-epic">鏡</span> |
+| [テラ電流](../magic/tera-current.md) | D | <span class="main-magic">[怪光線](../magic/arcane-ray.md)/電磁波放射</span>　[電気ショック](../magic/electric-shock.md)/超伝導 | 水晶プリズム、<span class="rarity-epic">異界の触手</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
+| [戦争気候](../magic/war-climate.md) | E | <span class="main-magic">[隕石落下](../magic/meteor.md)/流星群</span>　[吹雪](../magic/blizzard.md)/流れ星 | <span class="rarity-rare">天体カレンダー</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">次元の扉</span>、<span class="rarity-epic">燭台</span> |
+| [デーモンの方程式](../magic/demon-equation.md) | E | <span class="main-magic">[火炎球](../magic/fireball.md)/大爆発</span>　[エネルギー弾](../magic/energy-bolt.md)/フレア | たいまつ、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">フェニックスの弓</span>、<span class="rarity-epic">燭台</span> |
+| [フレンジー](../magic/frenzy.md) | E | <span class="main-magic">[閃光ショック](../magic/flash-shock.md)/悪魔の爪</span>　[魔力弾](../magic/magic-bolt.md)/乱射 | <span class="rarity-epic">雷</span>、<span class="rarity-epic">ゲイ・ボルグ</span>、<span class="rarity-epic">キメラ</span> |
+| [百鬼夜行](../magic/night-parade.md) | D | <span class="main-magic">[火炎球](../magic/fireball.md)/星座</span>　[衛星](../magic/satellite.md)/鬼火 | たいまつ、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">フェニックスの弓</span>、<span class="rarity-epic">燭台</span> |
+| [反作用](../magic/reaction.md) | E | <span class="main-magic">[エネルギー弾](../magic/energy-bolt.md)/スパーク</span>　[シールド](../magic/shield.md)/破壊場 | <span class="rarity-rare">魔法工学モジュール</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">機械の腕</span>、<span class="rarity-epic">鏡</span> |
+| [ボルテックス](../magic/vortex.md) | E | <span class="main-magic">[つむじ風](../magic/cyclone.md)/ボイド</span>　[衛星](../magic/satellite.md)/反重力 | <span class="rarity-rare">トーテム</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">芭蕉扇</span> |
+| [火の息](../magic/fire-breath.md) | D | <span class="main-magic">[焼却](../magic/incineration.md)/ケルベロスの炎</span>　[怪光線](../magic/arcane-ray.md)/反射 | たいまつ、<span class="rarity-rare">サラマンダー</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">龍の息吹</span> |
+| [エーテル放火](../magic/ether-arson.md) | E | <span class="main-magic">[吹雪](../magic/blizzard.md)/火災</span>　[焼却](../magic/incineration.md)/火炎強打 | 雪だるま、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">雪花の冠</span> |
+| [軌道爆撃](../magic/orbital-bombardment.md) | E | <span class="main-magic">[落雷](../magic/thunderstorm.md)/審判</span>　[吹雪](../magic/blizzard.md)/流れ星 | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ミョルニル</span> |
+| [中性子発生](../magic/neutron-emission.md) | E | <span class="main-magic">[つむじ風](../magic/cyclone.md)/電気球体</span>　[衛星](../magic/satellite.md)/核融合 | <span class="rarity-rare">トーテム</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">芭蕉扇</span> |
+| [冬の嵐](../magic/winter-storm.md) | D | <span class="main-magic">[吹雪](../magic/blizzard.md)/極寒期</span>　[火炎球](../magic/fireball.md)/毒ガス | 雪だるま、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">雪花の冠</span> |
+| [プラズマ光線](../magic/plasma-ray.md) | E | <span class="main-magic">[怪光線](../magic/arcane-ray.md)/破壊光線</span>　[衛星](../magic/satellite.md)/核融合 | 水晶プリズム、<span class="rarity-epic">異界の触手</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
+| [雷炸裂](../magic/thunder-burst.md) | E | <span class="main-magic">[落雷](../magic/thunderstorm.md)/晴天の霹靂</span>　[電気ショック](../magic/electric-shock.md)/連鎖する雷 | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ミョルニル</span> |
+| [量子爆発](../magic/quantum-explosion.md) | E | <span class="main-magic">[シールド](../magic/shield.md)/破壊場</span>　パッシブ魔法/魔力発散 |  |
+| [インフェルノ](../magic/inferno.md) | D | <span class="main-magic">[焼却](../magic/incineration.md)/火炎強打</span>　[溶岩地帯](../magic/lava-zone.md)/融解 | たいまつ、<span class="rarity-rare">サラマンダー</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">龍の息吹</span> |
+| [雷の調律](../magic/thunder-attunement.md) | × | <span class="main-magic">[感電地帯](../magic/electric-zone.md)/電荷放出</span>　[衛星](../magic/satellite.md)/鬼火 | <span class="rarity-rare">バッテリー</span>、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ロボット</span> |
+| [溶鉱炉](../magic/furnace.md) | E | <span class="main-magic">[溶岩地帯](../magic/lava-zone.md)/マグマ噴出</span>　[隕石落下](../magic/meteor.md)/火山爆発 | <span class="rarity-rare">サラマンダー</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">硫黄</span>、<span class="rarity-epic">キメラ</span> |
+| [電流暴走](../magic/power-surge.md) | E | <span class="main-magic">[電気ショック](../magic/electric-shock.md)/連鎖する雷</span>　[精霊](../magic/spirit.md)/使い魔 | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ケーブル</span> |
+| [大洪水](../magic/deluge.md) | E | <span class="main-magic">[津波](../magic/tsunami.md)/セイレーンの歌</span>　[つむじ風](../magic/cyclone.md)/気象異変 | <span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">萬波息笛</span>、<span class="rarity-epic">キメラ</span> |
+| [雪花開花](../magic/snowflake-bloom.md) | E | <span class="main-magic">[霜柱](../magic/frost-nova.md)/氷河期</span>　[津波](../magic/tsunami.md)/極点 | 雪だるま,<span class="rarity-epic">ムーンクリスタル</span>,<span class="rarity-epic">気象調節器</span> |
+| [嵐の支配者](../magic/storm-ruler.md) | E | <span class="main-magic">[つむじ風](../magic/cyclone.md)/気象異変</span>　[魔力弾](../magic/magic-bolt.md)/乱射 | <span class="rarity-rare">トーテム</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">芭蕉扇</span> |
+| [オーバーマインド](../magic/overmind.md)[^3] | × | <span class="main-magic">[魔法陣](../magic/magic-circle.md)/大魔法陣</span>　強化魔法:知能 |  |
+| [無限動力](../magic/infinite-power.md)[^4] | <span class="rank-s">**S**</span> | <span class="main-magic">[魔法陣](../magic/magic-circle.md)/魔力開放</span>　強化魔法:知能 | <span class="rarity-rare">古木の杖</span> |
+| [創造の扉](../magic/door-of-creation.md)[^5] | × | <span class="main-magic">[魔法陣](../magic/magic-circle.md)/物質錬成</span>　強化魔法:知能 |  |
+| [原点爆発](../magic/origin-blast.md) | E | <span class="main-magic">[エネルギー弾](../magic/energy-bolt.md)/フレア</span>　[火炎球](../magic/fireball.md)/星座 | <span class="rarity-rare">魔法工学モジュール</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">機械の腕</span>、<span class="rarity-epic">鏡</span> |
+| [プリズム乱射](../magic/prism-barrage.md) | E | <span class="main-magic">[怪光線](../magic/arcane-ray.md)/反射</span>　[魔力弾](../magic/magic-bolt.md)/乱射 | 水晶プリズム、<span class="rarity-epic">異界の触手</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
+| [大亀裂](../magic/great-rift.md) | E | <span class="main-magic">[霜柱](../magic/frost-nova.md)/地震</span>　[隕石落下](../magic/meteor.md)/火山爆発 | 雪だるま,<span class="rarity-epic">ムーンクリスタル</span>,<span class="rarity-epic">気象調節器</span> |
+| [ヒュペリオン](../magic/hyperion.md) | C | <span class="main-magic">[衛星](../magic/satellite.md)/核融合</span>　[隕石落下](../magic/meteor.md)/小惑星 | ガラス玉、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">コアエネルギー</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">丸のこ</span>、<span class="rarity-epic">鏡</span> |
 | [アバター](../magic/avatar.md) | E | [魔力弾](../magic/magic-bolt.md)/ドッペルゲンガー　[精霊](../magic/spirit.md)/魔力ミサイル | <span class="rarity-rare">魔術の弾丸</span>、<span class="rarity-rare">手裏剣</span>、<span class="rarity-epic">エーテルの矢</span>、<span class="rarity-epic">魔弾の射手</span> |
-| [雷の心臓](../magic/heart-of-thunder.md) | E | <span style="color: #F54738">[電気ショック](../magic/electric-shock.md)/連続稲妻</span>　[エネルギー弾](../magic/energy-bolt.md)/荷電粒子 | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ケーブル</span> |
-| [大衝突](../magic/great-collision.md) | B | <span style="color: #F54738">[隕石落下](../magic/meteor.md)/小惑星</span>　[吹雪](../magic/blizzard.md)/流れ星 | <span class="rarity-rare">天体カレンダー</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">次元の扉</span>、<span class="rarity-epic">燭台</span> |
-| [氷の心臓](../magic/heart-of-ice.md) | E | <span style="color: #F54738">[感電地帯](../magic/electric-zone.md)/火のオーラ</span>　[霜柱](../magic/frost-nova.md)/氷河期 | <span class="rarity-rare">バッテリー</span>、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ロボット</span> |
-| [マイスナー効果](../magic/meissner-effect.md) | D | <span style="color: #F54738">[感電地帯](../magic/electric-zone.md)/EMP</span>　[電気ショック](../magic/electric-shock.md)/超電導 | <span class="rarity-rare">バッテリー</span>、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ロボット</span> |
-| [エネルギー飽和](../magic/energy-saturation.md) | B | <span style="color: #F54738">[怪光線](../magic/arcane-ray.md)/破壊光線</span>　[閃光ショック](../magic/flash-shock.md)/ラグナロク | 水晶プリズム、<span class="rarity-epic">異界の触手</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
-| [スーパー台風](../magic/super-typhoon.md) | D | <span style="color: #F54738">[つむじ風](../magic/cyclone.md)/気象異変</span>　[感電地帯](../magic/electric-zone.md)/火のオーラ | <span class="rarity-rare">トーテム</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">芭蕉扇</span> |
-| [テレポート](../magic/teleport.md) | E | <span style="color: #F54738">[幽体化](../magic/cloaking.md)/空間歪曲</span>　パッシブ魔法/集中 |  |
-| [炎の嵐](../magic/firestorm.md) | B | <span style="color: #F54738">[隕石落下](../magic/meteor.md)/火山爆発</span>　[焼却](../magic/incineration.md)/ケルベロスの炎 | <span class="rarity-rare">天体カレンダー</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">次元の扉</span>、<span class="rarity-epic">燭台</span> |
-| [花火](../magic/fireworks.md) | <span class="rank-a">**A**</span>[^6] | <span style="color: #F54738">[魔力弾](../magic/magic-bolt.md)/爆竹</span>　[エネルギー弾](../magic/energy-bolt.md)/フレア | <span class="rarity-rare">魔術の弾丸</span>、<span class="rarity-rare">手裏剣</span>、<span class="rarity-epic">エーテルの矢</span>、<span class="rarity-epic">魔弾の射手</span> |
-| [魔力の槍](../magic/spear-of-magic.md) | E | <span style="color: #F54738">[精霊](../magic/spirit.md)/魔法ミサイル</span>　[閃光ショック](../magic/flash-shock.md)/殲滅 | 蛍、<span class="rarity-rare">手裏剣</span>、<span class="rarity-epic">ワンド</span>、<span class="rarity-epic">エーテルの矢</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
-| [ゲート](../magic/gate.md) | <span class="rank-a">**A**</span> | <span style="color: #F54738">[閃光ショック](../magic/flash-shock.md)/ラグナロク</span>　[精霊](../magic/spirit.md)/魔法ミサイル | <span class="rarity-epic">雷</span>、<span class="rarity-epic">ゲイ・ボルグ</span>、<span class="rarity-epic">キメラ</span> |
-| [磁場](../magic/magnetic-field.md) | D | <span style="color: #F54738">[衛星](../magic/satellite.md)/反重力</span>　[感電地帯](../magic/electric-zone.md)/電荷放出 | ガラス玉、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">コアエネルギー</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">丸のこ</span>、<span class="rarity-epic">鏡</span> |
-| [黒死病](../magic/black-death.md) | D | <span style="color: #F54738">[火炎球](../magic/fireball.md)/毒ガス</span>　[魔力弾](../magic/magic-bolt.md)/乱射 | たいまつ、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">フェニックスの弓</span>、<span class="rarity-epic">燭台</span> |
-| [雷の息吹](../magic/thunder-breath.md) | D | <span style="color: #F54738">[電気ショック](../magic/electric-shock.md)/超電導</span>　[焼却](../magic/incineration.md)/火炎強打 | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ケーブル</span> |
-| [不死鳥](../magic/phoenix.md) | B | <span style="color: #F54738">[津波](../magic/tsunami.md)/大噴火</span>　[吹雪](../magic/blizzard.md)/火災 | <span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">萬波息笛</span>、<span class="rarity-epic">キメラ</span> |
-| [ブランディッシュ](../magic/brandish.md) | B | <span style="color: #F54738">[閃光ショック](../magic/flash-shock.md)/殲滅</span>　[精霊](../magic/spirit.md)/魔力の刃 | <span class="rarity-epic">雷</span>、<span class="rarity-epic">ゲイ・ボルグ</span>、<span class="rarity-epic">キメラ</span> |
-| [ブラックホール](../magic/black-hole.md) | C | <span style="color: #F54738">[つむじ風](../magic/cyclone.md)/ボイド</span>　[衛星](../magic/satellite.md)/核融合 | <span class="rarity-rare">トーテム</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">芭蕉扇</span> |
-| [ジェネシス](../magic/genesis.md) | D | <span style="color: #F54738">[吹雪](../magic/blizzard.md)/流れ星</span>　[火炎球](../magic/fireball.md)/星座 | 雪だるま、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">雪花の冠</span> |
-| [アストラぺ](../magic/astrape.md) | C | <span style="color: #F54738">[落雷](../magic/thunderstorm.md)/審判</span>　[隕石落下](../magic/meteor.md)/小惑星 | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ミョルニル</span> |
-| [超新星](../magic/supernova.md) | E | <span style="color: #F54738">[精霊](../magic/spirit.md)/使い魔</span>　[エネルギー弾](../magic/energy-bolt.md)/フレア | 蛍、<span class="rarity-rare">手裏剣</span>、<span class="rarity-epic">ワンド</span>、<span class="rarity-epic">エーテルの矢</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
-| [ブラスター](../magic/blaster.md) | C | <span style="color: #F54738">[魔力弾](../magic/magic-bolt.md)/魔力の矢</span>　[閃光ショック](../magic/flash-shock.md)/殲滅 | <span class="rarity-rare">魔術の弾丸</span>、<span class="rarity-rare">手裏剣</span>、<span class="rarity-epic">エーテルの矢</span>、<span class="rarity-epic">魔弾の射手</span> |
-| [ヘルファイア](../magic/hellfire.md) | <span class="rank-s">**S**</span> | <span style="color: #F54738">[焼却](../magic/incineration.md)/放火魔</span>　[吹雪](../magic/blizzard.md)/火災 | たいまつ、<span class="rarity-rare">サラマンダー</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">龍の息吹</span> |
-| [太陽の時代](../magic/age-of-the-sun.md) | E | <span style="color: #F54738">[溶岩地帯](../magic/lava-zone.md)/噴火口</span>　[衛星](../magic/satellite.md)/核融合 | <span class="rarity-rare">サラマンダー</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">硫黄</span>、<span class="rarity-epic">キメラ</span> |
-| [デストロイヤー](../magic/destroyer.md) | × | <span style="color: #F54738">[感電地帯](../magic/electric-zone.md)/電荷放出</span>　[シールド](../magic/shield.md)/破壊場 | <span class="rarity-rare">バッテリー</span>、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ロボット</span> |
-| [ジェノサイド](../magic/genocide.md) | E | <span style="color: #F54738">[怪光線](../magic/arcane-ray.md)/破壊光線</span>　[精霊](../magic/spirit.md)/使い魔 | 水晶プリズム、<span class="rarity-epic">異界の触手</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
-| [エクシディウム](../magic/excidium.md) | D | <span style="color: #F54738">[閃光ショック](../magic/flash-shock.md)/殲滅</span>　[アルマゲドン](../magic/armageddon.md)/携挙 | <span class="rarity-epic">雷</span>、<span class="rarity-epic">ゲイ・ボルグ</span>、<span class="rarity-epic">キメラ</span> |
-| [デウス・エクス・マキナ](../magic/deus-ex-machina.md)[^7] | B[^8] | <span style="color: #F54738">オーバーマインド</span>　3番目の融合としてのみ使用可能 |  |
-| グレイシウム | E | <span style="color: #F54738">[津波](../magic/tsunami.md)/極点</span>　[霜柱](../magic/frost-nova.md)/氷河期 | <span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">萬波息笛</span>、<span class="rarity-epic">キメラ</span> |
-| ソウルブレード | D | <span style="color: #F54738">[衛星](../magic/satellite.md)/鬼火</span>　[精霊](../magic/spirit.md)/魔力の刃 | ガラス玉、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">コアエネルギー</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">丸のこ</span>、<span class="rarity-epic">鏡</span> |
-| ディスチャージ | <span class="rank-a">**A**</span> | <span style="color: #F54738">[電気ショック](../magic/electric-shock.md)/高出力</span>　[落雷](../magic/thunderstorm.md)/雷爆発 | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ケーブル</span> |
+| [雷の心臓](../magic/heart-of-thunder.md) | E | <span class="main-magic">[電気ショック](../magic/electric-shock.md)/連続稲妻</span>　[エネルギー弾](../magic/energy-bolt.md)/荷電粒子 | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ケーブル</span> |
+| [大衝突](../magic/great-collision.md) | B | <span class="main-magic">[隕石落下](../magic/meteor.md)/小惑星</span>　[吹雪](../magic/blizzard.md)/流れ星 | <span class="rarity-rare">天体カレンダー</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">次元の扉</span>、<span class="rarity-epic">燭台</span> |
+| [氷の心臓](../magic/heart-of-ice.md) | E | <span class="main-magic">[感電地帯](../magic/electric-zone.md)/火のオーラ</span>　[霜柱](../magic/frost-nova.md)/氷河期 | <span class="rarity-rare">バッテリー</span>、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ロボット</span> |
+| [マイスナー効果](../magic/meissner-effect.md) | D | <span class="main-magic">[感電地帯](../magic/electric-zone.md)/EMP</span>　[電気ショック](../magic/electric-shock.md)/超電導 | <span class="rarity-rare">バッテリー</span>、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ロボット</span> |
+| [エネルギー飽和](../magic/energy-saturation.md) | B | <span class="main-magic">[怪光線](../magic/arcane-ray.md)/破壊光線</span>　[閃光ショック](../magic/flash-shock.md)/ラグナロク | 水晶プリズム、<span class="rarity-epic">異界の触手</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
+| [スーパー台風](../magic/super-typhoon.md) | D | <span class="main-magic">[つむじ風](../magic/cyclone.md)/気象異変</span>　[感電地帯](../magic/electric-zone.md)/火のオーラ | <span class="rarity-rare">トーテム</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">芭蕉扇</span> |
+| [テレポート](../magic/teleport.md) | E | <span class="main-magic">[幽体化](../magic/cloaking.md)/空間歪曲</span>　パッシブ魔法/集中 |  |
+| [炎の嵐](../magic/firestorm.md) | B | <span class="main-magic">[隕石落下](../magic/meteor.md)/火山爆発</span>　[焼却](../magic/incineration.md)/ケルベロスの炎 | <span class="rarity-rare">天体カレンダー</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">次元の扉</span>、<span class="rarity-epic">燭台</span> |
+| [花火](../magic/fireworks.md) | <span class="rank-a">**A**</span>[^6] | <span class="main-magic">[魔力弾](../magic/magic-bolt.md)/爆竹</span>　[エネルギー弾](../magic/energy-bolt.md)/フレア | <span class="rarity-rare">魔術の弾丸</span>、<span class="rarity-rare">手裏剣</span>、<span class="rarity-epic">エーテルの矢</span>、<span class="rarity-epic">魔弾の射手</span> |
+| [魔力の槍](../magic/spear-of-magic.md) | E | <span class="main-magic">[精霊](../magic/spirit.md)/魔法ミサイル</span>　[閃光ショック](../magic/flash-shock.md)/殲滅 | 蛍、<span class="rarity-rare">手裏剣</span>、<span class="rarity-epic">ワンド</span>、<span class="rarity-epic">エーテルの矢</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
+| [ゲート](../magic/gate.md) | <span class="rank-a">**A**</span> | <span class="main-magic">[閃光ショック](../magic/flash-shock.md)/ラグナロク</span>　[精霊](../magic/spirit.md)/魔法ミサイル | <span class="rarity-epic">雷</span>、<span class="rarity-epic">ゲイ・ボルグ</span>、<span class="rarity-epic">キメラ</span> |
+| [磁場](../magic/magnetic-field.md) | D | <span class="main-magic">[衛星](../magic/satellite.md)/反重力</span>　[感電地帯](../magic/electric-zone.md)/電荷放出 | ガラス玉、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">コアエネルギー</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">丸のこ</span>、<span class="rarity-epic">鏡</span> |
+| [黒死病](../magic/black-death.md) | D | <span class="main-magic">[火炎球](../magic/fireball.md)/毒ガス</span>　[魔力弾](../magic/magic-bolt.md)/乱射 | たいまつ、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">フェニックスの弓</span>、<span class="rarity-epic">燭台</span> |
+| [雷の息吹](../magic/thunder-breath.md) | D | <span class="main-magic">[電気ショック](../magic/electric-shock.md)/超電導</span>　[焼却](../magic/incineration.md)/火炎強打 | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ケーブル</span> |
+| [不死鳥](../magic/phoenix.md) | B | <span class="main-magic">[津波](../magic/tsunami.md)/大噴火</span>　[吹雪](../magic/blizzard.md)/火災 | <span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">萬波息笛</span>、<span class="rarity-epic">キメラ</span> |
+| [ブランディッシュ](../magic/brandish.md) | B | <span class="main-magic">[閃光ショック](../magic/flash-shock.md)/殲滅</span>　[精霊](../magic/spirit.md)/魔力の刃 | <span class="rarity-epic">雷</span>、<span class="rarity-epic">ゲイ・ボルグ</span>、<span class="rarity-epic">キメラ</span> |
+| [ブラックホール](../magic/black-hole.md) | C | <span class="main-magic">[つむじ風](../magic/cyclone.md)/ボイド</span>　[衛星](../magic/satellite.md)/核融合 | <span class="rarity-rare">トーテム</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">芭蕉扇</span> |
+| [ジェネシス](../magic/genesis.md) | D | <span class="main-magic">[吹雪](../magic/blizzard.md)/流れ星</span>　[火炎球](../magic/fireball.md)/星座 | 雪だるま、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">雪花の冠</span> |
+| [アストラぺ](../magic/astrape.md) | C | <span class="main-magic">[落雷](../magic/thunderstorm.md)/審判</span>　[隕石落下](../magic/meteor.md)/小惑星 | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ミョルニル</span> |
+| [超新星](../magic/supernova.md) | E | <span class="main-magic">[精霊](../magic/spirit.md)/使い魔</span>　[エネルギー弾](../magic/energy-bolt.md)/フレア | 蛍、<span class="rarity-rare">手裏剣</span>、<span class="rarity-epic">ワンド</span>、<span class="rarity-epic">エーテルの矢</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
+| [ブラスター](../magic/blaster.md) | C | <span class="main-magic">[魔力弾](../magic/magic-bolt.md)/魔力の矢</span>　[閃光ショック](../magic/flash-shock.md)/殲滅 | <span class="rarity-rare">魔術の弾丸</span>、<span class="rarity-rare">手裏剣</span>、<span class="rarity-epic">エーテルの矢</span>、<span class="rarity-epic">魔弾の射手</span> |
+| [ヘルファイア](../magic/hellfire.md) | <span class="rank-s">**S**</span> | <span class="main-magic">[焼却](../magic/incineration.md)/放火魔</span>　[吹雪](../magic/blizzard.md)/火災 | たいまつ、<span class="rarity-rare">サラマンダー</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">龍の息吹</span> |
+| [太陽の時代](../magic/age-of-the-sun.md) | E | <span class="main-magic">[溶岩地帯](../magic/lava-zone.md)/噴火口</span>　[衛星](../magic/satellite.md)/核融合 | <span class="rarity-rare">サラマンダー</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">硫黄</span>、<span class="rarity-epic">キメラ</span> |
+| [デストロイヤー](../magic/destroyer.md) | × | <span class="main-magic">[感電地帯](../magic/electric-zone.md)/電荷放出</span>　[シールド](../magic/shield.md)/破壊場 | <span class="rarity-rare">バッテリー</span>、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ロボット</span> |
+| [ジェノサイド](../magic/genocide.md) | E | <span class="main-magic">[怪光線](../magic/arcane-ray.md)/破壊光線</span>　[精霊](../magic/spirit.md)/使い魔 | 水晶プリズム、<span class="rarity-epic">異界の触手</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
+| [エクシディウム](../magic/excidium.md) | D | <span class="main-magic">[閃光ショック](../magic/flash-shock.md)/殲滅</span>　[アルマゲドン](../magic/armageddon.md)/携挙 | <span class="rarity-epic">雷</span>、<span class="rarity-epic">ゲイ・ボルグ</span>、<span class="rarity-epic">キメラ</span> |
+| [デウス・エクス・マキナ](../magic/deus-ex-machina.md)[^7] | B[^8] | <span class="main-magic">オーバーマインド</span>　3番目の融合としてのみ使用可能 |  |
+| グレイシウム | E | <span class="main-magic">[津波](../magic/tsunami.md)/極点</span>　[霜柱](../magic/frost-nova.md)/氷河期 | <span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">萬波息笛</span>、<span class="rarity-epic">キメラ</span> |
+| ソウルブレード | D | <span class="main-magic">[衛星](../magic/satellite.md)/鬼火</span>　[精霊](../magic/spirit.md)/魔力の刃 | ガラス玉、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">コアエネルギー</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">丸のこ</span>、<span class="rarity-epic">鏡</span> |
+| ディスチャージ | <span class="rank-a">**A**</span> | <span class="main-magic">[電気ショック](../magic/electric-shock.md)/高出力</span>　[落雷](../magic/thunderstorm.md)/雷爆発 | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ケーブル</span> |
 | [ストームブリンガー](../magic/stormbringer.md) | D | 蒼天の怒り | 落雷の個数が20%増加し、同時に6個ずつ生成される。落雷ダメージ3倍増加 |
 | [オーラブレード](../magic/aura-blade.md) | C | 以気御剣 | 各精霊投射体は、8%の確率でダメージが5倍、サイズが4倍に増加する。精霊ダメージ1.5倍増加 |
 | グラウンドゼロ | E | 戦争気候 | 隕石落下の最終サイズとヒットボックスサイズが大幅に増加する。隕石落下の乱数クールタイム除去。隕石落下ダメージ9倍増加 |
@@ -340,121 +341,65 @@ wiki内記事へのご意見・ご要望はdiscordにて受付中です。
 
 |  | 融合魔法 | tier | 素材魔法[^1] | 対応アーティファクト/究極強化 |
 | --- | --- | --- | --- | --- |
-|  | [蒼天の怒り](../magic/wrath-of-the-heavens.md) | E | <span style="color: #F54738">[落雷](../magic/thunderstorm.md)/雷爆発</span> | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ミョルニル</span> |
-|  | [蒼天の怒り](../magic/wrath-of-the-heavens.md) | E | [隕石落下](../magic/meteor.md)/流星群 | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ミョルニル</span> |
-|  | [以気御剣](../magic/flying-swords.md) | E | <span style="color: #F54738">[精霊](../magic/spirit.md)/魔力の刃</span> | 蛍、<span class="rarity-rare">手裏剣</span>、<span class="rarity-epic">ワンド</span>、<span class="rarity-epic">エーテルの矢</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
-|  | [以気御剣](../magic/flying-swords.md) | E | [電気ショック](../magic/electric-shock.md)/連鎖する雷 | 蛍、<span class="rarity-rare">手裏剣</span>、<span class="rarity-epic">ワンド</span>、<span class="rarity-epic">エーテルの矢</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
-|  | [光弾乱射](../magic/light-barrage.md) | E | <span style="color: #F54738">[エネルギー弾](../magic/energy-bolt.md)/荷電粒子</span> | <span class="rarity-rare">魔法工学モジュール</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">機械の腕</span>、<span class="rarity-epic">鏡</span> |
-|  | [光弾乱射](../magic/light-barrage.md) | E | [精霊](../magic/spirit.md)/使い魔 | <span class="rarity-rare">魔法工学モジュール</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">機械の腕</span>、<span class="rarity-epic">鏡</span> |
-|  | [テラ電流](../magic/tera-current.md) | E | <span style="color: #F54738">[怪光線](../magic/arcane-ray.md)/電磁波放射</span> | 水晶プリズム、<span class="rarity-epic">異界の触手</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
-|  | [テラ電流](../magic/tera-current.md) | E | [電気ショック](../magic/electric-shock.md)/超伝導 | 水晶プリズム、<span class="rarity-epic">異界の触手</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
-|  | [戦争気候](../magic/war-climate.md) | E | <span style="color: #F54738">[隕石落下](../magic/meteor.md)/流星群</span> | <span class="rarity-rare">天体カレンダー</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">次元の扉</span>、<span class="rarity-epic">燭台</span> |
-|  | [戦争気候](../magic/war-climate.md) | E | [吹雪](../magic/blizzard.md)/流れ星 | <span class="rarity-rare">天体カレンダー</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">次元の扉</span>、<span class="rarity-epic">燭台</span> |
-|  | [デーモンの方程式](../magic/demon-equation.md) | E | <span style="color: #F54738">[火炎球](../magic/fireball.md)/大爆発</span> | たいまつ、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">フェニックスの弓</span>、<span class="rarity-epic">燭台</span> |
-|  | [デーモンの方程式](../magic/demon-equation.md) | E | [エネルギー弾](../magic/energy-bolt.md)/フレア | たいまつ、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">フェニックスの弓</span>、<span class="rarity-epic">燭台</span> |
-|  | [フレンジー](../magic/frenzy.md) | E | <span style="color: #F54738">[閃光ショック](../magic/flash-shock.md)/悪魔の爪</span> | <span class="rarity-epic">雷</span>、<span class="rarity-epic">ゲイ・ボルグ</span>、<span class="rarity-epic">キメラ</span> |
-|  | [フレンジー](../magic/frenzy.md) | E | [魔力弾](../magic/magic-bolt.md)/乱射 | <span class="rarity-epic">雷</span>、<span class="rarity-epic">ゲイ・ボルグ</span>、<span class="rarity-epic">キメラ</span> |
-|  | [百鬼夜行](../magic/night-parade.md) | E | <span style="color: #F54738">[火炎球](../magic/fireball.md)/星座</span> | たいまつ、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">フェニックスの弓</span>、<span class="rarity-epic">燭台</span> |
-|  | [百鬼夜行](../magic/night-parade.md) | E | [衛星](../magic/satellite.md)/鬼火 | たいまつ、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">フェニックスの弓</span>、<span class="rarity-epic">燭台</span> |
-|  | [反作用](../magic/reaction.md) | B | <span style="color: #F54738">[エネルギー弾](../magic/energy-bolt.md)/スパーク</span> | <span class="rarity-rare">魔法工学モジュール</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">機械の腕</span>、<span class="rarity-epic">鏡</span> |
-|  | [反作用](../magic/reaction.md) | B | [シールド](../magic/shield.md)/破壊場 | <span class="rarity-rare">魔法工学モジュール</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">機械の腕</span>、<span class="rarity-epic">鏡</span> |
-|  | [ボルテックス](../magic/vortex.md) | E | <span style="color: #F54738">[つむじ風](../magic/cyclone.md)/ボイド</span> | <span class="rarity-rare">トーテム</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">芭蕉扇</span> |
-|  | [ボルテックス](../magic/vortex.md) | E | [衛星](../magic/satellite.md)/反重力 | <span class="rarity-rare">トーテム</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">芭蕉扇</span> |
-|  | [火の息](../magic/fire-breath.md) | E | <span style="color: #F54738">[焼却](../magic/incineration.md)/ケルベロスの炎</span> | たいまつ、<span class="rarity-rare">サラマンダー</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">龍の息吹</span> |
-|  | [火の息](../magic/fire-breath.md) | E | [怪光線](../magic/arcane-ray.md)/反射 | たいまつ、<span class="rarity-rare">サラマンダー</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">龍の息吹</span> |
-|  | [エーテル放火](../magic/ether-arson.md) | E | <span style="color: #F54738">[吹雪](../magic/blizzard.md)/火災</span> | 雪だるま、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">雪花の冠</span> |
-|  | [エーテル放火](../magic/ether-arson.md) | E | [焼却](../magic/incineration.md)/火炎強打 | 雪だるま、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">雪花の冠</span> |
-|  | [軌道爆撃](../magic/orbital-bombardment.md) | E | <span style="color: #F54738">[落雷](../magic/thunderstorm.md)/審判</span> | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ミョルニル</span> |
-|  | [軌道爆撃](../magic/orbital-bombardment.md) | E | [吹雪](../magic/blizzard.md)/流れ星 | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ミョルニル</span> |
-|  | [中性子発生](../magic/neutron-emission.md) | E | <span style="color: #F54738">[つむじ風](../magic/cyclone.md)/電気球体</span> | <span class="rarity-rare">トーテム</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">芭蕉扇</span> |
-|  | [中性子発生](../magic/neutron-emission.md) | E | [衛星](../magic/satellite.md)/核融合 | <span class="rarity-rare">トーテム</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">芭蕉扇</span> |
-|  | [冬の嵐](../magic/winter-storm.md) | D | <span style="color: #F54738">[吹雪](../magic/blizzard.md)/極寒期</span> | 雪だるま、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">雪花の冠</span> |
-|  | [冬の嵐](../magic/winter-storm.md) | D | [火炎球](../magic/fireball.md)/毒ガス | 雪だるま、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">雪花の冠</span> |
-|  | [プラズマ光線](../magic/plasma-ray.md) | E | <span style="color: #F54738">[怪光線](../magic/arcane-ray.md)/破壊光線</span> | 水晶プリズム、<span class="rarity-epic">異界の触手</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
-|  | [プラズマ光線](../magic/plasma-ray.md) | E | [衛星](../magic/satellite.md)/核融合 | 水晶プリズム、<span class="rarity-epic">異界の触手</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
-|  | [雷炸裂](../magic/thunder-burst.md) | E | <span style="color: #F54738">[落雷](../magic/thunderstorm.md)/晴天の霹靂</span> | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ミョルニル</span> |
-|  | [雷炸裂](../magic/thunder-burst.md) | E | [電気ショック](../magic/electric-shock.md)/連鎖する雷 | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ミョルニル</span> |
-|  | [量子爆発](../magic/quantum-explosion.md) | E | <span style="color: #F54738">[シールド](../magic/shield.md)/破壊場</span> |  |
-|  | [量子爆発](../magic/quantum-explosion.md) | E | パッシブ魔法/魔力発散 |  |
-|  | [インフェルノ](../magic/inferno.md) | E | <span style="color: #F54738">[焼却](../magic/incineration.md)/火炎強打</span> | たいまつ、<span class="rarity-rare">サラマンダー</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">龍の息吹</span> |
-|  | [インフェルノ](../magic/inferno.md) | E | [溶岩地帯](../magic/lava-zone.md)/融解 | たいまつ、<span class="rarity-rare">サラマンダー</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">龍の息吹</span> |
-|  | [雷の調律](../magic/thunder-attunement.md) | × | <span style="color: #F54738">[感電地帯](../magic/electric-zone.md)/電荷放出</span> | <span class="rarity-rare">バッテリー</span>、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ロボット</span> |
-|  | [雷の調律](../magic/thunder-attunement.md) | × | [衛星](../magic/satellite.md)/鬼火 | <span class="rarity-rare">バッテリー</span>、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ロボット</span> |
-|  | [溶鉱炉](../magic/furnace.md) | E | <span style="color: #F54738">[溶岩地帯](../magic/lava-zone.md)/マグマ噴出</span> | <span class="rarity-rare">サラマンダー</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">硫黄</span>、<span class="rarity-epic">キメラ</span> |
-|  | [溶鉱炉](../magic/furnace.md) | E | [隕石落下](../magic/meteor.md)/火山爆発 | <span class="rarity-rare">サラマンダー</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">硫黄</span>、<span class="rarity-epic">キメラ</span> |
-|  | [電流暴走](../magic/power-surge.md) | E | <span style="color: #F54738">[電気ショック](../magic/electric-shock.md)/連鎖する雷</span> | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ケーブル</span> |
-|  | [電流暴走](../magic/power-surge.md) | E | [精霊](../magic/spirit.md)/使い魔 | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ケーブル</span> |
-|  | [大洪水](../magic/deluge.md) | E | <span style="color: #F54738">[津波](../magic/tsunami.md)/セイレーンの歌</span> | <span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">萬波息笛</span>、<span class="rarity-epic">キメラ</span> |
-|  | [大洪水](../magic/deluge.md) | E | [つむじ風](../magic/cyclone.md)/気象異変 | <span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">萬波息笛</span>、<span class="rarity-epic">キメラ</span> |
-|  | [雪花開花](../magic/snowflake-bloom.md) | E | <span style="color: #F54738">[霜柱](../magic/frost-nova.md)/氷河期</span> | 雪だるま,<span class="rarity-epic">ムーンクリスタル</span>,<span class="rarity-epic">気象調節器</span> |
-|  | [雪花開花](../magic/snowflake-bloom.md) | E | [津波](../magic/tsunami.md)/極点 | 雪だるま,<span class="rarity-epic">ムーンクリスタル</span>,<span class="rarity-epic">気象調節器</span> |
-|  | [嵐の支配者](../magic/storm-ruler.md) | E | <span style="color: #F54738">[つむじ風](../magic/cyclone.md)/気象異変</span> | <span class="rarity-rare">トーテム</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">芭蕉扇</span> |
-|  | [嵐の支配者](../magic/storm-ruler.md) | E | [魔力弾](../magic/magic-bolt.md)/乱射 | <span class="rarity-rare">トーテム</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">芭蕉扇</span> |
-|  | [原点爆発](../magic/origin-blast.md) | E | <span style="color: #F54738">[エネルギー弾](../magic/energy-bolt.md)/フレア</span> | <span class="rarity-rare">魔法工学モジュール</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">機械の腕</span>、<span class="rarity-epic">鏡</span> |
-|  | [原点爆発](../magic/origin-blast.md) | E | [火炎球](../magic/fireball.md)/星座 | <span class="rarity-rare">魔法工学モジュール</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">機械の腕</span>、<span class="rarity-epic">鏡</span> |
-|  | [プリズム乱射](../magic/prism-barrage.md) | E | <span style="color: #F54738">[怪光線](../magic/arcane-ray.md)/反射</span> | 水晶プリズム、<span class="rarity-epic">異界の触手</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
-|  | [プリズム乱射](../magic/prism-barrage.md) | E | [魔力弾](../magic/magic-bolt.md)/乱射 | 水晶プリズム、<span class="rarity-epic">異界の触手</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
-|  | [大亀裂](../magic/great-rift.md) | E | <span style="color: #F54738">[霜柱](../magic/frost-nova.md)/地震</span> | 雪だるま,<span class="rarity-epic">ムーンクリスタル</span>,<span class="rarity-epic">気象調節器</span> |
-|  | [大亀裂](../magic/great-rift.md) | E | [隕石落下](../magic/meteor.md)/火山爆発 | 雪だるま,<span class="rarity-epic">ムーンクリスタル</span>,<span class="rarity-epic">気象調節器</span> |
-|  | [ヒュペリオン](../magic/hyperion.md) | E | <span style="color: #F54738">[衛星](../magic/satellite.md)/核融合</span> | ガラス玉、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">コアエネルギー</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">丸のこ</span>、<span class="rarity-epic">鏡</span> |
-|  | [ヒュペリオン](../magic/hyperion.md) | E | [隕石落下](../magic/meteor.md)/小惑星 | ガラス玉、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">コアエネルギー</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">丸のこ</span>、<span class="rarity-epic">鏡</span> |
-|  | [アバター](../magic/avatar.md) | B[^10] | <span style="color: #F54738">[魔力弾](../magic/magic-bolt.md)/ドッペルゲンガー</span> | <span class="rarity-rare">魔術の弾丸</span>、<span class="rarity-rare">手裏剣</span>、<span class="rarity-epic">エーテルの矢</span>、<span class="rarity-epic">魔弾の射手</span> |
-|  | [アバター](../magic/avatar.md) | B[^10] | [精霊](../magic/spirit.md)/魔力ミサイル | <span class="rarity-rare">魔術の弾丸</span>、<span class="rarity-rare">手裏剣</span>、<span class="rarity-epic">エーテルの矢</span>、<span class="rarity-epic">魔弾の射手</span> |
-|  | [雷の心臓](../magic/heart-of-thunder.md) | E | <span style="color: #F54738">[電気ショック](../magic/electric-shock.md)/連続稲妻</span> | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ケーブル</span> |
-|  | [雷の心臓](../magic/heart-of-thunder.md) | E | [エネルギー弾](../magic/energy-bolt.md)/荷電粒子 | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ケーブル</span> |
-|  | [大衝突](../magic/great-collision.md) | E | <span style="color: #F54738">[隕石落下](../magic/meteor.md)/小惑星</span> | <span class="rarity-rare">天体カレンダー</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">次元の扉</span>、<span class="rarity-epic">燭台</span> |
-|  | [大衝突](../magic/great-collision.md) | E | [吹雪](../magic/blizzard.md)/流れ星 | <span class="rarity-rare">天体カレンダー</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">次元の扉</span>、<span class="rarity-epic">燭台</span> |
-|  | [氷の心臓](../magic/heart-of-ice.md) | E | <span style="color: #F54738">[感電地帯](../magic/electric-zone.md)/火のオーラ</span> | <span class="rarity-rare">バッテリー</span>、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ロボット</span> |
-|  | [氷の心臓](../magic/heart-of-ice.md) | E | [霜柱](../magic/frost-nova.md)/氷河期 | <span class="rarity-rare">バッテリー</span>、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ロボット</span> |
-|  | [マイスナー効果](../magic/meissner-effect.md) | E | <span style="color: #F54738">[感電地帯](../magic/electric-zone.md)/EMP</span> | <span class="rarity-rare">バッテリー</span>、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ロボット</span> |
-|  | [マイスナー効果](../magic/meissner-effect.md) | E | [電気ショック](../magic/electric-shock.md)/超電導 | <span class="rarity-rare">バッテリー</span>、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ロボット</span> |
-|  | [エネルギー飽和](../magic/energy-saturation.md) | B | <span style="color: #F54738">[怪光線](../magic/arcane-ray.md)/破壊光線</span> | 水晶プリズム、<span class="rarity-epic">異界の触手</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
-|  | [エネルギー飽和](../magic/energy-saturation.md) | B | [閃光ショック](../magic/flash-shock.md)/ラグナロク | 水晶プリズム、<span class="rarity-epic">異界の触手</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
-|  | [スーパー台風](../magic/super-typhoon.md) | E | <span style="color: #F54738">[つむじ風](../magic/cyclone.md)/気象異変</span> | <span class="rarity-rare">トーテム</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">芭蕉扇</span> |
-|  | [スーパー台風](../magic/super-typhoon.md) | E | [感電地帯](../magic/electric-zone.md)/火のオーラ | <span class="rarity-rare">トーテム</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">芭蕉扇</span> |
-|  | [テレポート](../magic/teleport.md) | E | <span style="color: #F54738">[幽体化](../magic/cloaking.md)/空間歪曲</span> |  |
-|  | [テレポート](../magic/teleport.md) | E | 強化魔法:集中 |  |
-|  | [炎の嵐](../magic/firestorm.md) | <span class="rank-s">**S**</span> | <span style="color: #F54738">[隕石落下](../magic/meteor.md)/火山爆発</span> | <span class="rarity-rare">天体カレンダー</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">次元の扉</span>、<span class="rarity-epic">燭台</span> |
-|  | [炎の嵐](../magic/firestorm.md) | <span class="rank-s">**S**</span> | [焼却](../magic/incineration.md)/ケルベロスの炎 | <span class="rarity-rare">天体カレンダー</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">次元の扉</span>、<span class="rarity-epic">燭台</span> |
-|  | [花火](../magic/fireworks.md) | <span class="rank-s">**S**</span>[^11] | <span style="color: #F54738">[魔力弾](../magic/magic-bolt.md)/爆竹</span> | <span class="rarity-rare">魔術の弾丸</span>、<span class="rarity-rare">手裏剣</span>、<span class="rarity-epic">エーテルの矢</span>、<span class="rarity-epic">魔弾の射手</span> |
-|  | [花火](../magic/fireworks.md) | <span class="rank-s">**S**</span>[^11] | [エネルギー弾](../magic/energy-bolt.md)/フレア | <span class="rarity-rare">魔術の弾丸</span>、<span class="rarity-rare">手裏剣</span>、<span class="rarity-epic">エーテルの矢</span>、<span class="rarity-epic">魔弾の射手</span> |
-|  | [魔力の槍](../magic/spear-of-magic.md) | E | <span style="color: #F54738">[精霊](../magic/spirit.md)/魔法ミサイル</span> | 蛍、<span class="rarity-rare">手裏剣</span>、<span class="rarity-epic">ワンド</span>、<span class="rarity-epic">エーテルの矢</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
-|  | [魔力の槍](../magic/spear-of-magic.md) | E | [閃光ショック](../magic/flash-shock.md)/殲滅 | 蛍、<span class="rarity-rare">手裏剣</span>、<span class="rarity-epic">ワンド</span>、<span class="rarity-epic">エーテルの矢</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
-|  | [ゲート](../magic/gate.md) | <span class="rank-a">**A**</span> | <span style="color: #F54738">[閃光ショック](../magic/flash-shock.md)/ラグナロク</span> | <span class="rarity-epic">雷</span>、<span class="rarity-epic">ゲイ・ボルグ</span>、<span class="rarity-epic">キメラ</span> |
-|  | [ゲート](../magic/gate.md) | <span class="rank-a">**A**</span> | [精霊](../magic/spirit.md)/魔法ミサイル | <span class="rarity-epic">雷</span>、<span class="rarity-epic">ゲイ・ボルグ</span>、<span class="rarity-epic">キメラ</span> |
-|  | [磁場](../magic/magnetic-field.md) | E | <span style="color: #F54738">[衛星](../magic/satellite.md)/反重力</span> | ガラス玉、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">コアエネルギー</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">丸のこ</span>、<span class="rarity-epic">鏡</span> |
-|  | [磁場](../magic/magnetic-field.md) | E | [感電地帯](../magic/electric-zone.md)/電荷放出 | ガラス玉、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">コアエネルギー</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">丸のこ</span>、<span class="rarity-epic">鏡</span> |
-|  | [黒死病](../magic/black-death.md) | E | <span style="color: #F54738">[火炎球](../magic/fireball.md)/毒ガス</span> | たいまつ、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">フェニックスの弓</span>、<span class="rarity-epic">燭台</span> |
-|  | [黒死病](../magic/black-death.md) | E | [魔力弾](../magic/magic-bolt.md)/乱射 | たいまつ、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">フェニックスの弓</span>、<span class="rarity-epic">燭台</span> |
-|  | [雷の息吹](../magic/thunder-breath.md) | E | <span style="color: #F54738">[電気ショック](../magic/electric-shock.md)/超電導</span> | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ケーブル</span> |
-|  | [雷の息吹](../magic/thunder-breath.md) | E | [焼却](../magic/incineration.md)/火炎強打 | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ケーブル</span> |
-|  | [不死鳥](../magic/phoenix.md) | <span class="rank-a">**A**</span> | <span style="color: #F54738">[津波](../magic/tsunami.md)/大噴火</span> | <span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">萬波息笛</span>、<span class="rarity-epic">キメラ</span> |
-|  | [不死鳥](../magic/phoenix.md) | <span class="rank-a">**A**</span> | [吹雪](../magic/blizzard.md)/火災 | <span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">萬波息笛</span>、<span class="rarity-epic">キメラ</span> |
-|  | [ブランディッシュ](../magic/brandish.md) | E | <span style="color: #F54738">[閃光ショック](../magic/flash-shock.md)/殲滅</span> | <span class="rarity-epic">雷</span>、<span class="rarity-epic">ゲイ・ボルグ</span>、<span class="rarity-epic">キメラ</span> |
-|  | [ブランディッシュ](../magic/brandish.md) | E | [精霊](../magic/spirit.md)/魔力の刃 | <span class="rarity-epic">雷</span>、<span class="rarity-epic">ゲイ・ボルグ</span>、<span class="rarity-epic">キメラ</span> |
-|  | [ブラックホール](../magic/black-hole.md) | E | <span style="color: #F54738">[つむじ風](../magic/cyclone.md)/ボイド</span> | <span class="rarity-rare">トーテム</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">芭蕉扇</span> |
-|  | [ブラックホール](../magic/black-hole.md) | E | [衛星](../magic/satellite.md)/核融合 | <span class="rarity-rare">トーテム</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">芭蕉扇</span> |
-|  | [ジェネシス](../magic/genesis.md) | E | <span style="color: #F54738">[吹雪](../magic/blizzard.md)/流れ星</span> | 雪だるま、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">雪花の冠</span> |
-|  | [ジェネシス](../magic/genesis.md) | E | [火炎球](../magic/fireball.md)/星座 | 雪だるま、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">雪花の冠</span> |
-|  | [アストラぺ](../magic/astrape.md) | E | <span style="color: #F54738">[落雷](../magic/thunderstorm.md)/審判</span> | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ミョルニル</span> |
-|  | [アストラぺ](../magic/astrape.md) | E | [隕石落下](../magic/meteor.md)/小惑星 | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ミョルニル</span> |
-|  | [超新星](../magic/supernova.md) | E | <span style="color: #F54738">[精霊](../magic/spirit.md)/使い魔</span> | 蛍、<span class="rarity-rare">手裏剣</span>、<span class="rarity-epic">ワンド</span>、<span class="rarity-epic">エーテルの矢</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
-|  | [超新星](../magic/supernova.md) | E | [エネルギー弾](../magic/energy-bolt.md)/フレア | 蛍、<span class="rarity-rare">手裏剣</span>、<span class="rarity-epic">ワンド</span>、<span class="rarity-epic">エーテルの矢</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
-|  | [ブラスター](../magic/blaster.md) | C[^12] | <span style="color: #F54738">[魔力弾](../magic/magic-bolt.md)/魔力の矢</span> | <span class="rarity-rare">魔術の弾丸</span>、<span class="rarity-rare">手裏剣</span>、<span class="rarity-epic">エーテルの矢</span>、<span class="rarity-epic">魔弾の射手</span> |
-|  | [ブラスター](../magic/blaster.md) | C[^12] | [閃光ショック](../magic/flash-shock.md)/殲滅 | <span class="rarity-rare">魔術の弾丸</span>、<span class="rarity-rare">手裏剣</span>、<span class="rarity-epic">エーテルの矢</span>、<span class="rarity-epic">魔弾の射手</span> |
-|  | [ヘルファイア](../magic/hellfire.md) | B | <span style="color: #F54738">[焼却](../magic/incineration.md)/放火魔</span> | たいまつ、<span class="rarity-rare">サラマンダー</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">龍の息吹</span> |
-|  | [ヘルファイア](../magic/hellfire.md) | B | [吹雪](../magic/blizzard.md)/火災 | たいまつ、<span class="rarity-rare">サラマンダー</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">龍の息吹</span> |
-|  | [太陽の時代](../magic/age-of-the-sun.md) | E | <span style="color: #F54738">[溶岩地帯](../magic/lava-zone.md)/噴火口</span> | <span class="rarity-rare">サラマンダー</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">硫黄</span>、<span class="rarity-epic">キメラ</span> |
-|  | [太陽の時代](../magic/age-of-the-sun.md) | E | [衛星](../magic/satellite.md)/核融合 | <span class="rarity-rare">サラマンダー</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">硫黄</span>、<span class="rarity-epic">キメラ</span> |
-|  | [デストロイヤー](../magic/destroyer.md) | E | <span style="color: #F54738">[感電地帯](../magic/electric-zone.md)/電荷放出</span> | <span class="rarity-rare">バッテリー</span>、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ロボット</span> |
-|  | [デストロイヤー](../magic/destroyer.md) | E | [シールド](../magic/shield.md)/破壊場 | <span class="rarity-rare">バッテリー</span>、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ロボット</span> |
-|  | [ジェノサイド](../magic/genocide.md) | B | <span style="color: #F54738">[怪光線](../magic/arcane-ray.md)/破壊光線</span> | 水晶プリズム、<span class="rarity-epic">異界の触手</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
-|  | [ジェノサイド](../magic/genocide.md) | B | [精霊](../magic/spirit.md)/使い魔 | 水晶プリズム、<span class="rarity-epic">異界の触手</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
-|  | [エクシディウム](../magic/excidium.md) | B | <span style="color: #F54738">[閃光ショック](../magic/flash-shock.md)/殲滅</span> | <span class="rarity-epic">雷</span>、<span class="rarity-epic">ゲイ・ボルグ</span>、<span class="rarity-epic">キメラ</span> |
-|  | [エクシディウム](../magic/excidium.md) | B | [アルマゲドン](../magic/armageddon.md)/携挙 | <span class="rarity-epic">雷</span>、<span class="rarity-epic">ゲイ・ボルグ</span>、<span class="rarity-epic">キメラ</span> |
-|  | グレイシウム | D | <span style="color: #F54738">[津波](../magic/tsunami.md)/極点</span>　[霜柱](../magic/frost-nova.md)/氷河期 | <span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">萬波息笛</span>、<span class="rarity-epic">キメラ</span> |
-|  | ソウルブレード | E | <span style="color: #F54738">[衛星](../magic/satellite.md)/鬼火</span>　[精霊](../magic/spirit.md)/魔力の刃 | ガラス玉、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">コアエネルギー</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">丸のこ</span>、<span class="rarity-epic">鏡</span> |
-|  | ディスチャージ | C | <span style="color: #F54738">[電気ショック](../magic/electric-shock.md)/高出力</span>　[落雷](../magic/thunderstorm.md)/雷爆発 | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ケーブル</span> |
+|  | [蒼天の怒り](../magic/wrath-of-the-heavens.md) | E | <span class="main-magic">[落雷](../magic/thunderstorm.md)/雷爆発</span>　[隕石落下](../magic/meteor.md)/流星群 | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ミョルニル</span> |
+|  | [以気御剣](../magic/flying-swords.md) | E | <span class="main-magic">[精霊](../magic/spirit.md)/魔力の刃</span>　[電気ショック](../magic/electric-shock.md)/連鎖する雷 | 蛍、<span class="rarity-rare">手裏剣</span>、<span class="rarity-epic">ワンド</span>、<span class="rarity-epic">エーテルの矢</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
+|  | [光弾乱射](../magic/light-barrage.md) | E | <span class="main-magic">[エネルギー弾](../magic/energy-bolt.md)/荷電粒子</span>　[精霊](../magic/spirit.md)/使い魔 | <span class="rarity-rare">魔法工学モジュール</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">機械の腕</span>、<span class="rarity-epic">鏡</span> |
+|  | [テラ電流](../magic/tera-current.md) | E | <span class="main-magic">[怪光線](../magic/arcane-ray.md)/電磁波放射</span>　[電気ショック](../magic/electric-shock.md)/超伝導 | 水晶プリズム、<span class="rarity-epic">異界の触手</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
+|  | [戦争気候](../magic/war-climate.md) | E | <span class="main-magic">[隕石落下](../magic/meteor.md)/流星群</span>　[吹雪](../magic/blizzard.md)/流れ星 | <span class="rarity-rare">天体カレンダー</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">次元の扉</span>、<span class="rarity-epic">燭台</span> |
+|  | [デーモンの方程式](../magic/demon-equation.md) | E | <span class="main-magic">[火炎球](../magic/fireball.md)/大爆発</span>　[エネルギー弾](../magic/energy-bolt.md)/フレア | たいまつ、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">フェニックスの弓</span>、<span class="rarity-epic">燭台</span> |
+|  | [フレンジー](../magic/frenzy.md) | E | <span class="main-magic">[閃光ショック](../magic/flash-shock.md)/悪魔の爪</span>　[魔力弾](../magic/magic-bolt.md)/乱射 | <span class="rarity-epic">雷</span>、<span class="rarity-epic">ゲイ・ボルグ</span>、<span class="rarity-epic">キメラ</span> |
+|  | [百鬼夜行](../magic/night-parade.md) | E | <span class="main-magic">[火炎球](../magic/fireball.md)/星座</span>　[衛星](../magic/satellite.md)/鬼火 | たいまつ、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">フェニックスの弓</span>、<span class="rarity-epic">燭台</span> |
+|  | [反作用](../magic/reaction.md) | B | <span class="main-magic">[エネルギー弾](../magic/energy-bolt.md)/スパーク</span>　[シールド](../magic/shield.md)/破壊場 | <span class="rarity-rare">魔法工学モジュール</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">機械の腕</span>、<span class="rarity-epic">鏡</span> |
+|  | [ボルテックス](../magic/vortex.md) | E | <span class="main-magic">[つむじ風](../magic/cyclone.md)/ボイド</span>　[衛星](../magic/satellite.md)/反重力 | <span class="rarity-rare">トーテム</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">芭蕉扇</span> |
+|  | [火の息](../magic/fire-breath.md) | E | <span class="main-magic">[焼却](../magic/incineration.md)/ケルベロスの炎</span>　[怪光線](../magic/arcane-ray.md)/反射 | たいまつ、<span class="rarity-rare">サラマンダー</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">龍の息吹</span> |
+|  | [エーテル放火](../magic/ether-arson.md) | E | <span class="main-magic">[吹雪](../magic/blizzard.md)/火災</span>　[焼却](../magic/incineration.md)/火炎強打 | 雪だるま、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">雪花の冠</span> |
+|  | [軌道爆撃](../magic/orbital-bombardment.md) | E | <span class="main-magic">[落雷](../magic/thunderstorm.md)/審判</span>　[吹雪](../magic/blizzard.md)/流れ星 | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ミョルニル</span> |
+|  | [中性子発生](../magic/neutron-emission.md) | E | <span class="main-magic">[つむじ風](../magic/cyclone.md)/電気球体</span>　[衛星](../magic/satellite.md)/核融合 | <span class="rarity-rare">トーテム</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">芭蕉扇</span> |
+|  | [冬の嵐](../magic/winter-storm.md) | D | <span class="main-magic">[吹雪](../magic/blizzard.md)/極寒期</span>　[火炎球](../magic/fireball.md)/毒ガス | 雪だるま、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">雪花の冠</span> |
+|  | [プラズマ光線](../magic/plasma-ray.md) | E | <span class="main-magic">[怪光線](../magic/arcane-ray.md)/破壊光線</span>　[衛星](../magic/satellite.md)/核融合 | 水晶プリズム、<span class="rarity-epic">異界の触手</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
+|  | [雷炸裂](../magic/thunder-burst.md) | E | <span class="main-magic">[落雷](../magic/thunderstorm.md)/晴天の霹靂</span>　[電気ショック](../magic/electric-shock.md)/連鎖する雷 | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ミョルニル</span> |
+|  | [量子爆発](../magic/quantum-explosion.md) | E | <span class="main-magic">[シールド](../magic/shield.md)/破壊場</span>　パッシブ魔法/魔力発散 |  |
+|  | [インフェルノ](../magic/inferno.md) | E | <span class="main-magic">[焼却](../magic/incineration.md)/火炎強打</span>　[溶岩地帯](../magic/lava-zone.md)/融解 | たいまつ、<span class="rarity-rare">サラマンダー</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">龍の息吹</span> |
+|  | [雷の調律](../magic/thunder-attunement.md) | × | <span class="main-magic">[感電地帯](../magic/electric-zone.md)/電荷放出</span>　[衛星](../magic/satellite.md)/鬼火 | <span class="rarity-rare">バッテリー</span>、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ロボット</span> |
+|  | [溶鉱炉](../magic/furnace.md) | E | <span class="main-magic">[溶岩地帯](../magic/lava-zone.md)/マグマ噴出</span>　[隕石落下](../magic/meteor.md)/火山爆発 | <span class="rarity-rare">サラマンダー</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">硫黄</span>、<span class="rarity-epic">キメラ</span> |
+|  | [電流暴走](../magic/power-surge.md) | E | <span class="main-magic">[電気ショック](../magic/electric-shock.md)/連鎖する雷</span>　[精霊](../magic/spirit.md)/使い魔 | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ケーブル</span> |
+|  | [大洪水](../magic/deluge.md) | E | <span class="main-magic">[津波](../magic/tsunami.md)/セイレーンの歌</span>　[つむじ風](../magic/cyclone.md)/気象異変 | <span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">萬波息笛</span>、<span class="rarity-epic">キメラ</span> |
+|  | [雪花開花](../magic/snowflake-bloom.md) | E | <span class="main-magic">[霜柱](../magic/frost-nova.md)/氷河期</span>　[津波](../magic/tsunami.md)/極点 | 雪だるま,<span class="rarity-epic">ムーンクリスタル</span>,<span class="rarity-epic">気象調節器</span> |
+|  | [嵐の支配者](../magic/storm-ruler.md) | E | <span class="main-magic">[つむじ風](../magic/cyclone.md)/気象異変</span>　[魔力弾](../magic/magic-bolt.md)/乱射 | <span class="rarity-rare">トーテム</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">芭蕉扇</span> |
+|  | [原点爆発](../magic/origin-blast.md) | E | <span class="main-magic">[エネルギー弾](../magic/energy-bolt.md)/フレア</span>　[火炎球](../magic/fireball.md)/星座 | <span class="rarity-rare">魔法工学モジュール</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">機械の腕</span>、<span class="rarity-epic">鏡</span> |
+|  | [プリズム乱射](../magic/prism-barrage.md) | E | <span class="main-magic">[怪光線](../magic/arcane-ray.md)/反射</span>　[魔力弾](../magic/magic-bolt.md)/乱射 | 水晶プリズム、<span class="rarity-epic">異界の触手</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
+|  | [大亀裂](../magic/great-rift.md) | E | <span class="main-magic">[霜柱](../magic/frost-nova.md)/地震</span>　[隕石落下](../magic/meteor.md)/火山爆発 | 雪だるま,<span class="rarity-epic">ムーンクリスタル</span>,<span class="rarity-epic">気象調節器</span> |
+|  | [ヒュペリオン](../magic/hyperion.md) | E | <span class="main-magic">[衛星](../magic/satellite.md)/核融合</span>　[隕石落下](../magic/meteor.md)/小惑星 | ガラス玉、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">コアエネルギー</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">丸のこ</span>、<span class="rarity-epic">鏡</span> |
+|  | [アバター](../magic/avatar.md) | B[^10] | <span class="main-magic">[魔力弾](../magic/magic-bolt.md)/ドッペルゲンガー</span>　[精霊](../magic/spirit.md)/魔力ミサイル | <span class="rarity-rare">魔術の弾丸</span>、<span class="rarity-rare">手裏剣</span>、<span class="rarity-epic">エーテルの矢</span>、<span class="rarity-epic">魔弾の射手</span> |
+|  | [雷の心臓](../magic/heart-of-thunder.md) | E | <span class="main-magic">[電気ショック](../magic/electric-shock.md)/連続稲妻</span>　[エネルギー弾](../magic/energy-bolt.md)/荷電粒子 | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ケーブル</span> |
+|  | [大衝突](../magic/great-collision.md) | E | <span class="main-magic">[隕石落下](../magic/meteor.md)/小惑星</span>　[吹雪](../magic/blizzard.md)/流れ星 | <span class="rarity-rare">天体カレンダー</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">次元の扉</span>、<span class="rarity-epic">燭台</span> |
+|  | [氷の心臓](../magic/heart-of-ice.md) | E | <span class="main-magic">[感電地帯](../magic/electric-zone.md)/火のオーラ</span>　[霜柱](../magic/frost-nova.md)/氷河期 | <span class="rarity-rare">バッテリー</span>、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ロボット</span> |
+|  | [マイスナー効果](../magic/meissner-effect.md) | E | <span class="main-magic">[感電地帯](../magic/electric-zone.md)/EMP</span>　[電気ショック](../magic/electric-shock.md)/超電導 | <span class="rarity-rare">バッテリー</span>、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ロボット</span> |
+|  | [エネルギー飽和](../magic/energy-saturation.md) | B | <span class="main-magic">[怪光線](../magic/arcane-ray.md)/破壊光線</span>　[閃光ショック](../magic/flash-shock.md)/ラグナロク | 水晶プリズム、<span class="rarity-epic">異界の触手</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
+|  | [スーパー台風](../magic/super-typhoon.md) | E | <span class="main-magic">[つむじ風](../magic/cyclone.md)/気象異変</span>　[感電地帯](../magic/electric-zone.md)/火のオーラ | <span class="rarity-rare">トーテム</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">芭蕉扇</span> |
+|  | [テレポート](../magic/teleport.md) | E | <span class="main-magic">[幽体化](../magic/cloaking.md)/空間歪曲</span>　強化魔法:集中 |  |
+|  | [炎の嵐](../magic/firestorm.md) | <span class="rank-s">**S**</span> | <span class="main-magic">[隕石落下](../magic/meteor.md)/火山爆発</span>　[焼却](../magic/incineration.md)/ケルベロスの炎 | <span class="rarity-rare">天体カレンダー</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">次元の扉</span>、<span class="rarity-epic">燭台</span> |
+|  | [花火](../magic/fireworks.md) | <span class="rank-s">**S**</span>[^11] | <span class="main-magic">[魔力弾](../magic/magic-bolt.md)/爆竹</span>　[エネルギー弾](../magic/energy-bolt.md)/フレア | <span class="rarity-rare">魔術の弾丸</span>、<span class="rarity-rare">手裏剣</span>、<span class="rarity-epic">エーテルの矢</span>、<span class="rarity-epic">魔弾の射手</span> |
+|  | [魔力の槍](../magic/spear-of-magic.md) | E | <span class="main-magic">[精霊](../magic/spirit.md)/魔法ミサイル</span>　[閃光ショック](../magic/flash-shock.md)/殲滅 | 蛍、<span class="rarity-rare">手裏剣</span>、<span class="rarity-epic">ワンド</span>、<span class="rarity-epic">エーテルの矢</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
+|  | [ゲート](../magic/gate.md) | <span class="rank-a">**A**</span> | <span class="main-magic">[閃光ショック](../magic/flash-shock.md)/ラグナロク</span>　[精霊](../magic/spirit.md)/魔法ミサイル | <span class="rarity-epic">雷</span>、<span class="rarity-epic">ゲイ・ボルグ</span>、<span class="rarity-epic">キメラ</span> |
+|  | [磁場](../magic/magnetic-field.md) | E | <span class="main-magic">[衛星](../magic/satellite.md)/反重力</span>　[感電地帯](../magic/electric-zone.md)/電荷放出 | ガラス玉、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">コアエネルギー</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">丸のこ</span>、<span class="rarity-epic">鏡</span> |
+|  | [黒死病](../magic/black-death.md) | E | <span class="main-magic">[火炎球](../magic/fireball.md)/毒ガス</span>　[魔力弾](../magic/magic-bolt.md)/乱射 | たいまつ、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">フェニックスの弓</span>、<span class="rarity-epic">燭台</span> |
+|  | [雷の息吹](../magic/thunder-breath.md) | E | <span class="main-magic">[電気ショック](../magic/electric-shock.md)/超電導</span>　[焼却](../magic/incineration.md)/火炎強打 | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ケーブル</span> |
+|  | [不死鳥](../magic/phoenix.md) | <span class="rank-a">**A**</span> | <span class="main-magic">[津波](../magic/tsunami.md)/大噴火</span>　[吹雪](../magic/blizzard.md)/火災 | <span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">萬波息笛</span>、<span class="rarity-epic">キメラ</span> |
+|  | [ブランディッシュ](../magic/brandish.md) | E | <span class="main-magic">[閃光ショック](../magic/flash-shock.md)/殲滅</span>　[精霊](../magic/spirit.md)/魔力の刃 | <span class="rarity-epic">雷</span>、<span class="rarity-epic">ゲイ・ボルグ</span>、<span class="rarity-epic">キメラ</span> |
+|  | [ブラックホール](../magic/black-hole.md) | E | <span class="main-magic">[つむじ風](../magic/cyclone.md)/ボイド</span>　[衛星](../magic/satellite.md)/核融合 | <span class="rarity-rare">トーテム</span>、<span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">芭蕉扇</span> |
+|  | [ジェネシス](../magic/genesis.md) | E | <span class="main-magic">[吹雪](../magic/blizzard.md)/流れ星</span>　[火炎球](../magic/fireball.md)/星座 | 雪だるま、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">雪花の冠</span> |
+|  | [アストラぺ](../magic/astrape.md) | E | <span class="main-magic">[落雷](../magic/thunderstorm.md)/審判</span>　[隕石落下](../magic/meteor.md)/小惑星 | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ミョルニル</span> |
+|  | [超新星](../magic/supernova.md) | E | <span class="main-magic">[精霊](../magic/spirit.md)/使い魔</span>　[エネルギー弾](../magic/energy-bolt.md)/フレア | 蛍、<span class="rarity-rare">手裏剣</span>、<span class="rarity-epic">ワンド</span>、<span class="rarity-epic">エーテルの矢</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
+|  | [ブラスター](../magic/blaster.md) | C[^12] | <span class="main-magic">[魔力弾](../magic/magic-bolt.md)/魔力の矢</span>　[閃光ショック](../magic/flash-shock.md)/殲滅 | <span class="rarity-rare">魔術の弾丸</span>、<span class="rarity-rare">手裏剣</span>、<span class="rarity-epic">エーテルの矢</span>、<span class="rarity-epic">魔弾の射手</span> |
+|  | [ヘルファイア](../magic/hellfire.md) | B | <span class="main-magic">[焼却](../magic/incineration.md)/放火魔</span>　[吹雪](../magic/blizzard.md)/火災 | たいまつ、<span class="rarity-rare">サラマンダー</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">龍の息吹</span> |
+|  | [太陽の時代](../magic/age-of-the-sun.md) | E | <span class="main-magic">[溶岩地帯](../magic/lava-zone.md)/噴火口</span>　[衛星](../magic/satellite.md)/核融合 | <span class="rarity-rare">サラマンダー</span>、<span class="rarity-epic">大釜</span>、<span class="rarity-epic">硫黄</span>、<span class="rarity-epic">キメラ</span> |
+|  | [デストロイヤー](../magic/destroyer.md) | E | <span class="main-magic">[感電地帯](../magic/electric-zone.md)/電荷放出</span>　[シールド](../magic/shield.md)/破壊場 | <span class="rarity-rare">バッテリー</span>、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ロボット</span> |
+|  | [ジェノサイド](../magic/genocide.md) | B | <span class="main-magic">[怪光線](../magic/arcane-ray.md)/破壊光線</span>　[精霊](../magic/spirit.md)/使い魔 | 水晶プリズム、<span class="rarity-epic">異界の触手</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">鏡</span> |
+|  | [エクシディウム](../magic/excidium.md) | B | <span class="main-magic">[閃光ショック](../magic/flash-shock.md)/殲滅</span>　[アルマゲドン](../magic/armageddon.md)/携挙 | <span class="rarity-epic">雷</span>、<span class="rarity-epic">ゲイ・ボルグ</span>、<span class="rarity-epic">キメラ</span> |
+|  | グレイシウム | D | <span class="main-magic">[津波](../magic/tsunami.md)/極点</span>　[霜柱](../magic/frost-nova.md)/氷河期 | <span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">気象調節器</span>、<span class="rarity-epic">萬波息笛</span>、<span class="rarity-epic">キメラ</span> |
+|  | ソウルブレード | E | <span class="main-magic">[衛星](../magic/satellite.md)/鬼火</span>　[精霊](../magic/spirit.md)/魔力の刃 | ガラス玉、<span class="rarity-epic">電磁石</span>、<span class="rarity-epic">コアエネルギー</span>、<span class="rarity-epic">魔力の宝珠</span>、<span class="rarity-epic">丸のこ</span>、<span class="rarity-epic">鏡</span> |
+|  | ディスチャージ | C | <span class="main-magic">[電気ショック](../magic/electric-shock.md)/高出力</span>　[落雷](../magic/thunderstorm.md)/雷爆発 | 避雷針、<span class="rarity-epic">雷</span>、<span class="rarity-epic">ケーブル</span> |
 |  | [ストームブリンガー](../magic/stormbringer.md) | D | 蒼天の怒り | 落雷の個数が20%増加し、同時に6個ずつ生成される。落雷ダメージ3倍増加 |
 |  | [オーラブレード](../magic/aura-blade.md) | C | 以気御剣 | 各精霊投射体は、8%の確率でダメージが5倍、サイズが4倍に増加する。精霊ダメージ1.5倍増加 |
 |  | グラウンドゼロ | B | 戦争気候 | 隕石落下の最終サイズとヒットボックスサイズが大幅に増加する。隕石落下の乱数クールタイム除去。隕石落下ダメージ9倍増加 |
@@ -480,49 +425,50 @@ wiki内記事へのご意見・ご要望はdiscordにて受付中です。
 |  | [オーバーロード](../magic/overlord.md) | E | 太陽の時代 | 溶岩地帯のクールタイムが生成された2秒後から計算される。溶岩地帯ダメージ1.5倍増加 |
 |  | [ターミネーター](../magic/terminator.md) | E | デストロイヤー | 感電地帯のクールタイムが7秒から2秒に減少する。感電地帯の持続時間が3秒から2秒に短縮される。感電地帯のサイズが増加する。感電地帯ダメージ3.25倍増加 |
 
-- 2024/11/13追記　　atomon
-  - 評価Ｂ以上の融合魔法であれば、どの３つでも深層区域,テラの25分までは安定してクリアできますので、初心者の方は是非参考にしてみてください。
+## 更新履歴
 
-- 2024/12/24追記　atomon
-  - 47分半以降は融合魔法の評価が多少変動するなと感じたので、tier表に反映させました。
-  - 参考記録を載せておきました。左のリンクからどうぞ
-- 2025/4/17追記　atomon
-  - 新環境に対応したtier付けに更新しました。
+新しい順です。
 
-- 2025/6/13
-
-テラでの魔法tierの決定版を作りました。
-
-- - 以下があればゲーム終盤までは生き残りうるので、ジェムやゴールドにお困りの方は是非参考にしてみてください。
-    - 評価Sの融合魔法: 雪花開花・ブラスター
-    - 評価A以上の融合魔法1つ
-    - シールド: 再構築
-    - 幽体化: 蜃気楼
-    - 高tierのAF
-  - 融合魔法のランク付けは、atomonがテラで試走した結果を元にしています。その際、ブラスターを軸に、{ブラスター・評価を付ける融合魔法}というビルドで走りました。その結果40分に到達した融合魔法を原則Aランク、37分半に到達した融合魔法を原則Bランク…という風にランク付けしました(素材として吹雪・霜柱・津波・シールド・幽体化を使う融合魔法は1ランク下げています)。
-
-- 2025/9/8
-
-v0.964での魔法のtierはこれで完成です。
-
-不死鳥上がったね
-
-- 2025/10/21
-
-さらにtier弄りました。今度こそ完成です。優秀な魔法と素材が被るとtierがかなり下げられています。やりすぎたかも
-
-- 2025/12/06
-
-v0.972仕様のtierを作成、多少UIを変更。tierは評価基準に書いた通り、長生きすることを良しとしているので、70前後が限界のマキナは評価していません。
-
-- 2026/03/02
-
-v0.981仕様のtierを作成。長時間生存することに貢献するかを評価しているだけなので、低い評価の魔法でもテラ（ハード）の40分を越えることは出来ますが、当然難易度はtierの高い魔法より高いです。
+- **2026/03/02** (v0.981)
+    - v0.981 仕様の tier を作成しました。
+    - 評価の基準は、長時間生存することに貢献するかどうかです。
+        - 低い評価の魔法でも、テラ (ハード) の 40 分を越えることはできます。
+        - ただし、当然 tier の高い魔法より難易度は高いです。
+- **2025/12/06** (v0.972)
+    - v0.972 仕様の tier を作成し、多少 UI を変更しました。
+    - tier は評価基準に書いたとおり、長生きすることを良しとしています。
+        - 70 前後が限界のマキナは評価していません。
+- **2025/10/21**
+    - さらに tier を調整しました。今度こそ完成です。
+        - 優秀な魔法と素材が被ると、tier がかなり下げられています。やりすぎたかもしれません。
+- **2025/09/08** (v0.964)
+    - v0.964 での魔法の tier は、これで完成です。
+    - 不死鳥が上がりました。
+- **2025/06/13**
+    - テラでの魔法 tier の決定版を作りました。
+    - ゲーム終盤まで生き残りうる構成 (ジェムやゴールドにお困りの方は参考にしてください):
+        - 評価 S の融合魔法: 雪花開花・ブラスター
+        - 評価 A 以上の融合魔法 1 つ
+        - シールド: 再構築
+        - 幽体化: 蜃気楼
+        - 高 tier の AF
+    - 融合魔法のランク付けの方法:
+        - atomon がテラで試走した結果を元にしています。
+        - ブラスターを軸に、{ブラスター・評価を付ける融合魔法} というビルドで走りました。
+        - 40 分に到達した融合魔法を原則 A ランク、37 分半に到達した融合魔法を原則 B ランク…という風にランク付けしました。
+        - 素材として、吹雪・霜柱・津波・シールド・幽体化を使います。
+- **2025/04/17** (atomon)
+    - 新環境に対応した tier 付けに更新しました。
+- **2024/12/24** (atomon)
+    - 47 分半以降は融合魔法の評価が多少変動すると感じたので、tier 表に反映させました。
+    - 参考記録を載せておきました。左のリンクからどうぞ。
+- **2024/11/13** (atomon)
+    - 評価 B 以上の融合魔法であれば、どの 3 つでも深層区域、テラの 25 分までは安定してクリアできます。
+        - 初心者の方は是非参考にしてください。
 
 - ご不明な点があればDiscordまでどうぞ。
 
 [^1]: パッシブ魔法等を条件に含むものも存在します。
-[^2]: 強化される魔法は、派生に赤で色付けしています。
 [^3]: 下水道をクリア後に解放
 [^4]: 下水道をクリア後に解放
 [^5]: 下水道をクリア後に解放
