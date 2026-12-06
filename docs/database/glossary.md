@@ -130,7 +130,7 @@
 
 - 赤AF
 
-特別アーティファクトのこと。由来はAF一覧での枠の色から。
+Special アーティファクトのこと。由来はAF一覧での枠の色から。
 
 ### 魔法関連
 
@@ -252,7 +252,7 @@ AF
 
 - Leggy
 
-伝説AF
+Legendary AF
 
 - transcendent
 
