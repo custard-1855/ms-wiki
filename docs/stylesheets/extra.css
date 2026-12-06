@@ -64,8 +64,12 @@
 }
 
 ::selection {
-  background: #39f;
+  background: #00695c;
   color: #fff;
+}
+[data-md-color-scheme="slate"] ::selection {
+  background: #4db6ac;
+  color: #102a27;
 }
 
 /* 表: 横に長い表はスクロールさせ、セル内は折り返さない程度に詰める */
