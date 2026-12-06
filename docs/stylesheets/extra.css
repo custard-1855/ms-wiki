@@ -1065,26 +1065,14 @@
   }
 }
 
-/* 強調 (検証用): 案は html の data-variant-em で切り替える (javascripts/variant.js)。
-   既定は underline。?em=text や ?em=underline で切替、?em=reset で戻す */
-.em { --em-line: #b45309; --em-mark: rgba(245, 158, 11, .38); }
-[data-md-color-scheme="slate"] .em { --em-line: #f7a364; --em-mark: rgba(247, 163, 100, .30); }
-
-html[data-variant-em="marker"] .em {
+/* 強調: 橙のマーカー (文字の下半分に色を引く)。文字色は変えない */
+.em {
+  --em-mark: rgba(245, 158, 11, .38);
   background: linear-gradient(transparent 55%, var(--em-mark) 55%);
 }
-html[data-variant-em="text"] .em {
-  color: var(--em-line);
-}
-html:not([data-variant-em]) .em,
-html[data-variant-em="underline"] .em {
-  text-decoration: underline;
-  text-decoration-color: var(--em-line);
-  text-decoration-thickness: 2px;
-  text-underline-offset: 3px;
-}
+[data-md-color-scheme="slate"] .em { --em-mark: rgba(247, 163, 100, .30); }
 
-/* シナジー評価の「必要アーティファクト」(検証用): data-variant-af = pill (既定) | icon | stack */
+/* シナジー評価の「必要アーティファクト」: AF のアイコンと名前のカプセル (pill) */
 .af-chip {
   --af-ring: var(--md-default-fg-color--lighter);
   position: relative;
@@ -1098,92 +1086,28 @@ html[data-variant-em="underline"] .em {
 .af-chip a { color: inherit; text-decoration: none; }
 .af-chip img { display: block; }
 
-/* pill */
-html:not([data-variant-af]) .af-chip,
-html[data-variant-af="pill"] .af-chip { display: inline-block; }
-html:not([data-variant-af]) .af-chip > *,
-html[data-variant-af="pill"] .af-chip > * {
+.af-chip { display: inline-block; }
+.af-chip > * {
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  padding: 0 0.7rem 0 0.1rem;
+  padding: 0 0.7rem 0 0;
   white-space: nowrap;
-  border: 1px solid var(--af-ring);
+  border: 2px solid var(--af-ring);
   border-radius: 999px;
   font-size: 0.72rem;
   line-height: 1.2;
 }
-html:not([data-variant-af]) .af-chip img,
-html[data-variant-af="pill"] .af-chip img {
-  width: 2rem;
-  height: 2rem;
+.af-chip img {
+  /* pill の枠線 (2px) の真上に重ねる。左で二重にならず、内側には円の輪郭だけが残る */
+  width: calc(2rem + 4px);
+  height: calc(2rem + 4px);
   flex: none;
   aspect-ratio: 1;
+  box-sizing: border-box;
+  border: 2px solid var(--af-ring);
   border-radius: 50%;
-  box-shadow: 0 0 0 2px var(--af-ring);
-  margin: 3px;
-}
-
-/* icon: 名前は触れたときに出す */
-html[data-variant-af="icon"] .af-chip { display: inline-block; }
-html[data-variant-af="icon"] .af-chip img {
-  width: 3.4rem;
-  height: 3.4rem;
-  border-radius: 50%;
-  box-shadow: 0 0 0 2px var(--af-ring);
-  margin: 2px;
-}
-html[data-variant-af="icon"] .af-chip span:not(.af-chip):not(.af-in) {
-  position: absolute;
-  left: 50%;
-  bottom: calc(100% + 4px);
-  transform: translateX(-50%);
-  padding: 0.1rem 0.5rem;
-  border-radius: 4px;
-  background: var(--md-default-bg-color);
-  border: 1px solid var(--af-ring);
-  font-size: 0.7rem;
-  white-space: nowrap;
-  opacity: 0;
-  pointer-events: none;
-  z-index: 2;
-}
-html[data-variant-af="icon"] .af-chip:hover span:not(.af-chip):not(.af-in) { opacity: 1; }
-/* 端のアイコンは、名前が表の枠にはみ出さないよう端をそろえる */
-html[data-variant-af="icon"] .af-chip:first-child span:not(.af-chip):not(.af-in) { left: 0; transform: none; }
-html[data-variant-af="icon"] .af-chip:last-child:not(:first-child) span:not(.af-chip):not(.af-in) { left: auto; right: 0; transform: none; }
-
-/* stack */
-html[data-variant-af="stack"] .af-chip {
-  display: inline-block;
-  width: 5.5rem;
-  text-align: center;
-  vertical-align: top;
-  line-height: 1.25;
-  font-size: 0.7rem;
-}
-html[data-variant-af="stack"] .af-chip img { margin: 0 auto 0.15rem; width: 3rem; height: 3rem; }
-
-/* 画像のない AF は、どの案でも名前を常に見せる */
-.af-chip.af-noimg span:not(.af-chip):not(.af-in) {
-  position: static;
-  transform: none;
-  opacity: 1;
-  border: 0;
-  padding: 0;
-  background: none;
-}
-html[data-variant-af="icon"] .af-chip.af-noimg {
-  padding: 0.1rem 0.6rem;
-  border: 1px solid var(--af-ring);
-  border-radius: 999px;
-  font-size: 0.72rem;
-}
-
-/* 表の中の強調は下線が多くなりすぎるので、既定ではマーカーにする (?em= で明示したときは従う) */
-html:not([data-variant-em]) .md-typeset table .em {
-  text-decoration: none;
-  background: linear-gradient(transparent 55%, var(--em-mark) 55%);
+  margin: -2px 0 -2px -2px;
 }
 
 /* 融合魔法の表で、強化される魔法 (強化主体) の派生。強調 (.em) とは別。太字の橙 */
