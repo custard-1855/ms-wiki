@@ -345,7 +345,7 @@ DNAを取得。
 
 ![Screenshot\_20251208-000206](../assets/images/guide/super-tutorial/screenshot_20251208-000206.png){ width="250" height="350" }
 
-タイタン取得。これで伝説AFは取り切った。
+タイタン取得。これでLegendary AFは取り切った。
 
 ### 25分以降
 
