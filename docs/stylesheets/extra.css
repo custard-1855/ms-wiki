@@ -540,7 +540,7 @@
   list-style: none;
   counter-reset: ms-step;
 }
-.md-typeset .ms-step {
+.md-typeset ol.ms-steps > .ms-step {  /* Material の [dir=ltr] .md-typeset ol li の margin-left に勝つため詳しく書く */
   display: grid;
   grid-template-columns: 6rem 1fr;
   gap: 1rem;
@@ -1026,5 +1026,17 @@
   }
   .md-typeset table:not([class]) td.ms-traits {
     min-width: 7.2rem;
+  }
+}
+
+/* スマホ幅では入れ子の箇条書きの字下げを詰めて、2〜3 段でも本文の幅を残す
+   (Material は 1 段ごとに 1.875em 下げる。ここでは 1 段ごとに 1em) */
+@media screen and (max-width: 59.99em) {
+  [dir=ltr] .md-typeset li > ul,
+  [dir=ltr] .md-typeset li > ol {
+    margin-left: 0;
+  }
+  [dir=ltr] .md-typeset li li {
+    margin-left: 1em;
   }
 }
