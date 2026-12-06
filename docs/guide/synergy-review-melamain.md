@@ -18,7 +18,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: #ee7800">魔剣</span>　<span style="color: red">烙印</span>　<span style="color: #FF00FF">注視者の目</span>　<span style="color: #FF00FF">魔晶石</span> |
+| <span class="rarity-legend">魔剣</span>　<span class="rarity-epic">烙印</span>　<span class="rarity-epic">注視者の目</span>　<span class="rarity-epic">魔晶石</span> |
 | 効果 |
 | HPが25％以下になった敵を即死させる。 |
 
@@ -35,7 +35,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: #ee7800">アイアンメイデン</span>　<span style="color: #ee7800">女伯爵</span>　<span style="color: #FF00FF">カーニバル</span>　<span style="color: #FF00FF">ギロチン</span> |
+| <span class="rarity-legend">アイアンメイデン</span>　<span class="rarity-legend">女伯爵</span>　<span class="rarity-epic">カーニバル</span>　<span class="rarity-epic">ギロチン</span> |
 | 効果 |
 | 死体爆発のサイズ+15%。　死体爆発の威力が時々大きく強化される。 |
 
@@ -52,7 +52,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: #ee7800">ドラゴンの魔力</span>　<span style="color: #ee7800">龍の心</span>　<span style="color: red">用言</span>　<span style="color: #3B4EF0">ドラゴンの鱗</span> |
+| <span class="rarity-legend">ドラゴンの魔力</span>　<span class="rarity-legend">龍の心</span>　<span class="rarity-special">用言</span>　<span class="rarity-rare">ドラゴンの鱗</span> |
 | 効果 |
 | 攻撃力、攻撃力増幅、すべての魔法ダメージ+40% |
 
@@ -69,7 +69,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: #ee7800">ゲノムマップ</span>　<span style="color: red">バジリスク</span>　<span style="color: #3B4EF0">ウイルス</span>　標本 |
+| <span class="rarity-legend">ゲノムマップ</span>　<span class="rarity-special">バジリスク</span>　<span class="rarity-rare">ウイルス</span>　標本 |
 | 効果 |
 | 敵最大HP減少率×1.15 |
 
@@ -85,7 +85,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: #ee7800">エクスカリバー</span>　<span style="color: red">マーリンのマント</span>　<span style="color: #FF00FF">世界樹の葉</span>　<span style="color: #3B4EF0">聖杯</span> |
+| <span class="rarity-legend">エクスカリバー</span>　<span class="rarity-special">マーリンのマント</span>　<span class="rarity-epic">世界樹の葉</span>　<span class="rarity-rare">聖杯</span> |
 | 効果 |
 | エクスカリバーのオーラが拡大し、エクスカリバーの効果量が50%を下回らなくなる。　HP自動回復率0.1%増加 |
 
@@ -102,7 +102,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: #ee7800">アカシックレコード</span>　<span style="color: red">キューブ</span>　<span style="color: #FF00FF">ピラミッド</span>　<span style="color: #3B4EF0">フクロウ</span> |
+| <span class="rarity-legend">アカシックレコード</span>　<span class="rarity-legend">キューブ</span>　<span class="rarity-epic">ピラミッド</span>　<span class="rarity-rare">フクロウ</span> |
 | 効果 |
 | 通常パッシブ魔法の効果量が30%増加する。 |
 
@@ -119,7 +119,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: #ee7800">神聖不可侵</span>　<span style="color: red">ヘイロー</span>　<span style="color: #3B4EF0">ステンドグラス</span>　<span style="color: #3B4EF0">十字架</span> |
+| <span class="rarity-legend">神聖不可侵</span>　<span class="rarity-special">ヘイロー</span>　<span class="rarity-rare">ステンドグラス</span>　<span class="rarity-rare">十字架</span> |
 | 効果 |
 | 復活回数+1、最大HP+100% |
 
@@ -136,7 +136,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: #ee7800">創造術</span>　<span style="color: red">エーテル</span>　<span style="color: #3B4EF0">古木の杖</span>　魔法スクロール |
+| <span class="rarity-legend">創造術</span>　<span class="rarity-special">エーテル</span>　<span class="rarity-rare">古木の杖</span>　魔法スクロール |
 | 効果 |
 | 各魔法の5回目の詠唱が50%の追加ダメージを与える。　すべての魔法のダメージ+50% |
 
@@ -153,7 +153,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: #ee7800">死神の鎌</span>　<span style="color: red">アンデッド</span>　<span style="color: #FF00FF">霊魂</span>　<span style="color: #3B4EF0">ランタン</span> |
+| <span class="rarity-legend">死神の鎌</span>　<span class="rarity-special">アンデッド</span>　<span class="rarity-epic">霊魂</span>　<span class="rarity-rare">ランタン</span> |
 | 効果 |
 | 死神の鎌による即死時、死体爆発発生(75%分) |
 
@@ -170,7 +170,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: #ee7800">デスペラード</span>　<span style="color: red">狩人</span>　カラス　ターゲットペーパー |
+| <span class="rarity-legend">デスペラード</span>　<span class="rarity-special">狩人</span>　カラス　ターゲットペーパー |
 | 効果 |
 | デスペラード発動中は常にクリティカル発生。　クリティカル倍率+50% |
 
@@ -187,7 +187,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: #ee7800">ジョーカー</span>　<span style="color: #FF00FF">タロットカード</span>　<span style="color: #3B4EF0">四つ葉のクローバー</span>　虹 |
+| <span class="rarity-legend">ジョーカー</span>　<span class="rarity-epic">タロットカード</span>　<span class="rarity-rare">四つ葉のクローバー</span>　虹 |
 | 効果 |
 | 四つ葉のクローバーのクリティカルがジョーカーを発動させる。　クリティカル率7%増加 |
 
@@ -204,7 +204,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: #ee7800">バリスタ</span>　<span style="color: #FF00FF">ギロチン</span>　<span style="color: #3B4EF0">バラ</span>　<span style="color: #3B4EF0">レーダー</span> |
+| <span class="rarity-legend">バリスタ</span>　<span class="rarity-epic">ギロチン</span>　<span class="rarity-rare">バラ</span>　<span class="rarity-rare">レーダー</span> |
 | 効果 |
 | 体力が75%以上の敵に25%追加ダメージを与える。 |
 
@@ -221,7 +221,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: #ee7800">ウラニウム</span>　<span style="color: red">増幅器</span>　<span style="color: #3B4EF0">爆弾</span>　火薬 |
+| <span class="rarity-legend">ウラニウム</span>　<span class="rarity-special">増幅器</span>　<span class="rarity-rare">爆弾</span>　火薬 |
 | 効果 |
 | 全ての魔法のサイズ増加率3%ごとに攻撃力+1%　すべての魔法のサイズ20%増加 |
 
@@ -240,7 +240,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: #ee7800">アクセラレータ</span>　<span style="color: red">ジェットエンジン</span>　<span style="color: #3B4EF0">そよ風</span>　ほうき |
+| <span class="rarity-legend">アクセラレータ</span>　<span class="rarity-special">ジェットエンジン</span>　<span class="rarity-rare">そよ風</span>　ほうき |
 | 効果 |
 | ジェットエンジンの効果量×3 |
 
@@ -258,7 +258,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: #ee7800">超越体</span>　<span style="color: red">マトリックス</span>　<span style="color: #FF00FF">マナ回路</span>　<span style="color: #3B4EF0">マナフレイム</span> |
+| <span class="rarity-legend">超越体</span>　<span class="rarity-special">マトリックス</span>　<span class="rarity-epic">マナ回路</span>　<span class="rarity-rare">マナフレイム</span> |
 | 効果 |
 | すべての魔法のダメージ増加率×1.25 |
 
@@ -275,7 +275,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: #ee7800">ウロボロス</span>　<span style="color: #FF00FF">魔法使いの帽子</span>　<span style="color: #FF00FF">黒猫</span>　<span style="color: #3B4EF0">砂時計</span> |
+| <span class="rarity-legend">ウロボロス</span>　<span class="rarity-epic">魔法使いの帽子</span>　<span class="rarity-epic">黒猫</span>　<span class="rarity-rare">砂時計</span> |
 | 効果 |
 | すべての魔法のクールタイム減少率3%につき攻撃力増幅+1%　すべての魔法のクールタイム5%減少 |
 
@@ -292,7 +292,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: #ee7800">王冠</span>　<span style="color: #FF00FF">ダイヤモンド</span>　サファイア　ルビー |
+| <span class="rarity-legend">王冠</span>　<span class="rarity-epic">ダイヤモンド</span>　サファイア　ルビー |
 | 効果 |
 | 所持中の通常AF1つにつき攻撃力+1%、レアAF1つにつき攻撃力+2% |
 
@@ -309,7 +309,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: red">ロンギヌスの窓</span>　<span style="color: #FF00FF">雷</span>　<span style="color: #3B4EF0">聖杯</span>　<span style="color: #3B4EF0">十字架</span> |
+| <span style="color: red">ロンギヌスの窓</span>　<span class="rarity-epic">雷</span>　<span class="rarity-rare">聖杯</span>　<span class="rarity-rare">十字架</span> |
 | 効果 |
 | ロンギヌスの窓による雷が1つに統合され、強化される。 |
 
@@ -326,7 +326,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: red">結界</span>　<span style="color: #FF00FF">イージス</span>　<span style="color: #3B4EF0">マナシールド</span>　<span style="color: #3B4EF0">フォースシールド</span> |
+| <span class="rarity-special">結界</span>　<span class="rarity-epic">イージス</span>　<span class="rarity-rare">マナシールド</span>　<span class="rarity-rare">フォースシールド</span> |
 | 効果 |
 | 無敵状態時、攻撃力増幅+50%。　被ダメージ量-5% |
 
@@ -343,7 +343,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: red">ASI</span>　<span style="color: red">特異点</span>　<span style="color: #FF00FF">オキュラス</span>　<span style="color: #3B4EF0">学士帽</span> |
+| <span class="rarity-special">ASI</span>　<span class="rarity-special">特異点</span>　<span class="rarity-epic">オキュラス</span>　<span class="rarity-rare">学士帽</span> |
 | 効果 |
 | 攻撃力増幅+50% |
 
@@ -358,7 +358,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: red">宝の地図</span>　<span style="color: #FF00FF">鍵束</span>　<span style="color: #3B4EF0">ミミック</span>　呪文のリュック |
+| <span class="rarity-special">宝の地図</span>　<span class="rarity-epic">鍵束</span>　<span class="rarity-rare">ミミック</span>　呪文のリュック |
 | 効果 |
 | ランダムな地点に通常宝箱を2つ生成する。 |
 
@@ -375,7 +375,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: red">ウェアウルフ</span>　<span style="color: red">狩人</span>　<span style="color: #3B4EF0">肉</span> |
+| <span class="rarity-special">ウェアウルフ</span>　<span class="rarity-special">狩人</span>　<span class="rarity-rare">肉</span> |
 | 効果 |
 | 狂乱のルーン発動中、追加ダメージ+25%。　クリティカル率+3% |
 
@@ -392,7 +392,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: red">暗殺</span>　<span style="color: #FF00FF">カーニバル</span>　<span style="color: #3B4EF0">舞踏会の仮面</span>　影のマント |
+| <span class="rarity-special">暗殺</span>　<span class="rarity-epic">カーニバル</span>　<span class="rarity-rare">舞踏会の仮面</span>　影のマント |
 | 効果 |
 | クリティカル倍率×1.25 |
 
@@ -409,7 +409,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: red">おもちゃの城</span>　<span style="color: red">怪しいポーション</span>　<span style="color: #FF00FF">ユニコーン</span>　童話 |
+| <span class="rarity-special">おもちゃの城</span>　<span style="color: red">怪しいポーション</span>　<span class="rarity-epic">ユニコーン</span>　童話 |
 | 効果 |
 | 全ての敵とキャラクターのサイズ-9% |
 
@@ -427,7 +427,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: red">ネクロノミコン</span>　<span style="color: red">アビス</span>　<span style="color: #FF00FF">千里眼</span> |
+| <span class="rarity-special">ネクロノミコン</span>　<span class="rarity-special">アビス</span>　<span class="rarity-epic">千里眼</span> |
 | 効果 |
 | ネクロノミコンとアビスのデメリットが消滅する。 |
 
@@ -444,7 +444,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: red">プラズマ</span>　<span style="color: red">サイボーグ</span>　<span style="color: #3B4EF0">歯車</span> |
+| <span class="rarity-special">プラズマ</span>　<span class="rarity-special">サイボーグ</span>　<span class="rarity-rare">歯車</span> |
 | 効果 |
 | プラズマのデメリットが消滅する。攻撃力20%増加 |
 
@@ -462,7 +462,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: red">増幅器</span>、<span style="color: #FF00FF">重力球</span>、<span style="color: #FF00FF">クモの巣</span> |
+| <span class="rarity-special">増幅器</span>、<span class="rarity-epic">重力球</span>、<span class="rarity-epic">クモの巣</span> |
 | 効果 |
 | 重力球の範囲拡大。　すべての敵の移動速度-5% |
 
@@ -479,7 +479,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: red">幾何学</span>、<span style="color: #3B4EF0">フクロウ</span>、<span style="color: #3B4EF0">学士帽</span>、魔法の古書 |
+| <span class="rarity-special">幾何学</span>、<span class="rarity-rare">フクロウ</span>、<span class="rarity-rare">学士帽</span>、魔法の古書 |
 | 効果 |
 | 成長強化魔法のレベル上限+10。　マナ獲得量+25% |
 
@@ -498,7 +498,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: #FF00FF">世界樹の葉</span>、マンドレイク、HPポーション |
+| <span class="rarity-epic">世界樹の葉</span>、マンドレイク、HPポーション |
 | 効果 |
 | HPポーションの回復が即時行われる。　HPポーションのクールタイム-20秒。　ライフオーブの回復量+50% |
 
@@ -515,7 +515,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: #FF00FF">二つ目の心臓</span>、<span style="color: #3B4EF0">生体シールド</span>、血液パック |
+| <span class="rarity-epic">二つ目の心臓</span>、<span class="rarity-rare">生体シールド</span>、血液パック |
 | 効果 |
 | 生体シールドによる追加HPにHP自動回復が適用される。　HP自動回復率+0.5% |
 
@@ -532,7 +532,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: #FF00FF">ゼンマイ</span>、<span style="color: #FF00FF">懐中時計</span>、<span style="color: #3B4EF0">歯車</span> |
+| <span class="rarity-epic">ゼンマイ</span>、<span class="rarity-epic">懐中時計</span>、<span class="rarity-rare">歯車</span> |
 | 効果 |
 | すべてのアーティファクトのクールタイム-12%。　すべての魔法の持続時間+12% |
 
@@ -549,7 +549,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: #FF00FF">大釜</span>、<span style="color: #FF00FF">雷</span>、<span style="color: #FF00FF">気象調節機</span>、<span style="color: #FF00FF">魔力の宝珠</span> |
+| <span class="rarity-epic">大釜</span>、<span class="rarity-epic">雷</span>、<span class="rarity-epic">気象調節機</span>、<span class="rarity-epic">魔力の宝珠</span> |
 | 効果 |
 | すべての魔法のダメージ+100% |
 
@@ -566,7 +566,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: #FF00FF">パンドラの箱</span>、<span style="color: #FF00FF">ピラミッド</span>、<span style="color: #3B4EF0">ハーモニー</span>、ハープ |
+| <span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">ピラミッド</span>、<span class="rarity-rare">ハーモニー</span>、ハープ |
 | 効果 |
 | パンドラの箱が発動した魔法の威力2倍 |
 
@@ -583,7 +583,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: #FF00FF">魔力の泉</span>、<span style="color: #FF00FF">マーキュリー</span>、<span style="color: #3B4EF0">オーロラ</span>、サファイア |
+| <span class="rarity-epic">魔力の泉</span>、<span class="rarity-epic">マーキュリー</span>、<span class="rarity-rare">オーロラ</span>、サファイア |
 | 効果 |
 | 通常敵がマナオーブ(大)をまれにドロップする。　マナ獲得量+10% |
 
@@ -600,7 +600,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: #FF00FF">戦争の旗</span>、<span style="color: #FF00FF">攻城ハンマー</span>、<span style="color: #3B4EF0">ゴーレムの核</span>、<span style="color: #3B4EF0">歯車</span> |
+| <span class="rarity-epic">戦争の旗</span>、<span class="rarity-epic">攻城ハンマー</span>、<span class="rarity-rare">ゴーレムの核</span>、<span class="rarity-rare">歯車</span> |
 | 効果 |
 | 戦争の旗の効果量が即時最大となる。　攻撃力+15% |
 
