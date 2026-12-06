@@ -1,5 +1,7 @@
 # 懐中時計
 
+![懐中時計](../assets/images/database/artifacts/af/懐中時計.png){ width="96" height="96" }
+
 ## 評価…S
 
 コイツの有無が、[幽体化](../magic/cloaking.md)の有効性を大きく左右する。

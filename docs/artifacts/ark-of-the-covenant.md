@@ -1,5 +1,7 @@
 # 契約の箱
 
+![契約の箱](../assets/images/database/artifacts/af/契約の箱.png){ width="96" height="96" }
+
 ## 評価…S
 
 序盤は黄色ルーンでレベル上げ&商人用金策。

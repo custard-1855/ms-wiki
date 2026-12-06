@@ -1,5 +1,7 @@
 # マナフレイム
 
+![マナフレイム](../assets/images/database/artifacts/af/マナフレイム.png){ width="96" height="96" }
+
 ## 評価…B
 
 シナジーを考慮してこの評価。
