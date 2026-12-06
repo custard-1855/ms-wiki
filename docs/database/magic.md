@@ -2,12 +2,7 @@
 
 **<span class="em">大体の疑問は[よくある質問](../guide/faq.md)で解決しますよ！</span>**
 
-解決しなければこっちまで > [初心者向け情報まとめ](../guide/beginners.md)
-
 魔法のtier議論はDiscordでしています。
-
-初心者かどうか,アンケート実施中! > <https://forms.gle/RUKgiSCvaE2LHMdN7>
-
 wiki内記事へのご意見・ご要望はdiscordにて受付中です。
 
 --8<-- "legend.md"
