@@ -1005,6 +1005,20 @@
     radial-gradient(farthest-side at 100% 50%, var(--ms-scroll-shadow), transparent) 100% 0 / 0.9rem 100% no-repeat scroll;
 }
 
+/* 本文の画像: 縦長のスクショが画面いっぱいに広がらないよう、高さに上限を付ける。
+   クリックで原寸を開く (javascripts/zoom.js が <a> で包む) */
+.md-typeset > p > img,
+.md-typeset li > img,
+.md-typeset li > p > img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 32rem;
+}
+.md-typeset a.ms-zoom {
+  cursor: zoom-in;
+}
+
 /* 「特性と評価」の列 (魔法の表): 1 行 = バッジ + 特性名。行どうしに余白をとる */
 .ms-trait {
   display: flex;
