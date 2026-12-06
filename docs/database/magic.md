@@ -37,62 +37,25 @@ wiki内記事へのご意見・ご要望はdiscordにて受付中です。
     - 何らかの構成に入れ込むことを前提にしています。
   - 以下は**融合を考えない**時の評価です.
 
-| 魔法名 | 特性 | tier | 対応アーティファクト |
-| --- | --- | --- | --- |
-| [魔力弾](../magic/magic-bolt.md) | 魔力の矢 | B | <span style="color: #3B4EF0">魔術の弾丸</span>、<span style="color: #3B4EF0">手裏剣</span>、<span style="color: #FF00FF">エーテルの矢</span>、<span style="color: #FF00FF">魔弾の射手</span> |
-| [魔力弾](../magic/magic-bolt.md) | 花火 | C | <span style="color: #3B4EF0">魔術の弾丸</span>、<span style="color: #3B4EF0">手裏剣</span>、<span style="color: #FF00FF">エーテルの矢</span>、<span style="color: #FF00FF">魔弾の射手</span> |
-| [魔力弾](../magic/magic-bolt.md) | 分裂 | D | <span style="color: #3B4EF0">魔術の弾丸</span>、<span style="color: #3B4EF0">手裏剣</span>、<span style="color: #FF00FF">エーテルの矢</span>、<span style="color: #FF00FF">魔弾の射手</span> |
-| [魔力弾](../magic/magic-bolt.md) | 連続詠唱 | D | <span style="color: #3B4EF0">魔術の弾丸</span>、<span style="color: #3B4EF0">手裏剣</span>、<span style="color: #FF00FF">エーテルの矢</span>、<span style="color: #FF00FF">魔弾の射手</span> |
-| [魔力弾](../magic/magic-bolt.md) | 乱射 | C | <span style="color: #3B4EF0">魔術の弾丸</span>、<span style="color: #3B4EF0">手裏剣</span>、<span style="color: #FF00FF">エーテルの矢</span>、<span style="color: #FF00FF">魔弾の射手</span> |
-| [魔力弾](../magic/magic-bolt.md) | ドッペルゲンガー | B | <span style="color: #3B4EF0">魔術の弾丸</span>、<span style="color: #3B4EF0">手裏剣</span>、<span style="color: #FF00FF">エーテルの矢</span>、<span style="color: #FF00FF">魔弾の射手</span> |
-| [火炎球](../magic/fireball.md) | 大爆発 | D | たいまつ、<span style="color: #FF00FF">大釜</span>、<span style="color: #FF00FF">フェニックスの弓</span>、<span style="color: #FF00FF">燭台</span> |
-| [火炎球](../magic/fireball.md) | 毒ガス | C | たいまつ、<span style="color: #FF00FF">大釜</span>、<span style="color: #FF00FF">フェニックスの弓</span>、<span style="color: #FF00FF">燭台</span> |
-| [火炎球](../magic/fireball.md) | 星座 | E | たいまつ、<span style="color: #FF00FF">大釜</span>、<span style="color: #FF00FF">フェニックスの弓</span>、<span style="color: #FF00FF">燭台</span> |
-| [落雷](../magic/thunderstorm.md) | 晴天の霹靂 | C | 避雷針、<span style="color: #FF00FF">雷</span>、<span style="color: #FF00FF">ミョルニル</span> |
-| [落雷](../magic/thunderstorm.md) | 雷爆発 | C | 避雷針、<span style="color: #FF00FF">雷</span>、<span style="color: #FF00FF">ミョルニル</span> |
-| [落雷](../magic/thunderstorm.md) | 審判 | C | 避雷針、<span style="color: #FF00FF">雷</span>、<span style="color: #FF00FF">ミョルニル</span> |
-| [隕石落下](../magic/meteor.md) | 火山爆発 | C | <span style="color: #3B4EF0">天体カレンダー</span>、<span style="color: #FF00FF">パンドラの箱</span>、<span style="color: #FF00FF">大釜</span>、<span style="color: #FF00FF">次元の扉</span>、<span style="color: #FF00FF">燭台</span> |
-| [隕石落下](../magic/meteor.md) | 流星群 | D | <span style="color: #3B4EF0">天体カレンダー</span>、<span style="color: #FF00FF">パンドラの箱</span>、<span style="color: #FF00FF">大釜</span>、<span style="color: #FF00FF">次元の扉</span>、<span style="color: #FF00FF">燭台</span> |
-| [隕石落下](../magic/meteor.md) | 小惑星 | C | <span style="color: #3B4EF0">天体カレンダー</span>、<span style="color: #FF00FF">パンドラの箱</span>、<span style="color: #FF00FF">大釜</span>、<span style="color: #FF00FF">次元の扉</span>、<span style="color: #FF00FF">燭台</span> |
-| [つむじ風](../magic/cyclone.md) | 気象異変 | B | <span style="color: #3B4EF0">トーテム</span>、<span style="color: #FF00FF">パンドラの箱</span>、<span style="color: #FF00FF">気象調節器</span>、<span style="color: #FF00FF">芭蕉扇</span> |
-| [つむじ風](../magic/cyclone.md) | 電気球体 | B | <span style="color: #3B4EF0">トーテム</span>、<span style="color: #FF00FF">パンドラの箱</span>、<span style="color: #FF00FF">気象調節器</span>、<span style="color: #FF00FF">芭蕉扇</span> |
-| [つむじ風](../magic/cyclone.md) | ボイド | E | <span style="color: #3B4EF0">トーテム</span>、<span style="color: #FF00FF">パンドラの箱</span>、<span style="color: #FF00FF">気象調節器</span>、<span style="color: #FF00FF">芭蕉扇</span> |
-| [電気ショック](../magic/electric-shock.md) | 連鎖する雷 | B | 避雷針、<span style="color: #FF00FF">雷</span>、<span style="color: #FF00FF">ケーブル</span> |
-| [電気ショック](../magic/electric-shock.md) | 高出力 | C | 避雷針、<span style="color: #FF00FF">雷</span>、<span style="color: #FF00FF">ケーブル</span> |
-| [電気ショック](../magic/electric-shock.md) | 超伝導 | C | 避雷針、<span style="color: #FF00FF">雷</span>、<span style="color: #FF00FF">ケーブル</span> |
-| [エネルギー弾](../magic/energy-bolt.md) | 荷電粒子 | D | <span style="color: #3B4EF0">魔法工学モジュール</span>、<span style="color: #FF00FF">魔力の宝珠</span>、<span style="color: #FF00FF">機械の腕</span>、<span style="color: #FF00FF">鏡</span> |
-| [エネルギー弾](../magic/energy-bolt.md) | スパーク | E | <span style="color: #3B4EF0">魔法工学モジュール</span>、<span style="color: #FF00FF">魔力の宝珠</span>、<span style="color: #FF00FF">機械の腕</span>、<span style="color: #FF00FF">鏡</span> |
-| [エネルギー弾](../magic/energy-bolt.md) | フレア | D | <span style="color: #3B4EF0">魔法工学モジュール</span>、<span style="color: #FF00FF">魔力の宝珠</span>、<span style="color: #FF00FF">機械の腕</span>、<span style="color: #FF00FF">鏡</span> |
-| [焼却](../magic/incineration.md) | 火炎強打 | B | たいまつ、<span style="color: #3B4EF0">サラマンダー</span>、<span style="color: #FF00FF">大釜</span>、<span style="color: #FF00FF">龍の息吹</span> |
-| [焼却](../magic/incineration.md) | 放火魔 | <span style="color: #b33e5c">**S**</span> | たいまつ、<span style="color: #3B4EF0">サラマンダー</span>、<span style="color: #FF00FF">大釜</span>、<span style="color: #FF00FF">龍の息吹</span> |
-| [焼却](../magic/incineration.md) | ケルベロスの炎 | C | たいまつ、<span style="color: #3B4EF0">サラマンダー</span>、<span style="color: #FF00FF">大釜</span>、<span style="color: #FF00FF">龍の息吹</span> |
-| [吹雪](../magic/blizzard.md) | 極寒期 | <span style="color: #b33e5c">**S**</span> | 雪だるま、<span style="color: #FF00FF">気象調節器</span>、<span style="color: #FF00FF">雪花の冠</span>、<span style="color: #FF00FF">スカディ</span> |
-| [吹雪](../magic/blizzard.md) | 流れ星 | D | 雪だるま、<span style="color: #FF00FF">気象調節器</span>、<span style="color: #FF00FF">雪花の冠</span>、<span style="color: #FF00FF">スカディ</span> |
-| [吹雪](../magic/blizzard.md) | 火災 | E | 雪だるま、<span style="color: #FF00FF">気象調節器</span>、<span style="color: #FF00FF">雪花の冠</span>、<span style="color: #FF00FF">スカディ</span> |
-| [津波](../magic/tsunami.md) | 極点 | <span style="color: #a111cc">**A**</span> | <span style="color: #FF00FF">パンドラの箱</span>、<span style="color: #FF00FF">気象調節器</span>、<span style="color: #FF00FF">萬波息笛</span>、<span style="color: #FF00FF">キメラ</span> |
-| [津波](../magic/tsunami.md) | セイレーンの歌 | E | <span style="color: #FF00FF">パンドラの箱</span>、<span style="color: #FF00FF">気象調節器</span>、<span style="color: #FF00FF">萬波息笛</span>、<span style="color: #FF00FF">キメラ</span> |
-| [津波](../magic/tsunami.md) | 大噴火 | E | <span style="color: #FF00FF">パンドラの箱</span>、<span style="color: #FF00FF">気象調節器</span>、<span style="color: #FF00FF">萬波息笛</span>、<span style="color: #FF00FF">キメラ</span> |
-| [精霊](../magic/spirit.md) | 魔法ミサイル | C | 蛍、<span style="color: #3B4EF0">手裏剣</span>、<span style="color: #FF00FF">ワンド</span>、<span style="color: #FF00FF">エーテルの矢</span>、<span style="color: #FF00FF">魔力の宝珠</span>、<span style="color: #FF00FF">鏡</span> |
-| [精霊](../magic/spirit.md) | 魔力の刃 | C | 蛍、<span style="color: #3B4EF0">手裏剣</span>、<span style="color: #FF00FF">ワンド</span>、<span style="color: #FF00FF">エーテルの矢</span>、<span style="color: #FF00FF">魔力の宝珠</span>、<span style="color: #FF00FF">鏡</span> |
-| [精霊](../magic/spirit.md) | 使い魔 | C | 蛍、<span style="color: #3B4EF0">手裏剣</span>、<span style="color: #FF00FF">ワンド</span>、<span style="color: #FF00FF">エーテルの矢</span>、<span style="color: #FF00FF">魔力の宝珠</span>、<span style="color: #FF00FF">鏡</span> |
-| [衛星](../magic/satellite.md) | 反重力 | E | ガラス玉、<span style="color: #FF00FF">電磁石</span>、<span style="color: #FF00FF">コアエネルギー</span>、<span style="color: #FF00FF">魔力の宝珠</span>、<span style="color: #FF00FF">丸のこ</span>、<span style="color: #FF00FF">鏡</span> |
-| [衛星](../magic/satellite.md) | 鬼火 | E | ガラス玉、<span style="color: #FF00FF">電磁石</span>、<span style="color: #FF00FF">コアエネルギー</span>、<span style="color: #FF00FF">魔力の宝珠</span>、<span style="color: #FF00FF">丸のこ</span>、<span style="color: #FF00FF">鏡</span> |
-| [衛星](../magic/satellite.md) | 核融合 | B | ガラス玉、<span style="color: #FF00FF">電磁石</span>、<span style="color: #FF00FF">コアエネルギー</span>、<span style="color: #FF00FF">魔力の宝珠</span>、<span style="color: #FF00FF">丸のこ</span>、<span style="color: #FF00FF">鏡</span> |
-| [怪光線](../magic/arcane-ray.md) | 反射 | B | 水晶プリズム、<span style="color: #FF00FF">異界の触手</span>、<span style="color: #FF00FF">魔力の宝珠</span>、<span style="color: #FF00FF">鏡</span> |
-| [怪光線](../magic/arcane-ray.md) | 破壊光線 | C | 水晶プリズム、<span style="color: #FF00FF">異界の触手</span>、<span style="color: #FF00FF">魔力の宝珠</span>、<span style="color: #FF00FF">鏡</span> |
-| [怪光線](../magic/arcane-ray.md) | 電磁波放射 | B | 水晶プリズム、<span style="color: #FF00FF">異界の触手</span>、<span style="color: #FF00FF">魔力の宝珠</span>、<span style="color: #FF00FF">鏡</span> |
-| [感電地帯](../magic/electric-zone.md) | 電荷放出 | E | <span style="color: #3B4EF0">バッテリー</span>、<span style="color: #FF00FF">電磁石</span>、<span style="color: #FF00FF">雷</span>、<span style="color: #FF00FF">ロボット</span> |
-| [感電地帯](../magic/electric-zone.md) | EMP | B | <span style="color: #3B4EF0">バッテリー</span>、<span style="color: #FF00FF">電磁石</span>、<span style="color: #FF00FF">雷</span>、<span style="color: #FF00FF">ロボット</span> |
-| [感電地帯](../magic/electric-zone.md) | 火のオーラ | E | <span style="color: #3B4EF0">バッテリー</span>、<span style="color: #FF00FF">電磁石</span>、<span style="color: #FF00FF">雷</span>、<span style="color: #FF00FF">ロボット</span> |
-| [霜柱](../magic/frost-nova.md) | 絶対零度 | <span style="color: #b33e5c">**S**</span> | 雪だるま、<span style="color: #FF00FF">ムーンクリスタル</span>、<span style="color: #FF00FF">気象調節器</span>、<span style="color: #FF00FF">スカディ</span> |
-| [霜柱](../magic/frost-nova.md) | 氷河期 | B | 雪だるま、<span style="color: #FF00FF">ムーンクリスタル</span>、<span style="color: #FF00FF">気象調節器</span>、<span style="color: #FF00FF">スカディ</span> |
-| [霜柱](../magic/frost-nova.md) | 地震 | C | 雪だるま、<span style="color: #FF00FF">ムーンクリスタル</span>、<span style="color: #FF00FF">気象調節器</span>、<span style="color: #FF00FF">スカディ</span> |
-| [溶岩地帯](../magic/lava-zone.md) | 融解 | E | <span style="color: #3B4EF0">サラマンダー</span>、<span style="color: #FF00FF">大釜</span>、<span style="color: #FF00FF">硫黄</span>、<span style="color: #FF00FF">キメラ</span> |
-| [溶岩地帯](../magic/lava-zone.md) | 噴火口 | E | <span style="color: #3B4EF0">サラマンダー</span>、<span style="color: #FF00FF">大釜</span>、<span style="color: #FF00FF">硫黄</span>、<span style="color: #FF00FF">キメラ</span> |
-| [溶岩地帯](../magic/lava-zone.md) | マグマ噴出 | E | <span style="color: #3B4EF0">サラマンダー</span>、<span style="color: #FF00FF">大釜</span>、<span style="color: #FF00FF">硫黄</span>、<span style="color: #FF00FF">キメラ</span> |
-| [閃光ショック](../magic/flash-shock.md) | 殲滅 | C | <span style="color: #FF00FF">雷</span>、<span style="color: #FF00FF">ゲイ・ボルグ</span>、<span style="color: #FF00FF">キメラ</span> |
-| [閃光ショック](../magic/flash-shock.md) | ラグナロク | C | <span style="color: #FF00FF">雷</span>、<span style="color: #FF00FF">ゲイ・ボルグ</span>、<span style="color: #FF00FF">キメラ</span> |
-| [閃光ショック](../magic/flash-shock.md) | 悪魔の爪 | D | <span style="color: #FF00FF">雷</span>、<span style="color: #FF00FF">ゲイ・ボルグ</span>、<span style="color: #FF00FF">キメラ</span> |
+| 魔法名 | 特性と評価 | 対応アーティファクト |
+| --- | --- | --- |
+| [魔力弾](../magic/magic-bolt.md) | 魔力の矢 B<br>花火 C<br>分裂 D<br>連続詠唱 D<br>乱射 C<br>ドッペルゲンガー B | <span style="color: #3B4EF0">魔術の弾丸</span>、<span style="color: #3B4EF0">手裏剣</span>、<span style="color: #FF00FF">エーテルの矢</span>、<span style="color: #FF00FF">魔弾の射手</span> |
+| [火炎球](../magic/fireball.md) | 大爆発 D<br>毒ガス C<br>星座 E | たいまつ、<span style="color: #FF00FF">大釜</span>、<span style="color: #FF00FF">フェニックスの弓</span>、<span style="color: #FF00FF">燭台</span> |
+| [落雷](../magic/thunderstorm.md) | 晴天の霹靂 C<br>雷爆発 C<br>審判 C | 避雷針、<span style="color: #FF00FF">雷</span>、<span style="color: #FF00FF">ミョルニル</span> |
+| [隕石落下](../magic/meteor.md) | 火山爆発 C<br>流星群 D<br>小惑星 C | <span style="color: #3B4EF0">天体カレンダー</span>、<span style="color: #FF00FF">パンドラの箱</span>、<span style="color: #FF00FF">大釜</span>、<span style="color: #FF00FF">次元の扉</span>、<span style="color: #FF00FF">燭台</span> |
+| [つむじ風](../magic/cyclone.md) | 気象異変 B<br>電気球体 B<br>ボイド E | <span style="color: #3B4EF0">トーテム</span>、<span style="color: #FF00FF">パンドラの箱</span>、<span style="color: #FF00FF">気象調節器</span>、<span style="color: #FF00FF">芭蕉扇</span> |
+| [電気ショック](../magic/electric-shock.md) | 連鎖する雷 B<br>高出力 C<br>超伝導 C | 避雷針、<span style="color: #FF00FF">雷</span>、<span style="color: #FF00FF">ケーブル</span> |
+| [エネルギー弾](../magic/energy-bolt.md) | 荷電粒子 D<br>スパーク E<br>フレア D | <span style="color: #3B4EF0">魔法工学モジュール</span>、<span style="color: #FF00FF">魔力の宝珠</span>、<span style="color: #FF00FF">機械の腕</span>、<span style="color: #FF00FF">鏡</span> |
+| [焼却](../magic/incineration.md) | 火炎強打 B<br>放火魔 S<br>ケルベロスの炎 C | たいまつ、<span style="color: #3B4EF0">サラマンダー</span>、<span style="color: #FF00FF">大釜</span>、<span style="color: #FF00FF">龍の息吹</span> |
+| [吹雪](../magic/blizzard.md) | 極寒期 S<br>流れ星 D<br>火災 E | 雪だるま、<span style="color: #FF00FF">気象調節器</span>、<span style="color: #FF00FF">雪花の冠</span>、<span style="color: #FF00FF">スカディ</span> |
+| [津波](../magic/tsunami.md) | 極点 A<br>セイレーンの歌 E<br>大噴火 E | <span style="color: #FF00FF">パンドラの箱</span>、<span style="color: #FF00FF">気象調節器</span>、<span style="color: #FF00FF">萬波息笛</span>、<span style="color: #FF00FF">キメラ</span> |
+| [精霊](../magic/spirit.md) | 魔法ミサイル C<br>魔力の刃 C<br>使い魔 C | 蛍、<span style="color: #3B4EF0">手裏剣</span>、<span style="color: #FF00FF">ワンド</span>、<span style="color: #FF00FF">エーテルの矢</span>、<span style="color: #FF00FF">魔力の宝珠</span>、<span style="color: #FF00FF">鏡</span> |
+| [衛星](../magic/satellite.md) | 反重力 E<br>鬼火 E<br>核融合 B | ガラス玉、<span style="color: #FF00FF">電磁石</span>、<span style="color: #FF00FF">コアエネルギー</span>、<span style="color: #FF00FF">魔力の宝珠</span>、<span style="color: #FF00FF">丸のこ</span>、<span style="color: #FF00FF">鏡</span> |
+| [怪光線](../magic/arcane-ray.md) | 反射 B<br>破壊光線 C<br>電磁波放射 B | 水晶プリズム、<span style="color: #FF00FF">異界の触手</span>、<span style="color: #FF00FF">魔力の宝珠</span>、<span style="color: #FF00FF">鏡</span> |
+| [感電地帯](../magic/electric-zone.md) | 電荷放出 E<br>EMP B<br>火のオーラ E | <span style="color: #3B4EF0">バッテリー</span>、<span style="color: #FF00FF">電磁石</span>、<span style="color: #FF00FF">雷</span>、<span style="color: #FF00FF">ロボット</span> |
+| [霜柱](../magic/frost-nova.md) | 絶対零度 S<br>氷河期 B<br>地震 C | 雪だるま、<span style="color: #FF00FF">ムーンクリスタル</span>、<span style="color: #FF00FF">気象調節器</span>、<span style="color: #FF00FF">スカディ</span> |
+| [溶岩地帯](../magic/lava-zone.md) | 融解 E<br>噴火口 E<br>マグマ噴出 E | <span style="color: #3B4EF0">サラマンダー</span>、<span style="color: #FF00FF">大釜</span>、<span style="color: #FF00FF">硫黄</span>、<span style="color: #FF00FF">キメラ</span> |
+| [閃光ショック](../magic/flash-shock.md) | 殲滅 C<br>ラグナロク C<br>悪魔の爪 D | <span style="color: #FF00FF">雷</span>、<span style="color: #FF00FF">ゲイ・ボルグ</span>、<span style="color: #FF00FF">キメラ</span> |
 
 ### 補助魔法
 
@@ -106,20 +69,12 @@ wiki内記事へのご意見・ご要望はdiscordにて受付中です。
     - 何らかの構成に入れ込むことを前提にしています。
   - 以下は**融合を考えない**時の評価です.
 
-| 魔法名 | 特性 | tier | 対応アーティファクト |
-| --- | --- | --- | --- |
-| [シールド](../magic/shield.md) | バリア | <span style="color: #0068b7">**A**</span> | 無し |
-| [シールド](../magic/shield.md) | 再構築 | <span style="color: #b33e5c">**S**</span> | 無し |
-| [シールド](../magic/shield.md) | 破壊場 | D | 無し |
-| [幽体化](../magic/cloaking.md) | 蜃気楼 | <span style="color: #b33e5c">**S**</span> | 無し |
-| [幽体化](../magic/cloaking.md) | 空間歪曲 | C | 無し |
-| [幽体化](../magic/cloaking.md) | 魂収穫 | D | 無し |
-| [魔法陣](../magic/magic-circle.md) | 魔力開放 | <span style="color: #b33e5c">**S**</span> | <span style="color: #3B4EF0">古木の杖</span> |
-| [魔法陣](../magic/magic-circle.md) | 物質錬成 | D | <span style="color: #3B4EF0">古木の杖</span> |
-| [魔法陣](../magic/magic-circle.md) | 大魔法陣 | D | <span style="color: #3B4EF0">古木の杖</span> |
-| [アルマゲドン](../magic/armageddon.md) | アポカリプス | B | 無し |
-| [アルマゲドン](../magic/armageddon.md) | 携挙 | B | 無し |
-| [アルマゲドン](../magic/armageddon.md) | 終末の予言 | <span style="color: #b33e5c">**S**</span> | 無し |
+| 魔法名 | 特性と評価 | 対応アーティファクト |
+| --- | --- | --- |
+| [シールド](../magic/shield.md) | バリア A<br>再構築 S<br>破壊場 D | 無し |
+| [幽体化](../magic/cloaking.md) | 蜃気楼 S<br>空間歪曲 C<br>魂収穫 D | 無し |
+| [魔法陣](../magic/magic-circle.md) | 魔力開放 S<br>物質錬成 D<br>大魔法陣 D | <span style="color: #3B4EF0">古木の杖</span> |
+| [アルマゲドン](../magic/armageddon.md) | アポカリプス B<br>携挙 B<br>終末の予言 S | 無し |
 
 ## 強化魔法 | パッシブ魔法
 

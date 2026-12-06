@@ -46,10 +46,39 @@ Tablesort.extend(
   (a, b) => Number(b) - Number(a),
 );
 
+// 「特性と評価」の列: 1 セルに「特性 B」の形で複数の特性が <br> で並ぶ。
+// 1 行ごとに、tier の文字を名前の前のバッジにして、行 (.ms-trait) として並べ直す
+function decorateTraitColumn(table, col) {
+  for (const row of table.tBodies[0]?.rows ?? []) {
+    const cell = row.cells[col];
+    if (!cell) continue;
+    cell.classList.add("ms-traits");
+    const lines = [];
+    for (const node of cell.childNodes) {
+      if (node.nodeType !== Node.TEXT_NODE) continue;
+      const text = node.textContent.trim();
+      if (!text) continue;
+      const line = document.createElement("span");
+      line.className = "ms-trait";
+      const m = text.match(/^(.*\S)\s+([SABCDE×xX✕])$/);
+      if (m) line.append(badge(m[2], false), m[1]);
+      else line.append(text);
+      lines.push(line);
+    }
+    cell.replaceChildren(...lines);
+  }
+}
+
 document$.subscribe(() => {
   for (const table of document.querySelectorAll("article table:not([class])")) {
     const head = table.tHead?.rows[0];
     if (!head) continue;
+    // 1 セルに複数の tier が入る表は、並べ替えない
+    const traitCol = [...head.cells].findIndex((th) => th.textContent.trim() === "特性と評価");
+    if (traitCol >= 0) {
+      decorateTraitColumn(table, traitCol);
+      continue;
+    }
     [...head.cells].forEach((th, col) => {
       if (/tier/i.test(th.textContent)) {
         th.dataset.sortMethod = "tier";
