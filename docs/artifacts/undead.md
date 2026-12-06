@@ -1,6 +1,6 @@
 # アンデッド
 
-![アンデッド](../assets/images/database/artifacts/af/アンデッド.png){ width="96" height="96" }
+![アンデッド](../assets/images/database/hires/af/アンデッド.png){ width="160" height="160" }
 
 ## 評価…S
 

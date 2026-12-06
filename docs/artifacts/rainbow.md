@@ -1,6 +1,6 @@
 # 虹
 
-![虹](../assets/images/database/artifacts/af/虹.png){ width="96" height="96" }
+![虹](../assets/images/database/hires/af/虹.png){ width="160" height="160" }
 
 ## 評価…D
 

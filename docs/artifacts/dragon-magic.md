@@ -1,6 +1,6 @@
 # ドラゴンの魔力
 
-![ドラゴンの魔力](../assets/images/database/artifacts/af/ドラゴンの魔力.png){ width="96" height="96" }
+![ドラゴンの魔力](../assets/images/database/hires/af/ドラゴンの魔力.png){ width="160" height="160" }
 
 ## 評価…B
 

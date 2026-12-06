@@ -1,6 +1,6 @@
 # 舞踏会の仮面
 
-![舞踏会の仮面](../assets/images/database/artifacts/af/舞踏会の仮面.png){ width="96" height="96" }
+![舞踏会の仮面](../assets/images/database/hires/af/舞踏会の仮面.png){ width="160" height="160" }
 
 ## 評価…B
 

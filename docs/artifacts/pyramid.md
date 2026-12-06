@@ -1,6 +1,6 @@
 # ピラミッド
 
-![ピラミッド](../assets/images/database/artifacts/af/ピラミッド.png){ width="96" height="96" }
+![ピラミッド](../assets/images/database/hires/af/ピラミッド.png){ width="160" height="160" }
 
 ## 評価…A
 

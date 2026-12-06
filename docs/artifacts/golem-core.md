@@ -1,6 +1,6 @@
 # ゴーレムの核
 
-![ゴーレムの核](../assets/images/database/artifacts/af/ゴーレムの核.png){ width="96" height="96" }
+![ゴーレムの核](../assets/images/database/hires/af/ゴーレムの核.png){ width="160" height="160" }
 
 ## 評価…B
 

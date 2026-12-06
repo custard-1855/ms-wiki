@@ -1,6 +1,6 @@
 # 力場
 
-![フォースフィールド](../assets/images/database/artifacts/af/フォースフィールド.png){ width="96" height="96" }
+![フォースフィールド](../assets/images/database/hires/af/フォースフィールド.png){ width="160" height="160" }
 
 ## 評価…S
 

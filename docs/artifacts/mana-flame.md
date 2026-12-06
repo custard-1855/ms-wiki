@@ -1,6 +1,6 @@
 # マナフレイム
 
-![マナフレイム](../assets/images/database/artifacts/af/マナフレイム.png){ width="96" height="96" }
+![マナフレイム](../assets/images/database/hires/af/マナフレイム.png){ width="160" height="160" }
 
 ## 評価…B
 

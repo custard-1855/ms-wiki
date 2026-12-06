@@ -1,6 +1,6 @@
 # 鍵束
 
-![鍵束](../assets/images/database/artifacts/af/鍵束.png){ width="96" height="96" }
+![鍵束](../assets/images/database/hires/af/鍵束.png){ width="160" height="160" }
 
 ## 評価…A
 

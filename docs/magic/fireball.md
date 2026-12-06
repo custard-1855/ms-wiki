@@ -1,6 +1,6 @@
 # 火炎球
 
-![Fireball.n](../assets/images/magic/fireball/fireball.n.png){ width="475" height="456" }
+![ファイアーボール](../assets/images/database/hires/magic/ファイアーボール.png){ width="160" height="160" }
 
 ### 基本情報
 

@@ -1,6 +1,6 @@
 # 霊魂
 
-![霊魂](../assets/images/database/artifacts/af/霊魂.png){ width="96" height="96" }
+![霊魂](../assets/images/database/hires/af/霊魂.png){ width="160" height="160" }
 
 ## 評価…S
 

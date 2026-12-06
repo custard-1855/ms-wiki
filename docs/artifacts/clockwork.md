@@ -1,6 +1,6 @@
 # ゼンマイ装置
 
-![ゼンマイ](../assets/images/database/artifacts/af/ゼンマイ.png){ width="96" height="96" }
+![ゼンマイ](../assets/images/database/hires/af/ゼンマイ.png){ width="160" height="160" }
 
 ## 評価…S
 

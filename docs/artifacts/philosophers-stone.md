@@ -1,6 +1,6 @@
 # 賢者の石
 
-![賢者の石](../assets/images/database/artifacts/af/賢者の石.png){ width="96" height="96" }
+![賢者の石](../assets/images/database/hires/af/賢者の石.png){ width="160" height="160" }
 
 ## 評価…D
 

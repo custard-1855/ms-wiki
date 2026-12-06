@@ -1,6 +1,6 @@
 # オーロラ
 
-![オーロラ](../assets/images/database/artifacts/af/オーロラ.png){ width="96" height="96" }
+![オーロラ](../assets/images/database/hires/af/オーロラ.png){ width="160" height="160" }
 
 ## 評価…B
 

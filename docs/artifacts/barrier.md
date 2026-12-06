@@ -1,6 +1,6 @@
 # 結界
 
-![結界](../assets/images/database/artifacts/af/結界.png){ width="96" height="96" }
+![結界](../assets/images/database/hires/af/結界.png){ width="160" height="160" }
 
 ## 評価…S
 

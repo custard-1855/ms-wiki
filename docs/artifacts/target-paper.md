@@ -1,6 +1,6 @@
 # 標的紙
 
-![ターゲットペーパー](../assets/images/database/artifacts/af/ターゲットペーパー.png){ width="96" height="96" }
+![ターゲットペーパー](../assets/images/database/hires/af/ターゲットペーパー.png){ width="160" height="160" }
 
 ## 評価…D
 

@@ -1,6 +1,6 @@
 # 女伯爵
 
-![女伯爵](../assets/images/database/artifacts/af/女伯爵.png){ width="96" height="96" }
+![女伯爵](../assets/images/database/hires/af/女伯爵.png){ width="160" height="160" }
 
 ## 評価…
 

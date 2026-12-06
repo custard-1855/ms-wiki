@@ -1,6 +1,6 @@
 # 魔法使いの帽子
 
-![魔法使いの帽子](../assets/images/database/artifacts/af/魔法使いの帽子.png){ width="96" height="96" }
+![魔法使いの帽子](../assets/images/database/hires/af/魔法使いの帽子.png){ width="160" height="160" }
 
 ## 評価…A
 

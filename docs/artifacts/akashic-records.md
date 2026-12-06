@@ -1,6 +1,6 @@
 # アカシックレコード
 
-![アカシックレコード](../assets/images/database/artifacts/af/アカシックレコード.png){ width="96" height="96" }
+![アカシックレコード](../assets/images/database/hires/af/アカシックレコード.png){ width="160" height="160" }
 
 ## 評価…S
 

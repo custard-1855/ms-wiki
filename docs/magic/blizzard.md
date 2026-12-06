@@ -1,6 +1,6 @@
 # 吹雪
 
-![Blizzard.n](../assets/images/magic/blizzard/blizzard.n.png){ width="475" height="456" }
+![吹雪](../assets/images/database/hires/magic/吹雪.png){ width="160" height="160" }
 
 ### 基本情報
 

@@ -1,6 +1,6 @@
 # 時空間回路
 
-![時空間回路](../assets/images/database/artifacts/af/時空間回路.png){ width="96" height="96" }
+![時空間回路](../assets/images/database/hires/af/時空間回路.png){ width="160" height="160" }
 
 ## 評価…S
 

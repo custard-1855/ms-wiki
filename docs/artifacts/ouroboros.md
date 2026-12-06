@@ -1,6 +1,6 @@
 # ウロボロス
 
-![ウロボロス](../assets/images/database/artifacts/af/ウロボロス.png){ width="96" height="96" }
+![ウロボロス](../assets/images/database/hires/af/ウロボロス.png){ width="160" height="160" }
 
 ## 評価…S
 

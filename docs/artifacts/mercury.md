@@ -1,6 +1,6 @@
 # マーキュリー
 
-![マーキュリー](../assets/images/database/artifacts/af/マーキュリー.png){ width="96" height="96" }
+![マーキュリー](../assets/images/database/hires/af/マーキュリー.png){ width="160" height="160" }
 
 ## 評価…A
 

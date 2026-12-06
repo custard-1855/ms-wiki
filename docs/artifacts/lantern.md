@@ -1,6 +1,6 @@
 # ランタン
 
-![ランタン](../assets/images/database/artifacts/af/ランタン.png){ width="96" height="96" }
+![ランタン](../assets/images/database/hires/af/ランタン.png){ width="160" height="160" }
 
 ## 評価…A
 

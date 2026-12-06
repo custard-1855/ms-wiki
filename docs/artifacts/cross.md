@@ -1,6 +1,6 @@
 # 十字架
 
-![十字架](../assets/images/database/artifacts/af/十字架.png){ width="96" height="96" }
+![十字架](../assets/images/database/hires/af/十字架.png){ width="160" height="160" }
 
 ## 評価…A
 

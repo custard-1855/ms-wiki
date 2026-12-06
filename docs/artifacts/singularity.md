@@ -1,6 +1,6 @@
 # 特異点
 
-![特異点](../assets/images/database/artifacts/af/特異点.png){ width="96" height="96" }
+![特異点](../assets/images/database/hires/af/特異点.png){ width="160" height="160" }
 
 ## 評価…B
 

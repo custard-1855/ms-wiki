@@ -1,6 +1,6 @@
 # イージス
 
-![イージス](../assets/images/database/artifacts/af/イージス.png){ width="96" height="96" }
+![イージス](../assets/images/database/hires/af/イージス.png){ width="160" height="160" }
 
 ## 評価…A
 

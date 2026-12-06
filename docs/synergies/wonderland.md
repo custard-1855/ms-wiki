@@ -1,6 +1,6 @@
 # ワンダーランド
 
-![ワンダーランド](../assets/images/database/synergies/ワンダーランド.png){ width="96" height="120" }
+![ワンダーランド](../assets/images/database/hires/synergies/ワンダーランド.png){ width="128" height="160" }
 
 ## 評価…A
 

@@ -1,6 +1,6 @@
 # ダイヤモンド
 
-![ダイヤモンド](../assets/images/database/artifacts/af/ダイヤモンド.png){ width="96" height="96" }
+![ダイヤモンド](../assets/images/database/hires/af/ダイヤモンド.png){ width="160" height="160" }
 
 ## 評価…A
 

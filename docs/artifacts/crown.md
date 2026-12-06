@@ -1,6 +1,6 @@
 # 王冠
 
-![王冠](../assets/images/database/artifacts/af/王冠.png){ width="96" height="96" }
+![王冠](../assets/images/database/hires/af/王冠.png){ width="160" height="160" }
 
 ## 評価…B
 

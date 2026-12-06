@@ -1,6 +1,6 @@
 # ゲノムマップ
 
-![ゲノムマップ](../assets/images/database/artifacts/af/ゲノムマップ.png){ width="96" height="96" }
+![ゲノムマップ](../assets/images/database/hires/af/ゲノムマップ.png){ width="160" height="160" }
 
 ## 評価…A
 

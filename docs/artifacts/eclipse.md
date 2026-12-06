@@ -1,6 +1,6 @@
 # イクリプス
 
-![イクリプス](../assets/images/database/artifacts/af/イクリプス.png){ width="96" height="96" }
+![イクリプス](../assets/images/database/hires/af/イクリプス.png){ width="160" height="160" }
 
 ## 評価…C
 

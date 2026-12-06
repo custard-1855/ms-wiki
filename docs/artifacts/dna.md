@@ -1,6 +1,6 @@
 # DNA
 
-![DNA](../assets/images/database/artifacts/af/DNA.png){ width="96" height="96" }
+![DNA](../assets/images/database/hires/af/DNA.png){ width="160" height="160" }
 
 ## 評価…C
 

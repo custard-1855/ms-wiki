@@ -1,6 +1,6 @@
 # 魔力弾
 
-![Magic Bolt.n](../assets/images/magic/magic-bolt/magic-bolt.n.png){ width="475" height="456" }
+![魔力弾](../assets/images/database/hires/magic/魔力弾.png){ width="160" height="160" }
 
 ### 基本情報
 

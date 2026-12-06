@@ -1,6 +1,6 @@
 # 幽体化
 
-![Cloaking.n](../assets/images/magic/cloaking/cloaking.n.png){ width="475" height="456" }
+![幽体化](../assets/images/database/hires/magic/幽体化.png){ width="160" height="160" }
 
 ### 基本情報
 

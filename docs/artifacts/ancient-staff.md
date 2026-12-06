@@ -1,6 +1,6 @@
 # 古木の杖
 
-![古木の杖](../assets/images/database/artifacts/af/古木の杖.png){ width="96" height="96" }
+![古木の杖](../assets/images/database/hires/af/古木の杖.png){ width="160" height="160" }
 
 ## 評価…A
 

@@ -1,6 +1,6 @@
 # マナシールド
 
-![マナシールド](../assets/images/database/artifacts/af/マナシールド.png){ width="96" height="96" }
+![マナシールド](../assets/images/database/hires/af/マナシールド.png){ width="160" height="160" }
 
 ## 評価…A
 

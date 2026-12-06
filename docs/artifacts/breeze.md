@@ -1,6 +1,6 @@
 # そよ風
 
-![そよ風](../assets/images/database/artifacts/af/そよ風.png){ width="96" height="96" }
+![そよ風](../assets/images/database/hires/af/そよ風.png){ width="160" height="160" }
 
 ## 評価…A
 

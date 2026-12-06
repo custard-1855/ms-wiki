@@ -1,6 +1,6 @@
 # おもちゃの城
 
-![おもちゃの城](../assets/images/database/artifacts/af/おもちゃの城.png){ width="96" height="96" }
+![おもちゃの城](../assets/images/database/hires/af/おもちゃの城.png){ width="160" height="160" }
 
 ## 評価…A
 

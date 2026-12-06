@@ -1,6 +1,6 @@
 # 死の鐘
 
-![死の鐘](../assets/images/database/artifacts/af/死の鐘.png){ width="96" height="96" }
+![死の鐘](../assets/images/database/hires/af/死の鐘.png){ width="160" height="160" }
 
 ## 評価…A
 

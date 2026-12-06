@@ -1,6 +1,6 @@
 # ハーモニー
 
-![ハーモニー](../assets/images/database/artifacts/af/ハーモニー.png){ width="96" height="96" }
+![ハーモニー](../assets/images/database/hires/af/ハーモニー.png){ width="160" height="160" }
 
 ## 評価…A
 

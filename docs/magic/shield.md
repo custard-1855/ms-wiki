@@ -1,6 +1,6 @@
 # シールド
 
-![Shield.n](../assets/images/magic/shield/shield.n.png){ width="475" height="456" }
+![シールド](../assets/images/database/hires/magic/シールド.png){ width="160" height="160" }
 
 ### 基本情報
 

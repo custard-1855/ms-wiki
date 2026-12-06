@@ -1,6 +1,6 @@
 # ASI
 
-![ASI](../assets/images/database/artifacts/af/ASI.png){ width="96" height="96" }
+![ASI](../assets/images/database/hires/af/ASI.png){ width="160" height="160" }
 
 ## 評価…C
 

@@ -1,6 +1,6 @@
 # 世界樹の葉
 
-![世界樹の葉](../assets/images/database/artifacts/af/世界樹の葉.png){ width="96" height="96" }
+![世界樹の葉](../assets/images/database/hires/af/世界樹の葉.png){ width="160" height="160" }
 
 ## 評価…S
 

@@ -1,6 +1,6 @@
 # エーテル
 
-![エーテル](../assets/images/database/artifacts/af/エーテル.png){ width="96" height="96" }
+![エーテル](../assets/images/database/hires/af/エーテル.png){ width="160" height="160" }
 
 ## 評価…A
 

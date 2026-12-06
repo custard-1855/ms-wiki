@@ -1,6 +1,6 @@
 # 花束
 
-![花束](../assets/images/database/artifacts/af/花束.png){ width="96" height="96" }
+![花束](../assets/images/database/hires/af/花束.png){ width="160" height="160" }
 
 ## 評価…A
 

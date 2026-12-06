@@ -1,6 +1,6 @@
 # カーニバル
 
-![カーニバル](../assets/images/database/artifacts/af/カーニバル.png){ width="96" height="96" }
+![カーニバル](../assets/images/database/hires/af/カーニバル.png){ width="160" height="160" }
 
 ## 評価…A
 

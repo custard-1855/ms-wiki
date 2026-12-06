@@ -1,6 +1,6 @@
 # スチームパンク
 
-![スチームパンク](../assets/images/database/synergies/スチームパンク.png){ width="96" height="120" }
+![スチームパンク](../assets/images/database/hires/synergies/スチームパンク.png){ width="128" height="160" }
 
 ## 評価…S
 

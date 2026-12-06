@@ -1,6 +1,6 @@
 # ドラゴンの鱗
 
-![ドラゴンの鱗](../assets/images/database/artifacts/af/ドラゴンの鱗.png){ width="96" height="96" }
+![ドラゴンの鱗](../assets/images/database/hires/af/ドラゴンの鱗.png){ width="160" height="160" }
 
 ## 評価…A
 

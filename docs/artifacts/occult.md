@@ -1,6 +1,6 @@
 # オカルト
 
-![オカルト](../assets/images/database/artifacts/af/オカルト.png){ width="96" height="96" }
+![オカルト](../assets/images/database/hires/af/オカルト.png){ width="160" height="160" }
 
 ## 評価…D
 

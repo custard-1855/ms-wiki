@@ -1,6 +1,6 @@
 # キューブ
 
-![キューブ](../assets/images/database/artifacts/af/キューブ.png){ width="96" height="96" }
+![キューブ](../assets/images/database/hires/af/キューブ.png){ width="160" height="160" }
 
 ## 評価…S
 

@@ -1,6 +1,6 @@
 # ほうき
 
-![ほうき](../assets/images/database/artifacts/af/ほうき.png){ width="96" height="96" }
+![ほうき](../assets/images/database/hires/af/ほうき.png){ width="160" height="160" }
 
 ## 評価…A
 

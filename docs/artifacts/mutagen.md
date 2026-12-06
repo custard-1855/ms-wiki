@@ -1,6 +1,6 @@
 # 変異因子
 
-![変異因子](../assets/images/database/artifacts/af/変異因子.png){ width="96" height="96" }
+![変異因子](../assets/images/database/hires/af/変異因子.png){ width="160" height="160" }
 
 ## 評価…C
 

@@ -1,6 +1,6 @@
 # 魔法の古書
 
-![魔法の古書](../assets/images/database/artifacts/af/魔法の古書.png){ width="96" height="96" }
+![魔法の古書](../assets/images/database/hires/af/魔法の古書.png){ width="160" height="160" }
 
 ## 評価…A
 

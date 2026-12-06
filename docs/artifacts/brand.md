@@ -1,6 +1,6 @@
 # 烙印
 
-![烙印](../assets/images/database/artifacts/af/烙印.png){ width="96" height="96" }
+![烙印](../assets/images/database/hires/af/烙印.png){ width="160" height="160" }
 
 ## 評価…B
 

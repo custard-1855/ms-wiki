@@ -1,6 +1,6 @@
 # ジェットエンジン
 
-![ジェットエンジン](../assets/images/database/artifacts/af/ジェットエンジン.png){ width="96" height="96" }
+![ジェットエンジン](../assets/images/database/hires/af/ジェットエンジン.png){ width="160" height="160" }
 
 ## 評価…S
 

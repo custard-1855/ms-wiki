@@ -1,6 +1,6 @@
 # 冥府
 
-![冥府](../assets/images/database/artifacts/af/冥府.png){ width="96" height="96" }
+![冥府](../assets/images/database/hires/af/冥府.png){ width="160" height="160" }
 
 ## 評価…S
 

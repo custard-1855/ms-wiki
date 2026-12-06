@@ -1,6 +1,6 @@
 # ガイア
 
-![ガイア](../assets/images/database/artifacts/af/ガイア.png){ width="96" height="96" }
+![ガイア](../assets/images/database/hires/af/ガイア.png){ width="160" height="160" }
 
 ## 評価…A
 

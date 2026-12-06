@@ -1,6 +1,6 @@
 # 生体シールド
 
-![生体シールド](../assets/images/database/artifacts/af/生体シールド.png){ width="96" height="96" }
+![生体シールド](../assets/images/database/hires/af/生体シールド.png){ width="160" height="160" }
 
 ## 評価…S
 

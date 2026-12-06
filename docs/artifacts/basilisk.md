@@ -1,6 +1,6 @@
 # バジリスク
 
-![バジリスク](../assets/images/database/artifacts/af/バジリスク.png){ width="96" height="96" }
+![バジリスク](../assets/images/database/hires/af/バジリスク.png){ width="160" height="160" }
 
 ## 評価…A
 

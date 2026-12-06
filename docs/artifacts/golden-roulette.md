@@ -1,6 +1,6 @@
 # 黄金のルーレット
 
-![黄金のルーレット](../assets/images/database/artifacts/af/黄金のルーレット.png){ width="96" height="96" }
+![黄金のルーレット](../assets/images/database/hires/af/黄金のルーレット.png){ width="160" height="160" }
 
 ## 評価…A
 

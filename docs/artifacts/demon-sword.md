@@ -1,6 +1,6 @@
 # 魔剣
 
-![魔剣](../assets/images/database/artifacts/af/魔剣.png){ width="96" height="96" }
+![魔剣](../assets/images/database/hires/af/魔剣.png){ width="160" height="160" }
 
 ## 評価…A
 

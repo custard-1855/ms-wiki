@@ -1,6 +1,6 @@
 # ハープ
 
-![ハープ](../assets/images/database/artifacts/af/ハープ.png){ width="96" height="96" }
+![ハープ](../assets/images/database/hires/af/ハープ.png){ width="160" height="160" }
 
 ## 評価…A
 

@@ -1,6 +1,6 @@
 # アビス
 
-![アビス](../assets/images/database/artifacts/af/アビス.png){ width="96" height="96" }
+![アビス](../assets/images/database/hires/af/アビス.png){ width="160" height="160" }
 
 ## 評価…D
 

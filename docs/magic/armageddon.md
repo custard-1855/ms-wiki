@@ -1,6 +1,6 @@
 # アルマゲドン
 
-![Armageddon.n](../assets/images/magic/armageddon/armageddon.n.png){ width="475" height="456" }
+![アルマゲドン](../assets/images/database/hires/magic/アルマゲドン.png){ width="160" height="160" }
 
 ### 基本情報
 

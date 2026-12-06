@@ -1,6 +1,6 @@
 # ステンドグラス
 
-![ステンドグラス](../assets/images/database/artifacts/af/ステンドグラス.png){ width="96" height="96" }
+![ステンドグラス](../assets/images/database/hires/af/ステンドグラス.png){ width="160" height="160" }
 
 評価…A
 

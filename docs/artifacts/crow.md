@@ -1,6 +1,6 @@
 # カラス
 
-![カラス](../assets/images/database/artifacts/af/カラス.png){ width="96" height="96" }
+![カラス](../assets/images/database/hires/af/カラス.png){ width="160" height="160" }
 
 ## 評価…D
 

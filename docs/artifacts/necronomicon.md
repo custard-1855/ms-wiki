@@ -1,6 +1,6 @@
 # ネクロノミコン
 
-![ネクロノミコン](../assets/images/database/artifacts/af/ネクロノミコン.png){ width="96" height="96" }
+![ネクロノミコン](../assets/images/database/hires/af/ネクロノミコン.png){ width="160" height="160" }
 
 評価…E
 

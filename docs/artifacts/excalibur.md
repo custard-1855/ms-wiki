@@ -1,6 +1,6 @@
 # エクスカリバー
 
-![エクスカリバー](../assets/images/database/artifacts/af/エクスカリバー.png){ width="96" height="96" }
+![エクスカリバー](../assets/images/database/hires/af/エクスカリバー.png){ width="160" height="160" }
 
 ## 評価…B
 

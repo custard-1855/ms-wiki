@@ -1,6 +1,6 @@
 # アークエンジェル
 
-![アークエンジェル](../assets/images/database/synergies/アークエンジェル.png){ width="96" height="120" }
+![アークエンジェル](../assets/images/database/hires/synergies/アークエンジェル.png){ width="128" height="160" }
 
 ## 評価…A
 

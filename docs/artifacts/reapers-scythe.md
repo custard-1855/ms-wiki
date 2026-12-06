@@ -1,6 +1,6 @@
 # 死神の鎌
 
-![死神の鎌](../assets/images/database/artifacts/af/死神の鎌.png){ width="96" height="96" }
+![死神の鎌](../assets/images/database/hires/af/死神の鎌.png){ width="160" height="160" }
 
 ## 評価…S
 

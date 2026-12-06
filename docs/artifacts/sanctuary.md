@@ -1,6 +1,6 @@
 # 神聖不可侵
 
-![神聖不可侵](../assets/images/database/artifacts/af/神聖不可侵.png){ width="96" height="96" }
+![神聖不可侵](../assets/images/database/hires/af/神聖不可侵.png){ width="160" height="160" }
 
 ## 評価…A
 

@@ -1,6 +1,6 @@
 # 宝の地図
 
-![宝の地図](../assets/images/database/artifacts/af/宝の地図.png){ width="96" height="96" }
+![宝の地図](../assets/images/database/hires/af/宝の地図.png){ width="160" height="160" }
 
 ## 評価…A
 

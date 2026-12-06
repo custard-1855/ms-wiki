@@ -1,6 +1,6 @@
 # 千里眼
 
-![千里眼](../assets/images/database/artifacts/af/千里眼.png){ width="96" height="96" }
+![千里眼](../assets/images/database/hires/af/千里眼.png){ width="160" height="160" }
 
 ## 評価…B
 

@@ -1,6 +1,6 @@
 # 学士帽
 
-![学士帽](../assets/images/database/artifacts/af/学士帽.png){ width="96" height="96" }
+![学士帽](../assets/images/database/hires/af/学士帽.png){ width="160" height="160" }
 
 ## 評価…D
 

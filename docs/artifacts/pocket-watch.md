@@ -1,6 +1,6 @@
 # 懐中時計
 
-![懐中時計](../assets/images/database/artifacts/af/懐中時計.png){ width="96" height="96" }
+![懐中時計](../assets/images/database/hires/af/懐中時計.png){ width="160" height="160" }
 
 ## 評価…S
 

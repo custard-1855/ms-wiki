@@ -1,6 +1,6 @@
 # 歯車
 
-![歯車](../assets/images/database/artifacts/af/歯車.png){ width="96" height="96" }
+![歯車](../assets/images/database/hires/af/歯車.png){ width="160" height="160" }
 
 ## 評価…S
 

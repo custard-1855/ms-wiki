@@ -1,6 +1,6 @@
 # ヘイロー
 
-![ヘイロー](../assets/images/database/artifacts/af/ヘイロー.png){ width="96" height="96" }
+![ヘイロー](../assets/images/database/hires/af/ヘイロー.png){ width="160" height="160" }
 
 ## 評価…A
 

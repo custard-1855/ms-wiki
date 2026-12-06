@@ -1,6 +1,6 @@
 # ジョーカー
 
-![ジョーカー](../assets/images/database/artifacts/af/ジョーカー.png){ width="96" height="96" }
+![ジョーカー](../assets/images/database/hires/af/ジョーカー.png){ width="160" height="160" }
 
 ## 評価…B
 

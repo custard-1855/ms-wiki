@@ -1,6 +1,6 @@
 # コイン
 
-![コイン](../assets/images/database/artifacts/af/コイン.png){ width="96" height="96" }
+![コイン](../assets/images/database/hires/af/コイン.png){ width="160" height="160" }
 
 ## 評価…C
 

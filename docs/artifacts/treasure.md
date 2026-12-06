@@ -1,6 +1,6 @@
 # 金銀財宝
 
-![金銀財宝](../assets/images/database/artifacts/af/金銀財宝.png){ width="96" height="96" }
+![金銀財宝](../assets/images/database/hires/af/金銀財宝.png){ width="160" height="160" }
 
 ## 評価…A
 

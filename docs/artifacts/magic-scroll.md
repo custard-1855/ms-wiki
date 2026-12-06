@@ -1,6 +1,6 @@
 # 魔法スクロール
 
-![魔法スクロール](../assets/images/database/artifacts/af/魔法スクロール.png){ width="96" height="96" }
+![魔法スクロール](../assets/images/database/hires/af/魔法スクロール.png){ width="160" height="160" }
 
 ## 評価…A
 

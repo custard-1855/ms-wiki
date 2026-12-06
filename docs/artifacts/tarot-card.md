@@ -1,6 +1,6 @@
 # タロットカード
 
-![タロットカード](../assets/images/database/artifacts/af/タロットカード.png){ width="96" height="96" }
+![タロットカード](../assets/images/database/hires/af/タロットカード.png){ width="160" height="160" }
 
 ## 評価…C
 

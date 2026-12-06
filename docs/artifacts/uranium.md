@@ -1,6 +1,6 @@
 # ウラン
 
-![ウラニウム](../assets/images/database/artifacts/af/ウラニウム.png){ width="96" height="96" }
+![ウラニウム](../assets/images/database/hires/af/ウラニウム.png){ width="160" height="160" }
 
 ## 評価…B
 

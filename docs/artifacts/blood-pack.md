@@ -1,6 +1,6 @@
 # 血液パック
 
-![血液パック](../assets/images/database/artifacts/af/血液パック.png){ width="96" height="96" }
+![血液パック](../assets/images/database/hires/af/血液パック.png){ width="160" height="160" }
 
 ## 評価…A
 

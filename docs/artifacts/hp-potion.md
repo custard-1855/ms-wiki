@@ -1,6 +1,6 @@
 # HPポーション
 
-![HPポーション](../assets/images/database/artifacts/af/HPポーション.png){ width="96" height="96" }
+![HPポーション](../assets/images/database/hires/af/HPポーション.png){ width="160" height="160" }
 
 ## 評価…A
 

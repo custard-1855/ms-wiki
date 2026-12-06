@@ -1,6 +1,6 @@
 # 呪文のリュック
 
-![呪文のリュック](../assets/images/database/artifacts/af/呪文のリュック.png){ width="96" height="96" }
+![呪文のリュック](../assets/images/database/hires/af/呪文のリュック.png){ width="160" height="160" }
 
 ## 評価…B
 

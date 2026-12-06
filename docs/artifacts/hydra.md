@@ -1,6 +1,6 @@
 # ヒドラ
 
-![ヒドラ](../assets/images/database/artifacts/af/ヒドラ.png){ width="96" height="96" }
+![ヒドラ](../assets/images/database/hires/af/ヒドラ.png){ width="160" height="160" }
 
 ## 評価…A
 

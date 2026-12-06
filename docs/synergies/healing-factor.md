@@ -1,6 +1,6 @@
 # ヒーリングファクター
 
-![ヒーリングファクター](../assets/images/database/synergies/ヒーリングファクター.png){ width="96" height="120" }
+![ヒーリングファクター](../assets/images/database/hires/synergies/ヒーリングファクター.png){ width="128" height="160" }
 
 ## 評価…S
 

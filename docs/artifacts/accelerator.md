@@ -1,6 +1,6 @@
 # アクセラレータ
 
-![アクセラレータ](../assets/images/database/artifacts/af/アクセラレータ.png){ width="96" height="96" }
+![アクセラレータ](../assets/images/database/hires/af/アクセラレータ.png){ width="160" height="160" }
 
 ## 評価…S
 

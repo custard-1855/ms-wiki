@@ -1,6 +1,6 @@
 # サファイア
 
-![サファイア](../assets/images/database/artifacts/af/サファイア.png){ width="96" height="96" }
+![サファイア](../assets/images/database/hires/af/サファイア.png){ width="160" height="160" }
 
 ## 評価…C
 

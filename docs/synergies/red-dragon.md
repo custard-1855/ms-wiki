@@ -1,6 +1,6 @@
 # レッドドラゴン
 
-![レッドドラゴン](../assets/images/database/synergies/レッドドラゴン.png){ width="96" height="120" }
+![レッドドラゴン](../assets/images/database/hires/synergies/レッドドラゴン.png){ width="128" height="160" }
 
 ## 評価…×
 

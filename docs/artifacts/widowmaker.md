@@ -1,6 +1,6 @@
 # ウィドウメイカー
 
-![ウィドウメイカー](../assets/images/database/artifacts/af/ウィドウメイカー.png){ width="96" height="96" }
+![ウィドウメイカー](../assets/images/database/hires/af/ウィドウメイカー.png){ width="160" height="160" }
 
 ## 評価…
 

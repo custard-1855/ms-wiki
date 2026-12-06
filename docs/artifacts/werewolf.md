@@ -1,6 +1,6 @@
 # ウェアウルフ
 
-![ウェアウルフ](../assets/images/database/artifacts/af/ウェアウルフ.png){ width="96" height="96" }
+![ウェアウルフ](../assets/images/database/hires/af/ウェアウルフ.png){ width="160" height="160" }
 
 ## 評価…B
 

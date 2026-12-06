@@ -1,6 +1,6 @@
 # デスペラード
 
-![デスペラード](../assets/images/database/artifacts/af/デスペラード.png){ width="96" height="96" }
+![デスペラード](../assets/images/database/hires/af/デスペラード.png){ width="160" height="160" }
 
 ## 評価…D
 

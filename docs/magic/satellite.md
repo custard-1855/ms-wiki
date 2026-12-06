@@ -1,6 +1,6 @@
 # 衛星
 
-![Satellite.n](../assets/images/magic/satellite/satellite.n.png){ width="475" height="456" }
+![衛星](../assets/images/database/hires/magic/衛星.png){ width="160" height="160" }
 
 ### 基本情報
 

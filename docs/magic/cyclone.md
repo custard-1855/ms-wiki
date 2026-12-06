@@ -1,6 +1,6 @@
 # つむじ風
 
-![Cyclone.n](../assets/images/magic/cyclone/cyclone.n.png){ width="475" height="456" }
+![つむじ風](../assets/images/database/hires/magic/つむじ風.png){ width="160" height="160" }
 
 ### 基本情報
 

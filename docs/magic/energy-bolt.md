@@ -1,6 +1,6 @@
 # エネルギー弾
 
-![Energy Bolt.n](../assets/images/magic/energy-bolt/energy-bolt.n.png){ width="475" height="456" }
+![エネルギー弾](../assets/images/database/hires/magic/エネルギー弾.png){ width="160" height="160" }
 
 ### 基本情報
 

@@ -1,6 +1,6 @@
 # オキュラス
 
-![オキュラス](../assets/images/database/artifacts/af/オキュラス.png){ width="96" height="96" }
+![オキュラス](../assets/images/database/hires/af/オキュラス.png){ width="160" height="160" }
 
 ## 評価…C
 

@@ -1,6 +1,6 @@
 # 肉
 
-![肉](../assets/images/database/artifacts/af/肉.png){ width="96" height="96" }
+![肉](../assets/images/database/hires/af/肉.png){ width="160" height="160" }
 
 ## 評価…S
 

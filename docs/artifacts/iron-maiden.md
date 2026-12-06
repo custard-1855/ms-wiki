@@ -1,6 +1,6 @@
 # アイアンメイデン
 
-![アイアンメイデン](../assets/images/database/artifacts/af/アイアンメイデン.png){ width="96" height="96" }
+![アイアンメイデン](../assets/images/database/hires/af/アイアンメイデン.png){ width="160" height="160" }
 
 ## 評価…D
 

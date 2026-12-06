@@ -1,6 +1,6 @@
 # 契約の箱
 
-![契約の箱](../assets/images/database/artifacts/af/契約の箱.png){ width="96" height="96" }
+![契約の箱](../assets/images/database/hires/af/契約の箱.png){ width="160" height="160" }
 
 ## 評価…S
 

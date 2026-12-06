@@ -1,6 +1,6 @@
 # クモの巣
 
-![クモの巣](../assets/images/database/artifacts/af/クモの巣.png){ width="96" height="96" }
+![クモの巣](../assets/images/database/hires/af/クモの巣.png){ width="160" height="160" }
 
 ## 評価…S
 

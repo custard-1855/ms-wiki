@@ -1,6 +1,6 @@
 # ネクサス
 
-![ネクサス](../assets/images/database/artifacts/af/ネクサス.png){ width="96" height="96" }
+![ネクサス](../assets/images/database/hires/af/ネクサス.png){ width="160" height="160" }
 
 ## 評価…
 

@@ -1,6 +1,6 @@
 # バリスタ
 
-![バリスタ](../assets/images/database/artifacts/af/バリスタ.png){ width="96" height="96" }
+![バリスタ](../assets/images/database/hires/af/バリスタ.png){ width="160" height="160" }
 
 ## 評価…E
 

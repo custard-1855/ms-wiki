@@ -1,6 +1,6 @@
 # ルビー
 
-![ルビー](../assets/images/database/artifacts/af/ルビー.png){ width="96" height="96" }
+![ルビー](../assets/images/database/hires/af/ルビー.png){ width="160" height="160" }
 
 ## 評価…D
 

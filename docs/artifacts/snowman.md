@@ -1,6 +1,6 @@
 # 雪だるま
 
-![雪だるま](../assets/images/database/artifacts/af/雪だるま.png){ width="96" height="96" }
+![雪だるま](../assets/images/database/hires/af/雪だるま.png){ width="160" height="160" }
 
 ## 評価…B
 
