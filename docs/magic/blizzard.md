@@ -16,9 +16,9 @@
 | --- |
 | 吹雪を発動中、すべての敵の移動速度を1秒毎に3%減少させる。<br>移動速度減少の効果は吹雪の発動が終了すると初期化される。<br>数+30%<br>融合魔法:[冬の嵐](winter-storm.md)の習得に必要。 |
 | 流れ星 |
-| 吹雪の落下速度が遅くなる。<br>ダメージ2倍、サイズ1.35倍<br>数<span style="color: #F54738">-50%</span>、生成間隔<span style="color: #F54738">2倍</span><br>融合魔法:[戦争気候](war-climate.md)、[軌道爆撃](orbital-bombardment.md)、[大衝突](great-collision.md)の習得に必要。 |
+| 吹雪の落下速度が遅くなる。<br>ダメージ2倍、サイズ1.35倍<br>数<span class="em">-50%</span>、生成間隔<span class="em">2倍</span><br>融合魔法:[戦争気候](war-climate.md)、[軌道爆撃](orbital-bombardment.md)、[大衝突](great-collision.md)の習得に必要。 |
 | 火災 |
-| 吹雪が2回連続して爆発し、爆発ごとにダメージが10%減る<br><span style="color: #F54738">氷結能力は失われる。</span>生成間隔-30%、生成半径-30%<br>融合魔法:[エーテル放火](ether-arson.md)の習得に必要。 |
+| 吹雪が2回連続して爆発し、爆発ごとにダメージが10%減る<br><span class="em">氷結能力は失われる。</span>生成間隔-30%、生成半径-30%<br>融合魔法:[エーテル放火](ether-arson.md)の習得に必要。 |
 
 ### 使い方
 

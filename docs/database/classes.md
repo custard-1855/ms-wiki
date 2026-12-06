@@ -1,6 +1,6 @@
 # クラス
 
-**<span style="color: #F54738">大体の疑問は[よくある質問](../guide/faq.md)で解決しますよ！</span>**
+**<span class="em">大体の疑問は[よくある質問](../guide/faq.md)で解決しますよ！</span>**
 
 ## クラスについて
 
@@ -29,7 +29,7 @@
 | ![氷結師クラス.n](../assets/images/database/classes/氷結師クラス.n.png){ width="40" height="40" } | 氷結師 | A | 2 | [霜柱](../magic/frost-nova.md)Lv+1 | ダメージ量5%追加/3Lv | 霜柱Lv+1 | 霜柱のクールタイム-20% | 霜柱のサイズ+25% | 霜柱のダメージ量+20% |
 | ![呪術師クラス.n](../assets/images/database/classes/呪術師クラス.n.png){ width="40" height="40" } | 呪術師 | C | 8 | [落雷](../magic/thunderstorm.md)Lv+1 | ダメージ量5%追加/3Lv | 落雷Lv+1 | 落雷のクールタイム-20% | 落雷数+35% | 落雷のダメージ量+20% |
 | ![ウォーロッククラス.n](../assets/images/database/classes/ウォーロッククラス.n.png){ width="40" height="40" } | ウォーロック | C | 5 | [隕石落下](../magic/meteor.md)Lv+1 | ダメージ量5%追加/3Lv | 隕石落下Lv+1 | 隕石落下のクールタイム-20% | 隕石落下数+1 | 隕石落下のダメージ量+20% |
-| ![魔道学者クラス.n](../assets/images/database/classes/魔道学者クラス.n.png){ width="40" height="40" } | 魔導学者 | B | 1 | [魔力弾](../magic/magic-bolt.md)Lv+1 | 全魔法のダメージ量1%追加/1Lv、魔法の選択肢<span style="color: #F54738">-2</span>、マナ回収が<span style="color: #F54738">使用不可</span>になる | 知能Lv+1 | マナ獲得量+10% | 攻撃力増幅+10% | 攻撃力+5% |
+| ![魔道学者クラス.n](../assets/images/database/classes/魔道学者クラス.n.png){ width="40" height="40" } | 魔導学者 | B | 1 | [魔力弾](../magic/magic-bolt.md)Lv+1 | 全魔法のダメージ量1%追加/1Lv、魔法の選択肢<span class="em">-2</span>、マナ回収が<span class="em">使用不可</span>になる | 知能Lv+1 | マナ獲得量+10% | 攻撃力増幅+10% | 攻撃力+5% |
 | ![召喚師クラス.n](../assets/images/database/classes/召喚師クラス.n.png){ width="40" height="40" } | 召喚師 | A | 4 | [精霊](../magic/spirit.md)Lv+1 | ダメージ量5%追加/3Lv | 精霊Lv+1 | 精霊のクールタイム-20% | 精霊数+35% | 精霊のダメージ量+20% |
 | ![ビショップクラス.n](../assets/images/database/classes/ビショップクラス.n.png){ width="40" height="40" } | ビショップ | S | 2 | [魔力弾](../magic/magic-bolt.md)&[シールド](../magic/shield.md)Lv+1 | 攻撃力増幅値+10%/1有効シールド数 | 守護天使Lv+1 | シールドのクールタイム-20% | シールドの最大数+1 | 受けるダメージ量-5% |
 | ![神秘術師クラス.n](../assets/images/database/classes/神秘術師クラス.n.png){ width="40" height="40" } | 神秘術師 | A | 5 | [怪光線](../magic/arcane-ray.md)Lv+1 | ダメージ量5%追加/3Lv | 怪光線Lv+1 | 怪光線のクールタイム-20% | 怪光線数+35% | 怪光線のダメージ量+20% |
