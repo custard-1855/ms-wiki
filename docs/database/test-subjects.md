@@ -10,7 +10,7 @@
 
 以下は実験体の名称、持ち込めるAF、常在効果の一覧です。
 
-特に強力な実験体はTier<span style="color: #0068b7">**A**</span>、<span style="color: #b33e5c">**S**</span>として色を変更しています。
+特に強力な実験体はTier<span class="rank-a">**A**</span>、<span class="rank-s">**S**</span>として色を変更しています。
 
 ## 実験体一覧
 
@@ -18,7 +18,7 @@
 | --- | --- | --- | --- |
 | ![魔法使い.n](../assets/images/database/test-subjects/魔法使い.n.png){ width="54" height="72" } | 魔法使い | 魔弾の射手 | [魔力弾](../magic/magic-bolt.md)ダメージ量5%増加 |
 | ![天文学者.n](../assets/images/database/test-subjects/天文学者.n.png){ width="54" height="72" } | 天文学者 | コアエネルギー | [衛星](../magic/satellite.md)ダメージ量5%増加 |
-| ![氷結師.n](../assets/images/database/test-subjects/氷結師.n.png){ width="54" height="72" } | <span style="color: #0068b7">**氷結師**</span> | ムーンクリスタル | [霜柱](../magic/frost-nova.md)ダメージ量5%増加 |
+| ![氷結師.n](../assets/images/database/test-subjects/氷結師.n.png){ width="54" height="72" } | <span class="rank-a">**氷結師**</span> | ムーンクリスタル | [霜柱](../magic/frost-nova.md)ダメージ量5%増加 |
 | ![呪術師.n](../assets/images/database/test-subjects/呪術師.n.png){ width="54" height="72" } | 呪術師 | ミョルニル | [落雷](../magic/thunderstorm.md)ダメージ量5%増加 |
 | ![ウォーロック.n](../assets/images/database/test-subjects/ウォーロック.n.png){ width="54" height="72" } | ウォーロック | 次元の扉 | [隕石落下](../magic/meteor.md)ダメージ量5%増加 |
 | ![魔道学者.n](../assets/images/database/test-subjects/魔道学者.n.png){ width="54" height="72" } | 魔道学者 | 魔晶石 | 攻撃力2%増加 |
@@ -33,11 +33,11 @@
 | ![魔女.n](../assets/images/database/test-subjects/魔女.n.png){ width="54" height="72" } | 魔女 | 硫黄 | [溶岩地帯](../magic/lava-zone.md)ダメージ量5%増加 |
 | ![電荷術師.n](../assets/images/database/test-subjects/電荷術師.n.png){ width="54" height="72" } | 電荷術師 | ロボット | [感電地帯](../magic/electric-zone.md)ダメージ量5%増加 |
 | ![調律者.n](../assets/images/database/test-subjects/調律者.n.png){ width="54" height="72" } | 調律者 | 萬波息笛 | [津波](../magic/tsunami.md)ダメージ量5%増加 |
-| ![大魔法使い.n](../assets/images/database/test-subjects/大魔法使い.n.png){ width="54" height="72" } | <span style="color: #b33e5c">**大魔法使い**</span> | 黒猫 | すべての魔法のクールタイム1%減少 |
+| ![大魔法使い.n](../assets/images/database/test-subjects/大魔法使い.n.png){ width="54" height="72" } | <span class="rank-s">**大魔法使い**</span> | 黒猫 | すべての魔法のクールタイム1%減少 |
 | ![考古学者.n](../assets/images/database/test-subjects/考古学者.n.png){ width="54" height="72" } | 考古学者 | ピラミッド | アイテム獲得半径5%増加 |
 | ![魔術師.n](../assets/images/database/test-subjects/魔術師.n.png){ width="54" height="72" } | 魔術師 | エーテル矢 | クリティカル率1%増加 |
 | ![メイジ.n](../assets/images/database/test-subjects/メイジ.n.png){ width="54" height="72" } | メイジ | 雪華の冠 | [吹雪](../magic/blizzard.md)ダメージ量5%増加 |
 | ![戦闘魔法使い.n](../assets/images/database/test-subjects/戦闘魔法使い.n.png){ width="54" height="72" } | 戦闘魔法使い | ゲイ・ボルグ | [閃光ショック](../magic/flash-shock.md)ダメージ量5%増加 |
 | ![ウォーロード.n](../assets/images/database/test-subjects/ウォーロード.n.png){ width="54" height="72" } | ウォーロード | 龍の息吹 | [焼却](../magic/incineration.md)ダメージ量5%増加 |
 | ![黒魔法使い.n](../assets/images/database/test-subjects/黒魔法使い.n.png){ width="54" height="72" } | 黒魔法使い | エクソシズム | すべての魔法の大きさ2%増加 |
-| ![ジャック・オー・ランタン.n](../assets/images/database/test-subjects/ジャック・オー・ランタン.n.png){ width="54" height="72" } | <span style="color: #0068b7">**ジャック・オー・ランタン**</span> | ランタン | 回避率1%増加 |
+| ![ジャック・オー・ランタン.n](../assets/images/database/test-subjects/ジャック・オー・ランタン.n.png){ width="54" height="72" } | <span class="rank-a">**ジャック・オー・ランタン**</span> | ランタン | 回避率1%増加 |

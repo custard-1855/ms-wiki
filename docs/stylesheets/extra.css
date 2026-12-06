@@ -78,32 +78,90 @@
   cursor: pointer;
 }
 
-/* tier バッジ (javascripts/tables.js が付ける) */
+/* 色は冠位十二階の順 (紫・青・赤・黄・白・黒) の 6 色だけにそろえる。
+   tier (S A B C D E) と、AF のレア度 (レジェンド スペシャル エピック レア) は、同じ色の並びを使う。
+   高い方から: 紫 > 青 > 赤 > 黄 > 白 > 黒 */
+:root {
+  --rank-purple: #6d3fb2;
+  --rank-blue: #2b62c8;
+  --rank-red: #c0392b;
+  --rank-yellow: #e3b100;
+  --rank-white: #e6e6e6;
+  --rank-black: #2e2e2e;
+  /* 文字の色 (背景が明るい/暗いときに読める濃さ) */
+  --rank-purple-text: #6d3fb2;
+  --rank-blue-text: #1f5bc4;
+  --rank-red-text: #c0392b;
+  --rank-yellow-text: #8a6700;
+}
+[data-md-color-scheme="slate"] {
+  --rank-purple-text: #bba0f2;
+  --rank-blue-text: #86b4ff;
+  --rank-red-text: #ff8f84;
+  --rank-yellow-text: #f0c94a;
+}
+
+/* tier バッジ (javascripts/tables.js が付ける): 文字が 1 つの、角の丸い正方形 */
 .tier {
-  display: inline-block;
-  min-width: 1.6em;
-  padding: 0 0.4em;
-  border-radius: 0.2rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 1.7em;
+  height: 1.7em;
+  border-radius: 0.3em;
   color: #fff;
   font-weight: 700;
-  line-height: 1.6;
-  text-align: center;
+  line-height: 1;
+  box-shadow: inset 0 -0.12em 0 rgba(0, 0, 0, 0.18);
 }
 .tier + .tier {
   margin-left: 0.2em;
 }
 .tier--sub {
+  width: 1.45em;
+  height: 1.45em;
   font-size: 0.85em;
   opacity: 0.85;
 }
-.tier-s { background: #b33e5c; }
-.tier-a { background: #0068b7; }
-.tier-b { background: #2e8b57; }
-.tier-c { background: #a07a10; }
-.tier-d { background: #8a5a44; }
-.tier-e { background: #6b7a8a; }
-.tier-x { background: #3a3a3a; }
-[data-md-color-scheme="slate"] .tier-x { background: #000; }
+.tier-s { background: var(--rank-purple); }
+.tier-a { background: var(--rank-blue); }
+.tier-b { background: var(--rank-red); }
+.tier-c { background: var(--rank-yellow); color: #2a2100; }
+.tier-d { background: var(--rank-white); color: #333; }
+.tier-e { background: var(--rank-black); }
+.tier-x { background: var(--rank-black); opacity: 0.55; }
+/* 黒のバッジは、ダークモードの背景と同化するので枠をつける */
+[data-md-color-scheme="slate"] .tier-e,
+[data-md-color-scheme="slate"] .tier-x {
+  box-shadow: inset 0 0 0 1px #7a7a7a;
+}
+
+/* 文字として書く tier の色 (A=青、S=紫) */
+.rank-a { color: var(--rank-blue-text); }
+.rank-s { color: var(--rank-purple-text); }
+
+/* AF のレア度の文字色 (docs の <span class="rarity-…">)。ノーマルは色をつけない */
+.rarity-legend { color: var(--rank-purple-text); }
+.rarity-special { color: var(--rank-blue-text); }
+.rarity-epic { color: var(--rank-red-text); }
+.rarity-rare { color: var(--rank-yellow-text); }
+
+/* 凡例 (snippets/legend.md) */
+.ms-legend {
+  margin: 1rem 0;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--md-typeset-table-color);
+  border-radius: 0.2rem;
+  font-size: 0.7rem;
+  line-height: 2;
+}
+.ms-legend p {
+  margin: 0;
+}
+.ms-legend .tier {
+  vertical-align: middle;
+}
 
 /* YouTube 埋め込み */
 .md-typeset iframe.video {
