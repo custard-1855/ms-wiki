@@ -926,3 +926,23 @@
 .md-header__button.md-logo img {
   border-radius: 22%;
 }
+
+/* 横に長い表は、はみ出している側の端に影を出して、スクロールできると分かるようにする。
+   端までスクロールすると影が消える (background-attachment: local のカバーで隠す)。
+   Material は表自体に背景色を付けて影を隠してしまうので、透明にする */
+.md-typeset table:not([class]) {
+  background-color: transparent;
+}
+:root {
+  --ms-scroll-shadow: rgba(0, 0, 0, 0.35);
+}
+[data-md-color-scheme="slate"] {
+  --ms-scroll-shadow: rgba(255, 255, 255, 0.3);
+}
+.md-typeset__scrollwrap {
+  background:
+    linear-gradient(to right, var(--md-default-bg-color) 30%, transparent) 0 0 / 2rem 100% no-repeat local,
+    linear-gradient(to left, var(--md-default-bg-color) 30%, transparent) 100% 0 / 2rem 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, var(--ms-scroll-shadow), transparent) 0 0 / 0.9rem 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, var(--ms-scroll-shadow), transparent) 100% 0 / 0.9rem 100% no-repeat scroll;
+}
