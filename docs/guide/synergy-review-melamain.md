@@ -16,9 +16,9 @@
 
 | 必要アーティファクト |
 | --- |
-| <span class="rarity-legend">魔剣</span>　<span class="rarity-epic">烙印</span>　<span class="rarity-epic">注視者の目</span>　<span class="rarity-epic">魔晶石</span> |
+| <span class="rarity-legend">魔剣</span>　<span class="rarity-epic">インプ</span>　<span class="rarity-epic">注視者の目</span>　<span class="rarity-epic">魔晶石</span> |
 | 効果 |
-| HPが25％以下になった敵を即死させる。 |
+| 魔剣の即時処理発動基準が25%に増加する。 |
 
 - 素材が結構重い、ただ現環境だと魔剣は輝くため再評価。硬い敵をより早く倒せるようになる。
 - 黒魔術師やアイアンメイデンの死体爆発を使うときは持ってて損はない、作れるかはわからないが。
@@ -35,7 +35,7 @@
 | --- |
 | <span class="rarity-legend">アイアンメイデン</span>　<span class="rarity-legend">女伯爵</span>　<span class="rarity-epic">カーニバル</span>　<span class="rarity-epic">ギロチン</span> |
 | 効果 |
-| 死体爆発のサイズ+15%。　死体爆発の威力が時々大きく強化される。 |
+| 敵を倒すと発生する爆発のサイズが増加し、時々威力が大きく強化される。 |
 
 - Legendary アーティファクトを2つも、しかも死体爆発に関係したものを取らされる割にはという感じ。
 - 黒魔術師の死体爆発を使うときはほしい素材ばかり、死体爆破が役に立つとは言い難いが。
@@ -50,11 +50,11 @@
 
 | 必要アーティファクト |
 | --- |
-| <span class="rarity-legend">ドラゴンの魔力</span>　<span class="rarity-legend">龍の心</span>　<span class="rarity-special">用言</span>　<span class="rarity-rare">ドラゴンの鱗</span> |
+| <span class="rarity-legend">ドラゴンの魔力</span>　<span class="rarity-legend">龍の心</span>　<span class="rarity-special">龍言</span>　<span class="rarity-rare">ドラゴンの鱗</span> |
 | 効果 |
 | 攻撃力、攻撃力増幅、すべての魔法ダメージ+40% |
 
-- Legendary アーティファクトが2つ必要、その上用言が必要。コストがキツいがSpecial アーティファクトが出やすくなったのでまだまし。
+- Legendary アーティファクトが2つ必要、その上龍言が必要。コストがキツいがSpecial アーティファクトが出やすくなったのでまだまし。
 - これを作るより[ガイア](../artifacts/gaia.md)や[タイタンの権能](../artifacts/titans-authority.md)、[超越体](../artifacts/transcendent.md)を取った方が手っ取り早い。
 
 ### ヴェノム
@@ -85,7 +85,7 @@
 | --- |
 | <span class="rarity-legend">エクスカリバー</span>　<span class="rarity-special">マーリンのマント</span>　<span class="rarity-epic">世界樹の葉</span>　<span class="rarity-rare">聖杯</span> |
 | 効果 |
-| エクスカリバーのオーラが拡大し、エクスカリバーの効果量が50%を下回らなくなる。　HP自動回復率0.1%増加 |
+| エクスカリバーの効果が1.5倍増加し、オーラ範囲が広くなる。　毎秒HP回復率0.1%増加 |
 
 - 弱い、エクスカリバー自体が雑魚だから仕方ない。
 - アーティファクト要求も高い。HP自動回復率0.1%増加は少なすぎる。
@@ -102,7 +102,7 @@
 | --- |
 | <span class="rarity-legend">アカシックレコード</span>　<span class="rarity-legend">キューブ</span>　<span class="rarity-epic">ピラミッド</span>　<span class="rarity-rare">フクロウ</span> |
 | 効果 |
-| 通常パッシブ魔法の効果量が30%増加する。 |
+| 通常パッシブ魔法の効果が25%増加する。 |
 
 - ステータスを底上げできるため強い、クールタイムや移動速度、持続時間などをかさましできる。
 - アーティファクト要求がすこし下がった。何故かピラミッドが見つけにくい。
@@ -168,9 +168,9 @@
 
 | 必要アーティファクト |
 | --- |
-| <span class="rarity-legend">デスペラード</span>　<span class="rarity-special">狩人</span>　カラス　ターゲットペーパー |
+| <span class="rarity-legend">デスペラード</span>　<span class="rarity-epic">烙印</span>　カラス　ターゲットペーパー |
 | 効果 |
-| デスペラード発動中は常にクリティカル発生。　クリティカル倍率+50% |
+| 敵を倒すたびにデスペラードの残りクールタイムが0.2%ずつ減少する。 |
 
 - クリティカルを上げてるときは強い、比較的作りやすいのも強み。けどそんなに感。
 - 余談だがデッドアイ発動中はクリティカル率のステータスが100%になるが、ウィドウメーカーには適応されないので注意されたし。
@@ -256,7 +256,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span class="rarity-legend">超越体</span>　<span class="rarity-special">マトリックス</span>　<span class="rarity-epic">マナ回路</span>　<span class="rarity-rare">マナフレイム</span> |
+| <span class="rarity-legend">超越体</span>　<span class="rarity-special">フェアリー</span>　<span class="rarity-epic">スターライト</span>　<span class="rarity-rare">マナフレイム</span> |
 | 効果 |
 | すべての魔法のダメージ増加率×1.25 |
 
@@ -280,7 +280,7 @@
 - ちゃんと強くていい効果、しかもクールタイム減らしてくれるおまけつき。
 - アーティファクト要求が高い、さあ頑張ろうぜ！
 
-### モナー
+### モナーク
 
 <span style="color: red">imageプラグインエラー : ご指定のファイルが見つかりません。ファイル名を確認して、再度指定してください。 (モナーク.png)</span>
 
@@ -292,7 +292,7 @@
 | --- |
 | <span class="rarity-legend">王冠</span>　<span class="rarity-epic">ダイヤモンド</span>　サファイア　ルビー |
 | 効果 |
-| 所持中の通常AF1つにつき攻撃力+1%、Rare AF1つにつき攻撃力+2% |
+| 所持中の通常AF1つにつき攻撃力+1%、Rare AF1つにつき攻撃力+3% |
 
 - 火力底上げとしてかなーり強い。
 - ダイヤモンドは見つけたら取ろう、あとルビーとサファイアはスルーされがちなのでほしい時に無いなんてことがないようにしよう。
@@ -307,9 +307,9 @@
 
 | 必要アーティファクト |
 | --- |
-| <span style="color: red">ロンギヌスの窓</span>　<span class="rarity-epic">雷</span>　<span class="rarity-rare">聖杯</span>　<span class="rarity-rare">十字架</span> |
+| <span style="color: red">ロンギヌスの槍</span>　<span class="rarity-epic">スターライト</span>　<span class="rarity-rare">聖杯</span>　<span class="rarity-rare">十字架</span> |
 | 効果 |
-| ロンギヌスの窓による雷が1つに統合され、強化される。 |
+| ロンギヌスの槍による雷が1つに統合され、強化される。 |
 
 - ぶっちゃけクールタイムが減らないからそんなに感、気絶できるのはちょいえらい。
 - 遺物箱の中身がサイボーグ、ネクロノミコン、ロンギヌスだったら窓とって目指してもいい。
@@ -324,9 +324,9 @@
 
 | 必要アーティファクト |
 | --- |
-| <span class="rarity-special">結界</span>　<span class="rarity-epic">イージス</span>　<span class="rarity-rare">マナシールド</span>　<span class="rarity-rare">フォースシールド</span> |
+| <span class="rarity-special">結界</span>　<span class="rarity-epic">イージス</span>　<span class="rarity-rare">マナシールド</span>　<span class="rarity-rare">フォースフィールド</span> |
 | 効果 |
-| 無敵状態時、攻撃力増幅+50%。　被ダメージ量-5% |
+| 無敵状態時、攻撃力増幅+100%。　被ダメージ量-5% |
 
 - 被ダメ減少偉い、無敵時間時に火力伸ばしてくれるのも強い。
 - これも素材がほぼほぼ必須アイテムだから気付いたらできてる、ただ結界の入手は容易ではない。
@@ -341,9 +341,9 @@
 
 | 必要アーティファクト |
 | --- |
-| <span class="rarity-special">ASI</span>　<span class="rarity-special">特異点</span>　<span class="rarity-epic">オキュラス</span>　<span class="rarity-rare">学士帽</span> |
+| <span class="rarity-special">マトリックス</span>　<span class="rarity-special">特異点</span>　<span class="rarity-special">ASI</span>　<span class="rarity-epic">オキュラス</span> |
 | 効果 |
-| 攻撃力増幅+50% |
+| マトリックスの効果分だけ攻撃力が増加＆増幅される。 |
 
 - 効果がシンプルすぎる、もうちょいなんかほしい…と思ってたら素材追加と共に効果量が2倍に成りました。
 - なんでかASIと特異点よりオキュラスのが出にくい、ホントになんで？
@@ -358,7 +358,7 @@
 | --- |
 | <span class="rarity-special">宝の地図</span>　<span class="rarity-epic">鍵束</span>　<span class="rarity-rare">ミミック</span>　呪文のリュック |
 | 効果 |
-| ランダムな地点に通常宝箱を2つ生成する。 |
+| ランダムな地点に宝箱を2つ生成する。 |
 
 - 宝箱生成は嬉しい、しかも二つも。だけどせめて近くに出してほしい。
 - アーティファクト要求が地味に高い、まぁ仕方なし。
@@ -373,9 +373,9 @@
 
 | 必要アーティファクト |
 | --- |
-| <span class="rarity-special">ウェアウルフ</span>　<span class="rarity-special">狩人</span>　<span class="rarity-rare">肉</span> |
+| <span class="rarity-legend">イクリプス</span>　<span class="rarity-special">ウェアウルフ</span>　<span class="rarity-special">狩人</span>　<span class="rarity-epic">注視者の目</span> |
 | 効果 |
-| 狂乱のルーン発動中、追加ダメージ+25%。　クリティカル率+3% |
+| 狂乱のルーンが非活性状態でも効果が適用され、活性状態では25%の追加ダメージを与える。 |
 
 - 効果がいまいち実感できない、アーティファクト要求が高い、以上。
 - 余談、アイコンが初見だと融合魔法に見える。
@@ -390,7 +390,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span class="rarity-special">暗殺</span>　<span class="rarity-epic">カーニバル</span>　<span class="rarity-rare">舞踏会の仮面</span>　影のマント |
+| <span class="rarity-legend">ウィドウメイカー</span>　<span class="rarity-special">暗殺</span>　<span class="rarity-epic">カーニバル</span>　<span class="rarity-rare">舞踏会の仮面</span>　影のマント |
 | 効果 |
 | クリティカル倍率×1.25 |
 
@@ -407,9 +407,9 @@
 
 | 必要アーティファクト |
 | --- |
-| <span class="rarity-special">おもちゃの城</span>　<span style="color: red">怪しいポーション</span>　<span class="rarity-epic">ユニコーン</span>　童話 |
+| <span class="rarity-special">おもちゃの城</span>　<span class="rarity-special">フェアリー</span>　<span class="rarity-epic">ユニコーン</span>　童話 |
 | 効果 |
-| 全ての敵とキャラクターのサイズ-9% |
+| すべての敵とキャラクターのサイズが9%小さくなる。　すべての敵の最大HPが9%減少する。 |
 
 - 出ました！クッソ強いのにアーティファクト要求終わってるシナジー。
 - ~~ほぼ役目を終えた[おもちゃの城](../artifacts/toy-castle.md)、最悪のデバフアイテム[怪しいポーション](../artifacts/suspicious-potion.md)、ろくに出てこない[ユニコーン](../artifacts/unicorn.md)...~~全部出やすくなった気がします。
@@ -444,7 +444,7 @@
 | --- |
 | <span class="rarity-special">プラズマ</span>　<span class="rarity-special">サイボーグ</span>　<span class="rarity-rare">歯車</span> |
 | 効果 |
-| プラズマのデメリットが消滅する。攻撃力20%増加 |
+| プラズマとサイボーグのデバフが解除される。 |
 
 - まごうことなきカス、ヒーファク殺し、どこ見とんねん。
 - なぜかサイボーグのデメリットを取ることができない。ほんとになんでなん？
@@ -479,7 +479,7 @@
 | --- |
 | <span class="rarity-special">幾何学</span>、<span class="rarity-rare">フクロウ</span>、<span class="rarity-rare">学士帽</span>、魔法の古書 |
 | 効果 |
-| 成長強化魔法のレベル上限+10。　マナ獲得量+25% |
+| 最大レベル以降に適用される追加レベルの上限が10増加する。　マナ獲得量+25% |
 
 - こいつはすごいですよ！最大レベルまでの必要経験値がめちゃくちゃ増えるのでマナシールドやマーリンのマントをフルで使うのが困難になります！ジーニアス！！
 - 評価の低い幾何学を全然救えてないうえ学士帽を取らされます！幾何学を救ってくれ！
@@ -564,7 +564,7 @@
 
 | 必要アーティファクト |
 | --- |
-| <span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">ピラミッド</span>、<span class="rarity-rare">ハーモニー</span>、ハープ |
+| <span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">インプ</span>、<span class="rarity-rare">ハーモニー</span>、ハープ |
 | 効果 |
 | パンドラの箱が発動した魔法の威力2倍 |
 
@@ -600,7 +600,7 @@
 | --- |
 | <span class="rarity-epic">戦争の旗</span>、<span class="rarity-epic">攻城ハンマー</span>、<span class="rarity-rare">ゴーレムの核</span>、<span class="rarity-rare">歯車</span> |
 | 効果 |
-| 戦争の旗の効果量が即時最大となる。　攻撃力+15% |
+| 戦争の旗の効果量が即時最大となる。　攻撃力+20% |
 
 - そんなに強くもなければサブ効果もそこまで嬉しくない。
 - 終盤は動いてないと生き残れないので嬉しくない。
