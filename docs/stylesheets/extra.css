@@ -946,3 +946,27 @@
     radial-gradient(farthest-side at 0 50%, var(--ms-scroll-shadow), transparent) 0 0 / 0.9rem 100% no-repeat scroll,
     radial-gradient(farthest-side at 100% 50%, var(--ms-scroll-shadow), transparent) 100% 0 / 0.9rem 100% no-repeat scroll;
 }
+
+/* 「特性と評価」の列 (魔法の表): 1 行 = バッジ + 特性名。行どうしに余白をとる */
+.ms-trait {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+}
+.ms-trait + .ms-trait {
+  margin-top: 0.5em;
+}
+
+/* スマホ幅では表のセルの余白を詰めて、横にはみ出しにくくする */
+@media screen and (max-width: 59.99em) {
+  .md-typeset table:not([class]) th,
+  .md-typeset table:not([class]) td {
+    padding: 0.6em 0.7em;
+  }
+  .md-typeset table:not([class]) th {
+    min-width: 0;
+  }
+  .md-typeset table:not([class]) td.ms-traits {
+    min-width: 7.2rem;
+  }
+}
