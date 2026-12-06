@@ -69,6 +69,7 @@ extra_javascript:
   - javascripts/shout.js
   - javascripts/overview.js
   - javascripts/top.js
+  - javascripts/zoom.js
 
 markdown_extensions:
   - attr_list
