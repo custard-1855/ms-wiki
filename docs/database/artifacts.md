@@ -32,189 +32,190 @@ wiki内記事へのご意見・ご要望はdiscordにて受付中です。
 - ゲーム終盤で評価が変わる場合は<span class="rank-a">**A**</span>(<span class="rank-s">**S**</span>)という風に、ゲーム終盤での評価を()の中に表記しています。
 - ×はEより下、最悪、ゴミという意味です。
 
-| レア度 | 名称 | tier | 優先度 | 効果 | シナジー |
-| --- | --- | --- | --- | --- | --- |
-| Normal | [血液パック](../artifacts/blood-pack.md) | <span class="rank-a">**A**</span> | 2 | 最大HP+30%、1秒当たりのHP回復率+0.3% | ヒーリングファクター |
-| Normal | [影のマント](../artifacts/shadow-cloak.md) | <span class="rank-a">**A**</span> | 7 | 回避率+10% | ハートブレイカー |
-| Normal | [火薬](../artifacts/gunpowder.md) | C | 2 | 全ての魔法のサイズ+10% | ニュークリア |
-| Normal | [呪文のリュック](../artifacts/spell-backpack.md) | B | 2 | アイテム獲得半径+50% | トレジャーハンター |
-| Normal | [標本](../artifacts/specimen.md) | D | 2 | 敵の最大HP-3% | ヴェノム |
-| Normal | [ルビー](../artifacts/ruby.md) | D | 1 | 攻撃力+12% | モナーク |
-| Normal | [標的紙](../artifacts/target-paper.md) | D | 4 | クリティカル率+6% | デッドアイ |
-| Normal | [HPポーション](../artifacts/hp-potion.md) | <span class="rank-a">**A**</span> | 3 | HPが25%を下回った時、3秒かけてHPを50%回復(クールタイム:50秒) | エリクサー |
-| Normal | [ほうき](../artifacts/broom.md) | <span class="rank-a">**A**</span> | 1 | 移動速度+10% | ゼロバック |
-| Normal | マンドレイク | <span class="rank-a">**A**</span> | 4 | ライフオーブの回復量+50% | エリクサー |
-| Normal | [魔法スクロール](../artifacts/magic-scroll.md) | <span class="rank-a">**A**</span> | 6 | 攻撃力+10%、全ての魔法のクールタイム-3% | 第5元素 |
-| Normal | [虹](../artifacts/rainbow.md) | D | 5 | クリティカル倍率+30% | トリックスター |
-| Normal | 松明 | E |  | [火炎球](../magic/fireball.md)、[焼却](../magic/incineration.md)のクールタイム-15% | 習熟(火炎球、焼却) |
-| Normal | 避雷針 | E |  | [落雷](../magic/thunderstorm.md)、[電気ショック](../magic/electric-shock.md)のクールタイム-15% | 習熟（落雷、電気ショック） |
-| Normal | [雪だるま](../artifacts/snowman.md) | B | 1 | [吹雪](../magic/blizzard.md)、[霜柱](../magic/frost-nova.md)のクールタイム-15% | 習熟（吹雪、霜柱） |
-| Normal | 蛍 | E |  | [精霊](../magic/spirit.md)の数+2 | 習熟（精霊） |
-| Normal | ガラス玉 | E |  | [衛星](../magic/satellite.md)の数+2 | 習熟（衛星） |
-| Normal | 水晶プリズム | E |  | [怪光線](../magic/arcane-ray.md)の数+2 | 習熟（怪光線） |
-| Normal | [カラス](../artifacts/crow.md) | D | 3 | クリティカル率+3%、クリティカル倍率+25% | デッドアイ、ブッチャー |
-| Normal | [サファイア](../artifacts/sapphire.md) | C | 1 | マナ獲得量+12% | モナーク、ジン |
-| Normal | [ハープ](../artifacts/harp.md) | <span class="rank-a">**A**</span> | 8 | 全ての魔法の持続時間+12% | カオス |
-| Normal | [魔法の古書](../artifacts/ancient-grimoire.md) | <span class="rank-a">**A**</span> | 5 | 全ての魔法のクールタイム-5% | ジーニアス |
-| <span class="rarity-rare">Rare</span> | [ウイルス](../artifacts/virus.md) | C | 1 | エリートモンスターの最大HP-10% | ヴェノム |
-| <span class="rarity-rare">Rare</span> | [肉](../artifacts/meat.md) | <span class="rank-s">**S**</span> | 4 | プレイヤーの近くにライフオーブ生成(クールタイム:30秒) | ブッチャー |
-| <span class="rarity-rare">Rare</span> | [歯車](../artifacts/gear.md) | <span class="rank-s">**S**</span> | 3 | 全ての**アーティファクト**のクールタイム-20%[^1] | アンドロイド、スチームパンク、ウォーマシン |
-| <span class="rarity-rare">Rare</span> | [砂時計](../artifacts/hourglass.md) | <span class="rank-a">**A**</span> | 7 | 全ての魔法のクールタイム-6% | クロノス |
-| <span class="rarity-rare">Rare</span> | [力場](../artifacts/force-field.md) | <span class="rank-s">**S**</span> | 2 | 受けたダメージを無効化し、3秒間無敵になる(クールタイム:60秒) | パラディン |
-| <span class="rarity-rare">Rare</span> | トーテム | E | × | [つむじ風](../magic/cyclone.md)のダメージ+30%、クールタイム-10% | 習熟（つむじ風） |
-| <span class="rarity-rare">Rare</span> | [四つ葉のクローバー](../artifacts/four-leaf-clover.md) | C | 3 | 同じ敵が5回ダメージを受けるたびに必ずクリティカルが発生する | トリックスター |
-| <span class="rarity-rare">Rare</span> | [バラ](../artifacts/rose.md) | B | 9 | HP75%以上の敵に10%の追加ダメージを与える | スナイパー、ブローカー |
-| <span class="rarity-rare">Rare</span> | [学士帽](../artifacts/graduation-cap.md) | D | 1 | 魔法の選択肢が4つになる確率+33% | ジーニアス |
-| <span class="rarity-rare">Rare</span> | [変異因子](../artifacts/mutagen.md) | C | 2 | 大型モンスターの最大体力−15% |  |
-| <span class="rarity-rare">Rare</span> | [十字架](../artifacts/cross.md) | <span class="rank-a">**A**</span> | 8 | 受けるダメージ量-12%、1秒当たりのHP回復率+0.3% | アークエンジェル、ゴッドハンド |
-| <span class="rarity-rare">Rare</span> | [ランタン](../artifacts/lantern.md) | <span class="rank-a">**A**</span> | 9 | マナオーブ獲得量[^2]+10%、アイテム獲得範囲+20% | ネクロマンサー |
-| <span class="rarity-rare">Rare</span> | [ドラゴンの鱗](../artifacts/dragon-scale.md) | <span class="rank-a">**A**</span> | 2 | 受けるダメージ量-30% | レッドドラゴン |
-| <span class="rarity-rare">Rare</span> | [マナシールド](../artifacts/mana-shield.md) | <span class="rank-a">**A**</span> | 1 | 現在のマナ比率の50%分だけ受けるダメージ量が減少する | パラディン |
-| <span class="rarity-rare">Rare</span> | [生体シールド](../artifacts/bio-shield.md) | <span class="rank-s">**S**</span> | 1 | ライフオーブ獲得時に超過回復分のHPが追加される、追加HPの最大値は元の最大HP量と等しい | ホムンクルス、ヒーリングファクター |
-| <span class="rarity-rare">Rare</span> | [オーロラ](../artifacts/aurora.md) | B | 7 | マナ獲得量+15% | ジン |
-| <span class="rarity-rare">Rare</span> | [ゴーレムの核](../artifacts/golem-core.md) | B | 3 | 瀕死状態になっても画面が赤くならなくなる。　HP+50% | アーキテクト、ウォーマシン |
-| <span class="rarity-rare">Rare</span> | 魔術の弾丸 | E | × | [魔力弾](../magic/magic-bolt.md)のダメージ+30%、数+1 | 習熟（魔力弾） |
-| <span class="rarity-rare">Rare</span> | 天体カレンダー | E | × | [隕石落下](../magic/meteor.md)が3回発生するたび、次の隕石落下のダメージ量が1.5倍上昇 | 習熟（隕石落下） |
-| <span class="rarity-rare">Rare</span> | バッテリー | E | × | [感電地帯](../magic/electric-zone.md)のダメージ+30%、ダメージ間隔-15% | 習熟（感電地帯） |
-| <span class="rarity-rare">Rare</span> | 魔法工学モジュール | E | × | [エネルギー弾](../magic/energy-bolt.md)が22%の確率で2個に分裂する | 習熟（エネルギー弾） |
-| <span class="rarity-rare">Rare</span> | [古木の杖](../artifacts/ancient-staff.md) | <span class="rank-a">**A**</span> | 10 | [魔法陣](../magic/magic-circle.md)のクールタイム-25% | 第5元素 |
-| <span class="rarity-rare">Rare</span> | [ハーモニー](../artifacts/harmony.md) | <span class="rank-a">**A**</span> | 5 | 全ての魔法のクールタイム-3%、持続時間+12% | カオス |
-| <span class="rarity-rare">Rare</span> | [マナフレイム](../artifacts/mana-flame.md) | B | 5 | 全ての魔法ダメージ+15% | アービター |
-| <span class="rarity-rare">Rare</span> | [呪文のマント](../artifacts/spell-cloak.md) | B | 8 | 攻撃力+18% | ドミナス |
-| <span class="rarity-rare">Rare</span> | [そよ風](../artifacts/breeze.md) | <span class="rank-a">**A**</span> | 3 | 回避率、移動速度+8% | ゼロバック |
-| <span class="rarity-rare">Rare</span> | [爆弾](../artifacts/bomb.md) | B | 4 | 攻撃力、全ての魔法のサイズ+8% | ニュークリア |
-| <span class="rarity-rare">Rare</span> | [レーダー](../artifacts/radar.md) | B | 6 | クリティカル率+9% | スナイパー |
-| <span class="rarity-rare">Rare</span> | 聖杯 | B | 2 | 1秒当たりのHP回復率+0.5% | アヴァロン、ゴッドハンド |
-| <span class="rarity-rare">Rare</span> | [舞踏会の仮面](../artifacts/masquerade-mask.md) | B | 1 | クリティカル率、回避率+5% | ハートブレイカー |
-| <span class="rarity-rare">Rare</span> | [ステンドグラス](../artifacts/stained-glass.md) | <span class="rank-a">**A**</span> | 6 | [ルーン](glossary.md)の効果持続時間+25% | アークエンジェル |
-| <span class="rarity-rare">Rare</span> | [ミミック](../artifacts/mimic.md) | D | 2 | 宝箱獲得時、爆発を起こして敵を攻撃し、周囲に10個のランダムアイテムを生成する | トレジャーハンター |
-| <span class="rarity-rare">Rare</span> | 手裏剣 | E | × | [魔力弾](../magic/magic-bolt.md)、[精霊](../magic/spirit.md)のクリティカル率+15% | 習熟（魔力弾、精霊） |
-| <span class="rarity-rare">Rare</span> | サラマンダー | E | × | [焼却](../magic/incineration.md)数+5、[溶岩地帯](../magic/lava-zone.md)数+1 | 習熟（焼却、溶岩地帯） |
-| <span class="rarity-rare">Rare</span> | [フクロウ](../artifacts/owl.md) | <span class="rank-a">**A**</span> | 4 | 現在レベル+3、マナ獲得量+10% | オラクル、ジーニアス |
-| <span class="rarity-epic">Epic</span> | [ダイヤモンド](../artifacts/diamond.md) | <span class="rank-a">**A**</span> | 10 | 攻撃力+10%、最大HP+20%、全ての魔法のクールタイム-3% | モナーク |
-| <span class="rarity-epic">Epic</span> | ギロチン | E | × | HP75%以上の敵に15%追加ダメージ | ナイトメア、スナイパー |
-| <span class="rarity-epic">Epic</span> | 電磁石 | E | × | 感電地帯、衛星ダメージ+50% | 習熟（衛星、感電地帯） |
-| <span class="rarity-epic">Epic</span> | [オキュラス](../artifacts/oculus.md) | C | 1 | アイテム獲得範囲30%ごとにクリティカル率+1%。　アイテム獲得範囲+30% | AGI |
-| <span class="rarity-epic">Epic</span> | [カーニバル](../artifacts/carnival.md) | <span class="rank-a">**A**</span> | 5 | 回避率3%ごとにクリティカル率+1%。　回避率+5% | ナイトメア、ハートブレイカー |
-| <span class="rarity-epic">Epic</span> | [魔晶石](../artifacts/mana-crystal.md) | C | 2 | 攻撃力+25% | エゴソード、ドミナス |
-| <span class="rarity-epic">Epic</span> | [タロットカード](../artifacts/tarot-card.md) | C | 4 | ランダムな3つの魔法を習得する[^3] | トリックスター |
-| <span class="rarity-epic">Epic</span> | [重力球](../artifacts/gravity-orb.md) | <span class="rank-s">**S**</span> | 4 | 波動を形成し、敵の移動速度を一瞬低下させる(クールタイム:20秒) | グラビティ |
-| <span class="rarity-epic">Epic</span> | [世界樹の葉](../artifacts/world-tree-leaf.md) | <span class="rank-s">**S**</span> | 7 | プレイヤーの近くに世界樹の果実生成(クールタイム:100秒) | アヴァロン、エリクサー |
-| <span class="rarity-epic">Epic</span> | [ムーンクリスタル](../artifacts/moon-crystal.md) | <span class="rank-s">**S**</span> | 3 | 1度でも氷結状態になった敵の移動速度-10%。　[霜柱](../magic/frost-nova.md)のダメージ+50% | 習熟（霜柱） |
-| <span class="rarity-epic">Epic</span> | [懐中時計](../artifacts/pocket-watch.md) | <span class="rank-s">**S**</span> | 5[^4] | 全ての魔法の持続時間+24% | スチームパンク |
-| <span class="rarity-epic">Epic</span> | パンドラの箱 | E | 1 | つむじ風、津波、隕石落下のうちランダムに1つ発動(クールタイム:5秒) | カオス |
-| <span class="rarity-epic">Epic</span> | [ゼンマイ装置](../artifacts/clockwork.md) | <span class="rank-s">**S**</span> | 5[^5] | 周囲の敵の動きを2秒間止める(クールタイム:18秒) | スチームパンク |
-| <span class="rarity-epic">Epic</span> | [クモの巣](../artifacts/spider-web.md) | <span class="rank-s">**S**</span> | 2 | すべての敵の移動速度-10% | グラビティ |
-| <span class="rarity-epic">Epic</span> | [二番目の心臓](../artifacts/second-heart.md) | <span class="rank-s">**S**</span> | 6 | 死亡時に復活できる数+1、最大HP+50% | ホムンクルス、ヒーリングファクター |
-| <span class="rarity-epic">Epic</span> | 魔法のステッキ | E | × | [精霊](../magic/spirit.md)の数1つ毎に[精霊](../magic/spirit.md)のダメージ+10%、[精霊](../magic/spirit.md)の数+2 | 習熟（精霊） |
-| <span class="rarity-epic">Epic</span> | [鍵束](../artifacts/key-ring.md) | <span class="rank-a">**A**</span> | 9 | 一般宝箱のアーティファクトを交換することができる(3回使用可能) | トレジャーハンター |
-| <span class="rarity-epic">Epic</span> | エーテル矢 | E | × | [魔力弾](../magic/magic-bolt.md)、[精霊](../magic/spirit.md)のクールタイム-20% | 習熟（魔力弾、精霊） |
-| <span class="rarity-epic">Epic</span> | [黒猫](../artifacts/black-cat.md) | <span class="rank-a">**A**</span> | 2 | 全ての魔法のクールタイム-9% | クロノス、ブローカー |
-| <span class="rarity-epic">Epic</span> | [注視者の目](../artifacts/watchers-eye.md) | <span class="rank-a">**A**</span> | 3 | ライフオーブ獲得時に爆発を起こすようになる。　クリティカル倍率+50% | エゴソード、ブラッドムーン |
-| <span class="rarity-epic">Epic</span> | [童話の本](../artifacts/fairy-tale-book.md) | <span class="rank-s">**S**</span> | 1 | プレイヤーのサイズ-25% | ワンダーランド |
-| <span class="rarity-epic">Epic</span> | [イージス](../artifacts/aegis.md) | <span class="rank-a">**A**</span> | 7 | 受けるダメージの減少率-10%毎に攻撃力増幅値+3%。　受けるダメージ量-10% | パラディン、メデューサ |
-| <span class="rarity-epic">Epic</span> | [霊魂](../artifacts/soul.md) | <span class="rank-s">**S**</span> | 1 | あらゆる敵や障害物を通過できるようになる | ネクロマンサー、レクイエム |
-| <span class="rarity-epic">Epic</span> | コアエネルギー | E | × | [衛星](../magic/satellite.md)が敵にダメージを与えるたびに爆発を起こす。　[衛星](../magic/satellite.md)の数+2 | 習熟（衛星） |
-| <span class="rarity-epic">Epic</span> | 異界の触手 | E | × | [怪光線](../magic/arcane-ray.md)1本ごとにダメージ+8%。　クールタイム-10% | 習熟（怪光線） |
-| <span class="rarity-epic">Epic</span> | [攻城ハンマー](../artifacts/siege-hammer.md) | D |  | **非クリティカル時**に+20%の追加ダメージを与える。　クリティカル倍率+20% | ウォーマシン |
-| <span class="rarity-epic">Epic</span> | 大釜 | E | × | [火炎球](../magic/fireball.md)、[隕石落下](../magic/meteor.md)、[焼却](../magic/incineration.md)、[溶岩地帯](../magic/lava-zone.md)のダメージ量+35% | ニンフ |
-| <span class="rarity-epic">Epic</span> | 雷 | E | 2 | [落雷](../magic/thunderstorm.md)、[電気ショック](../magic/electric-shock.md)、[感電地帯](../magic/electric-zone.md)、[閃光ショック](../magic/flash-shock.md)のダメージ量+35% | ゴッドハンド、ニンフ、習熟（落雷、電気ショック、閃光ショック） |
-| <span class="rarity-epic">Epic</span> | 気象調節器 | E | × | [つむじ風](../magic/cyclone.md)、[吹雪](../magic/blizzard.md)、[津波](../magic/tsunami.md)、[霜柱](../magic/frost-nova.md)のダメージ量+35% | ニンフ、習熟（津波、つむじ風） |
-| <span class="rarity-epic">Epic</span> | 魔力の宝珠 | E | × | [エネルギー弾](../magic/energy-bolt.md)、[怪光線](../magic/arcane-ray.md)、[精霊](../magic/spirit.md)、[衛星](../magic/satellite.md)のダメージ量+35% | ニンフ |
-| <span class="rarity-epic">Epic</span> | フェニックスの弓 | E | × | [火炎球](../magic/fireball.md)が直撃した敵に+50%の追加ダメージを与える。　貫通する敵の数+1 | 習熟（火炎球） |
-| <span class="rarity-epic">Epic</span> | ミョルニル | E | × | [落雷](../magic/thunderstorm.md)の数+50% | 習熟（落雷） |
-| <span class="rarity-epic">Epic</span> | 次元の扉 | E | × | [隕石落下](../magic/meteor.md)が20%の確率で1回追加発動する。　隕石落下のクールタイム-25% | 習熟（隕石落下） |
-| <span class="rarity-epic">Epic</span> | 芭蕉扇 | E | × | [つむじ風](../magic/cyclone.md)を5回使うたびに、次に発動するつむじ風のダメージ量とサイズが2倍になる。　つむじ風ダメージ+50% | 習熟（つむじ風） |
-| <span class="rarity-epic">Epic</span> | 電力ケーブル | E | × | [電気ショック](../magic/electric-shock.md)のダメージ+50%、数+2 | 習熟（電気ショック） |
-| <span class="rarity-epic">Epic</span> | 機械の腕 | E | × | [エネルギー弾](../magic/energy-bolt.md)のダメージ+35%、数+35% | 習熟（エネルギー弾） |
-| <span class="rarity-epic">Epic</span> | 龍の息吹 | <span class="rank-s">**S**</span> | × | [焼却](../magic/incineration.md)が同じ敵にダメージを与えるたびに、その敵に焼却が与える追加ダメージ+1%。　焼却のダメージ+50% | 習熟（焼却） |
-| <span class="rarity-epic">Epic</span> | 雪の花の王冠 | E | × | [吹雪](../magic/blizzard.md)の数1ごとに吹雪のダメージ+1%。数+30% | 習熟（吹雪） |
-| <span class="rarity-epic">Epic</span> | 萬波息笛 | E | × | [津波](../magic/tsunami.md)を発動するたびに津波のダメージ+12%、クールタイム-12%(４回発動でリセット) | 習熟（津波） |
-| <span class="rarity-epic">Epic</span> | 丸のこ | E | × | 敵に[衛星](../magic/satellite.md)ダメージを与えるたび、その敵に[衛星](../magic/satellite.md)追加ダメージ+0.5%(最大50%まで重複可)。　衛星の回転速度50%増加 | 習熟（衛星） |
-| <span class="rarity-epic">Epic</span> | 硫黄 | E | × | [溶岩地帯](../magic/lava-zone.md)を発動中、[溶岩地帯](../magic/lava-zone.md)のサイズが1秒ごとに+2%。　[溶岩地帯](../magic/lava-zone.md)のダメージ+80% | 習熟（溶岩地帯） |
-| <span class="rarity-epic">Epic</span> | ゲイ・ボルグ | E | × | [閃光ショック](../magic/flash-shock.md)のダメージ量+100% | 習熟（閃光ショック） |
-| <span class="rarity-epic">Epic</span> | 燭台 | E | × | [火炎球](../magic/fireball.md)、[隕石落下](../magic/meteor.md)の数+1 | 習熟（火炎球、隕石落下） |
-| <span class="rarity-epic">Epic</span> | [千里眼](../artifacts/clairvoyance.md) | B | 1 | プレイヤーの視野半径+10%、アイテム獲得半径+100% | コズミックホラー |
-| <span class="rarity-epic">Epic</span> | [烙印](../artifacts/brand.md) | B | 2 | 5秒以上生存した敵に15%の追加ダメージを与える | エゴソード、ファナティック |
-| <span class="rarity-epic">Epic</span> | [マナ回路](../artifacts/mana-circuit.md) | C | 3 | マナオーブを獲得する毎に攻撃力増幅+1%(5秒でリセット) | コンフラックス |
-| <span class="rarity-epic">Epic</span> | 鏡 | E | × | [エネルギー弾](../magic/energy-bolt.md)、[怪光線](../magic/arcane-ray.md)、[精霊](../magic/spirit.md)、[衛星](../magic/satellite.md)の数+1 | 習熟（エネルギー弾、怪光線） |
-| <span class="rarity-epic">Epic</span> | [ピラミッド](../artifacts/pyramid.md) | <span class="rank-a">**A**</span> | 1 | 有効なシナジー1つにつき攻撃力が3%増幅される | オラクル、マグナムオプス |
-| <span class="rarity-epic">Epic</span> | 戦争の旗 | E | × | 移動していない時、毎秒攻撃力増幅+2%(最大20%) | ウォーマシン |
-| <span class="rarity-epic">Epic</span> | エクソシズム | E | × | 全ての敵の最大HP-3%、敵を倒すことで得られるマナ+20% | レクイエム |
-| <span class="rarity-epic">Epic</span> | インプ |  |  | 全ボスウェーブモンスターの最大体力10%減少。通常ウェーブモンスターの最大体力10%増加 | エゴソード、カオス |
-| <span class="rarity-epic">Epic</span> | [魔法使いの帽子](../artifacts/wizard-hat.md) | <span class="rank-a">**A**</span> | 4 | 全ての魔法のクールタイム-2%ごとに攻撃力+1% | クロノス |
-| <span class="rarity-epic">Epic</span> | ロボット | E | × | 感電地帯がキャラクターレベルごとに0.5%追加ダメージ | 習熟（感電地帯） |
-| <span class="rarity-epic">Epic</span> | [マーキュリー](../artifacts/mercury.md) | <span class="rank-a">**A**</span> | 6 | マナオーブ獲得量[^2]+20% | ジン |
-| <span class="rarity-epic">Epic</span> | [魔力の泉](../artifacts/mana-fountain.md) | B | 2 | 所持中のマナオーブ200ごとに攻撃力+1%(最大20%重複可) | ジン |
-| <span class="rarity-epic">Epic</span> | キメラ | E | × | 閃光ショック、溶岩地帯、津波のクールタイム-15% | 習熟（津波、溶岩地帯、閃光ショック） |
-| <span class="rarity-epic">Epic</span> | 魔弾の射手 | E | × | 魔力弾のダメージ+100% | 習熟（魔力弾） |
-| <span class="rarity-epic">Epic</span> | [コイン](../artifacts/coin.md) | C | 5 | マナオーブ通貨を獲得 | ギルガメッシュ |
-| <span class="rarity-epic">Epic</span> | [ユニコーン](../artifacts/unicorn.md) | <span class="rank-a">**A**</span> | 8 | 特殊パッシブ魔法の選択肢獲得 | ワンダーランド |
-| <span class="rarity-epic">Epic</span> | スカディ |  |  | 吹雪、霜柱のダメージ量50%増加 | 習熟(霜柱、吹雪) |
-| <span class="rarity-epic">Epic</span> | スターライト |  |  | 攻撃力、攻撃力増幅、全ての魔法のダメージ量7%増加 | マトリックス、ゴッドハンド |
-| <span class="rarity-special">Special</span> | [ASI](../artifacts/asi.md) | C | 3 | 攻撃力+30% | AGI、コンフラックス |
-| <span class="rarity-special">Special</span> | [アンデッド](../artifacts/undead.md) | <span class="rank-s">**S**</span> | 10 | 復活回数+2、最大HP<span style="color: #F54738">-25%</span>[^6] | ネクロマンサー |
-| <span class="rarity-special">Special</span> | [暗殺](../artifacts/assassination.md) | C | 4 | 敵が初めて受けるダメージが必ずクリティカルになる。　クリティカル倍率+25% | ハートブレイカー |
-| <span class="rarity-special">Special</span> | [賢者の石](../artifacts/philosophers-stone.md) | D | 2 | 大量のマナオーブ(大)を生成 | マグナムオプス、ホムンクルス、ブローカー |
-| <span class="rarity-special">Special</span> | [増幅器](../artifacts/amplifier.md) | <span class="rank-s">**S**</span> | 6 | 全ての魔法のサイズ×1.28 | ニュークリア、グラビティ |
-| <span class="rarity-special">Special</span> | [エーテル](../artifacts/ether.md) | <span class="rank-a">**A**</span> | 3 | 1秒あたり1%のマナを獲得する | 第5元素、マグナムオプス |
-| <span class="rarity-special">Special</span> | [死の鐘](../artifacts/death-bell.md) | <span class="rank-a">**A**</span> | 7 | マナオーブ444個獲得時、周囲の敵を消滅させる | レクイエム |
-| <span class="rarity-special">Special</span> | [結界](../artifacts/barrier.md) | <span class="rank-s">**S**</span> | 1 | 1度に受けるダメージ量を最大HPの30%までに制限する | アーキテクト、パラディン |
-| <span class="rarity-special">Special</span> | [時空間回路](../artifacts/spacetime-circuit.md) | <span class="rank-s">**S**</span> | 0 | 時間が24%速く進む。　獲得以降のゴールド獲得量+24% |  |
-| <span class="rarity-special">Special</span> | [ヒドラ](../artifacts/hydra.md) | D | × | 敵にダメージを与えるたび、敵の現在体力を1%減少させる。(各敵ごとに最大20回発動) | メデューサ |
-| <span class="rarity-special">Special</span> | [マーリンのマント](../artifacts/merlins-cloak.md) | C | 5 | 現在のマナ比率25%分攻撃力増幅 | アヴァロン |
-| <span class="rarity-special">Special</span> | [ネクロノミコン](../artifacts/necronomicon.md) | E | × | <span style="color: #F54738">現在のHPが最大HPの50%を超えない</span>。　攻撃力50%増幅 | コズミックホラー、ファナティック |
-| <span class="rarity-special">Special</span> | [特異点](../artifacts/singularity.md) | B | 1 | 全てのマナの玉(小)が(中)に変換される | マグナムオプス、AGI |
-| <span class="rarity-special">Special</span> | [幾何学](../artifacts/geometry.md) | D | 5 | マナ回収の効果量が常に100%になるが、連続して使用できる回数が<span style="color: #F54738">1回減る(3回→2回)</span> | アーキテクト、ジーニアス |
-| <span class="rarity-special">Special</span> | [おもちゃの城](../artifacts/toy-castle.md) | <span class="rank-s">**S**</span> | 2 | エリート敵の最大体力とサイズ-15% | ワンダーランド |
-| <span class="rarity-special">Special</span> | [狩人](../artifacts/hunter.md) | <span class="rank-s">**S**</span> | 3 | 敵を100体倒す毎に攻撃力増幅+1%(25%に達するとリセット) | ブラッドムーン、ブッチャー |
-| <span class="rarity-special">Special</span> | [宝の地図](../artifacts/treasure-map.md) | <span class="rank-a">**A**</span> | 4 | ランダムな地点に通常宝箱を2つ生成する。　アイテム獲得半径+30% | トレジャーハンター |
-| <span class="rarity-special">Special</span> | [サイボーグ](../artifacts/cyborg.md) | E | × | 生命のオーブで体力を回復できなくなる。攻撃力50%増加 | アンドロイド |
-| <span class="rarity-special">Special</span> | [権能の領域](../artifacts/domain-of-authority.md) | E | 1 | 魔法融合の使用回数+1 | ドミナス |
-| <span class="rarity-special">Special</span> | フェアリー | <span class="rank-s">**S**</span> | 9 | エンチャント効果2倍 | アービター、ワンダーランド |
-| <span class="rarity-special">Special</span> | [人工知能魔法](../artifacts/ai-magic.md) | <span class="rank-s">**S**</span> | 7 | ランダムな4つの魔法を習得する[^7]。　すべての魔法のクールタイム-5% | コンフラックス |
-| <span class="rarity-special">Special</span> | [用言](../artifacts/predicate.md) | E | 2 | 融合魔法のダメージ+40% | レッドドラゴン、ドミナス |
-| <span class="rarity-special">Special</span> | [ヘイロー](../artifacts/halo.md) | <span class="rank-a">**A**</span> | 5 | 全ての魔法ダメージ+30% | アークエンジェル |
-| <span class="rarity-special">Special</span> | [バジリスク](../artifacts/basilisk.md) | <span class="rank-a">**A**</span> | 8 | 全ての敵の最大体力-10% | ヴェノム |
-| <span class="rarity-special">Special</span> | [冥府](../artifacts/underworld.md) | <span class="rank-s">**S**</span> | 8 | 100体の敵を倒すごとに発動、次に何らかのダメージを受けた50体の敵を即死させる | レクイエム |
-| <span class="rarity-special">Special</span> | [ウェアウルフ](../artifacts/werewolf.md) | <span class="rank-s">**S**</span> | 4 | 敵を2500体倒すごとに狂奔のルーンの効果を発動。　クリティカル率+3% | ブラッドムーン |
-| <span class="rarity-special">Special</span> | [アビス](../artifacts/abyss.md) | D | 3 | すべてのマナ獲得率が50%だけ攻撃力に**転換**される | マグナムオプス、コズミックホラー |
-| <span class="rarity-special">Special</span> | [黄金のルーレット](../artifacts/golden-roulette.md) | <span class="rank-a">**A**</span> | 1 | ランダムなLegendary アーティファクトを1つ獲得する[^8] | ギルガメッシュ |
-| <span class="rarity-special">Special</span> | [ジェットエンジン](../artifacts/jet-engine.md) | <span class="rank-s">**S**</span> | 5 | 移動し続けると攻撃力増幅+15%。　移動速度+5% | ゼロバック |
-| <span class="rarity-special">Special</span> | [ロングギヌスの窓](../artifacts/spear-of-longinus.md) | B | 4 | 強力な雷を落とす(クールタイム:12秒) | ゴッドハンド |
-| <span class="rarity-special">Special</span> | [マトリックス](../artifacts/matrix.md) | C | 2 | 全ての魔法のサイズ増加率、持続時間増加率、クールタイム減少率の合計値20%ごとに全ての魔法のダメージ+1% | アービター |
-| <span class="rarity-special">Special</span> | [花束](../artifacts/bouquet.md) | <span class="rank-a">**A**</span> | 2 | 商人が販売する全商品の販売価格-25% | ブローカー |
-| <span class="rarity-special">Special</span> | [プラズマ](../artifacts/plasma.md) | E | × | 攻撃力増幅+40%、全ての魔法のサイズ<span style="color: #F54738">-20%</span>[^9] | アンドロイド |
-| <span class="rarity-special">Special</span> | [オカルト](../artifacts/occult.md) | D | 4 | 全ての敵の最大HP減少率の同量分、最大HP増加。　全ての敵の最大HP-5% | ファナティック、メデューサ |
-| <span class="rarity-legend">Legendary</span> | [デスペラード](../artifacts/desperado.md) | D | 1 | 6秒間、敵に与える全てのダメージ2倍増加(30秒ごとに発動される、歯車の効果は適用されない)。　攻撃力増幅+30％) | デッドアイ |
-| <span class="rarity-legend">Legendary</span> | [創造術](../artifacts/creation-art.md) | C | 1 | 同じ魔法を5回発動するたびに、次の1回は半分のクールタイムで発動できる。　すべての魔法のダメージ量+50% | 第5元素 |
-| <span class="rarity-legend">Legendary</span> | [ウラン](../artifacts/uranium.md) | B | 3 | 攻撃力+100%、すべての魔法のサイズ+25%、1秒あたりの体力回復率<span style="color: #F54738">-0.25%</span> | ニュークリア |
-| <span class="rarity-legend">Legendary</span> | [魔剣](../artifacts/demon-sword.md) | <span class="rank-a">**A**</span> | 3[^10] | HPが20%未満になった敵を即死させる | エゴソード |
-| <span class="rarity-legend">Legendary</span> | [金銀財宝](../artifacts/treasure.md) | <span class="rank-a">**A**</span> | 4 | 周囲に通常宝箱を3つ,遺物箱[^11]を1つ出現させる | ギルガメッシュ |
-| <span class="rarity-legend">Legendary</span> | [アクセラレータ](../artifacts/accelerator.md) | <span class="rank-s">**S**</span> | 2 | 移動速度増加率3%ごとに全ての魔法のクールタイム-1% | ゼロバック |
-| <span class="rarity-legend">Legendary</span> | [超越体](../artifacts/transcendent.md) | B | 4 | 最大レベルのアクティブ魔法１つごとに全ての魔法のダメージ量+15% | アービター |
-| <span class="rarity-legend">Legendary</span> | [ゲノムマップ](../artifacts/genome-map.md) | <span class="rank-a">**A**</span> | 3[^12] | すべての敵の最大HP-20% | ヴェノム |
-| <span class="rarity-legend">Legendary</span> | [死神の鎌](../artifacts/reapers-scythe.md) | <span class="rank-s">**S**</span> | 5 | 初めて攻撃された敵が8%の確率で即死する。　全ての敵の最大HP-13% | ネクロマンサー |
-| <span class="rarity-legend">Legendary</span> | [アイアンメイデン](../artifacts/iron-maiden.md) | D | 3 | 15%の確率で倒した敵が爆発する(爆発ダメージ量は敵の最大HPの75%) | ナイトメア |
-| <span class="rarity-legend">Legendary</span> | [バリスタ](../artifacts/ballista.md) | E | 1 | HP75%以上の敵に50%追加ダメージ。　クリティカル倍率+50% | スナイパー |
-| <span class="rarity-legend">Legendary</span> | [処刑者の斧](../artifacts/executioners-axe.md) | C | 4 | クリティカル倍率+100% | ブッチャー |
-| <span class="rarity-legend">Legendary</span> | [アカシックレコード](../artifacts/akashic-records.md) | <span class="rank-s">**S**</span> | 6 | 現在レベル2につき攻撃力増幅+1%。　現在レベル、最大レベル+5 | オラクル |
-| <span class="rarity-legend">Legendary</span> | [DNA](../artifacts/dna.md) | <span class="rank-a">**A**</span> | 5 | 獲得したオベリスク１つごとに攻撃力増幅と最大HP+8%（適用するたびに効果-15％） | ホムンクルス |
-| <span class="rarity-legend">Legendary</span> | [キューブ](../artifacts/cube.md) | <span class="rank-s">**S**</span> | 4 | 全ての一般強化(パッシブ)魔法の現在レベルと最大レベル+1。　マナ獲得量+25% | オラクル |
-| <span class="rarity-legend">Legendary</span> | [神聖不可侵](../artifacts/sanctuary.md) | <span class="rank-a">**A**</span> | 1 | HPが最大のとき攻撃力増幅+50%、受けるダメージ量-20% | アークエンジェル |
-| <span class="rarity-legend">Legendary</span> | [ドラゴンの魔力](../artifacts/dragon-magic.md) | B | 6 | 攻撃力、攻撃力増幅+40% | レッドドラゴン |
-| <span class="rarity-legend">Legendary</span> | [ジョーカー](../artifacts/joker.md) | B | 8 | クリティカル発動時、50%の確率でクリティカル倍率が1回重複する[^13] | トリックスター |
-| <span class="rarity-legend">Legendary</span> | [タイタンの権能](../artifacts/titans-authority.md) | B | 1 | 攻撃力増加率×1.5 | アーキテクト |
-| <span class="rarity-legend">Legendary</span> | [ガイア](../artifacts/gaia.md) | <span class="rank-a">**A**</span> | 2 | 最大HP20ごとに攻撃力+3%。　最大HP+50% | アーキテクト |
-| <span class="rarity-legend">Legendary</span> | [契約の箱](../artifacts/ark-of-the-covenant.md) | <span class="rank-s">**S**</span> | 1 | ランダムな[ルーン](glossary.md)の効果が発動する(クールタイム:45秒)。　全ての敵のHP-10% | ギルガメッシュ |
-| <span class="rarity-legend">Legendary</span> | [王冠](../artifacts/crown.md) | B | 2 | 所持中のEpic AF1つにつき攻撃力増幅+1%、Special AF1つにつき攻撃力増幅+5% | モナーク、ギルガメッシュ |
-| <span class="rarity-legend">Legendary</span> | [ウロボロス](../artifacts/ouroboros.md) | <span class="rank-s">**S**</span> | 3 | すべての魔法のクールタイム-15% | クロノス |
-| <span class="rarity-legend">Legendary</span> | [イクリプス](../artifacts/eclipse.md) | <span class="rank-s">**S**</span> | 7 | 敵が失っている体力に比例し最大+50%の追加ダメージを与える[^14] | ブラッドムーン |
-| <span class="rarity-legend">Legendary</span> | [エクスカリバー](../artifacts/excalibur.md) | B | 9 | キャラクターを中心にオーラが生成され、オーラ範囲内の敵に25%の追加ダメージを与える | アヴァロン |
-| <span class="rarity-legend">Legendary</span> | [ネクサス](../artifacts/nexus.md) | B | 5 | 攻撃魔法を1つ選択してダメージ量を240%増加 | コンフラックス |
-| <span class="rarity-legend">Legendary</span> | [龍の心](../artifacts/dragon-heart.md) | C | 3 | 攻撃力増幅量×1.3 | レッドドラゴン |
-| <span class="rarity-legend">Legendary</span> | [女伯爵](../artifacts/countess.md) | D | 2 | エリートモンスター撃破時爆発発生(爆発ダメージ量は敵最大HPの25%)[^15]    攻撃力増幅+20% | ナイトメア |
-| <span class="rarity-legend">Legendary</span> | [ウィドウメイカー](../artifacts/widowmaker.md) | B | 7 | クリティカル率1%ごとにクリティカル倍率+1%。　クリティカル率+10% | ハートブレイカー |
+| 画像| レア度 | 名称 | tier | 優先度 | 効果 | シナジー |
+| --- | --- | --- | --- | --- | --- | --- |
+| ![血液パック](../assets/images/database/artifacts/af/血液パック.png){ width="56" height="56" } | Normal | [血液パック](../artifacts/blood-pack.md) | <span class="rank-a">**A**</span> | 2 | 最大HP+30%、1秒当たりのHP回復率+0.3% | ヒーリングファクター |
+| ![影のマント](../assets/images/database/artifacts/af/影のマント.png){ width="56" height="56" } | Normal | [影のマント](../artifacts/shadow-cloak.md) | <span class="rank-a">**A**</span> | 7 | 回避率+10% | ハートブレイカー |
+| ![火薬](../assets/images/database/artifacts/af/火薬.png){ width="56" height="56" } | Normal | [火薬](../artifacts/gunpowder.md) | C | 2 | 全ての魔法のサイズ+10% | ニュークリア |
+| ![呪文のリュック](../assets/images/database/artifacts/af/呪文のリュック.png){ width="56" height="56" } | Normal | [呪文のリュック](../artifacts/spell-backpack.md) | B | 2 | アイテム獲得半径+50% | トレジャーハンター |
+| ![標本](../assets/images/database/artifacts/af/標本.png){ width="56" height="56" } | Normal | [標本](../artifacts/specimen.md) | D | 2 | 敵の最大HP-3% | ヴェノム |
+| ![ルビー](../assets/images/database/artifacts/af/ルビー.png){ width="56" height="56" } | Normal | [ルビー](../artifacts/ruby.md) | D | 1 | 攻撃力+12% | モナーク |
+| ![ターゲットペーパー](../assets/images/database/artifacts/af/ターゲットペーパー.png){ width="56" height="56" } | Normal | [標的紙](../artifacts/target-paper.md) | D | 4 | クリティカル率+6% | デッドアイ |
+| ![HPポーション](../assets/images/database/artifacts/af/HPポーション.png){ width="56" height="56" } | Normal | [HPポーション](../artifacts/hp-potion.md) | <span class="rank-a">**A**</span> | 3 | HPが25%を下回った時、3秒かけてHPを50%回復(クールタイム:50秒) | エリクサー |
+| ![ほうき](../assets/images/database/artifacts/af/ほうき.png){ width="56" height="56" } | Normal | [ほうき](../artifacts/broom.md) | <span class="rank-a">**A**</span> | 1 | 移動速度+10% | ゼロバック |
+| ![マンドレイク](../assets/images/database/artifacts/af/マンドレイク.png){ width="56" height="56" } | Normal | マンドレイク | <span class="rank-a">**A**</span> | 4 | ライフオーブの回復量+50% | エリクサー |
+| ![魔法スクロール](../assets/images/database/artifacts/af/魔法スクロール.png){ width="56" height="56" } | Normal | [魔法スクロール](../artifacts/magic-scroll.md) | <span class="rank-a">**A**</span> | 6 | 攻撃力+10%、全ての魔法のクールタイム-3% | 第5元素 |
+| ![虹](../assets/images/database/artifacts/af/虹.png){ width="56" height="56" } | Normal | [虹](../artifacts/rainbow.md) | D | 5 | クリティカル倍率+30% | トリックスター |
+| ![たいまつ](../assets/images/database/artifacts/af/たいまつ.png){ width="56" height="56" } | Normal | 松明 | E |  | [火炎球](../magic/fireball.md)、[焼却](../magic/incineration.md)のクールタイム-15% | 習熟(火炎球、焼却) |
+| ![避雷針](../assets/images/database/artifacts/af/避雷針.png){ width="56" height="56" } | Normal | 避雷針 | E |  | [落雷](../magic/thunderstorm.md)、[電気ショック](../magic/electric-shock.md)のクールタイム-15% | 習熟（落雷、電気ショック） |
+| ![雪だるま](../assets/images/database/artifacts/af/雪だるま.png){ width="56" height="56" } | Normal | [雪だるま](../artifacts/snowman.md) | B | 1 | [吹雪](../magic/blizzard.md)、[霜柱](../magic/frost-nova.md)のクールタイム-15% | 習熟（吹雪、霜柱） |
+| ![蛍](../assets/images/database/artifacts/af/蛍.png){ width="56" height="56" } | Normal | 蛍 | E |  | [精霊](../magic/spirit.md)の数+2 | 習熟（精霊） |
+| ![ガラス玉](../assets/images/database/artifacts/af/ガラス玉.png){ width="56" height="56" } | Normal | ガラス玉 | E |  | [衛星](../magic/satellite.md)の数+2 | 習熟（衛星） |
+| ![水晶プリズム](../assets/images/database/artifacts/af/水晶プリズム.png){ width="56" height="56" } | Normal | 水晶プリズム | E |  | [怪光線](../magic/arcane-ray.md)の数+2 | 習熟（怪光線） |
+| ![カラス](../assets/images/database/artifacts/af/カラス.png){ width="56" height="56" } | Normal | [カラス](../artifacts/crow.md) | D | 3 | クリティカル率+3%、クリティカル倍率+25% | デッドアイ、ブッチャー |
+| ![サファイア](../assets/images/database/artifacts/af/サファイア.png){ width="56" height="56" } | Normal | [サファイア](../artifacts/sapphire.md) | C | 1 | マナ獲得量+12% | モナーク、ジン |
+| ![ハープ](../assets/images/database/artifacts/af/ハープ.png){ width="56" height="56" } | Normal | [ハープ](../artifacts/harp.md) | <span class="rank-a">**A**</span> | 8 | 全ての魔法の持続時間+12% | カオス |
+| ![魔法の古書](../assets/images/database/artifacts/af/魔法の古書.png){ width="56" height="56" } | Normal | [魔法の古書](../artifacts/ancient-grimoire.md) | <span class="rank-a">**A**</span> | 5 | 全ての魔法のクールタイム-5% | ジーニアス |
+| ![ウイルス](../assets/images/database/artifacts/af/ウイルス.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [ウイルス](../artifacts/virus.md) | C | 1 | エリートモンスターの最大HP-10% | ヴェノム |
+| ![肉](../assets/images/database/artifacts/af/肉.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [肉](../artifacts/meat.md) | <span class="rank-s">**S**</span> | 4 | プレイヤーの近くにライフオーブ生成(クールタイム:30秒) | ブッチャー |
+| ![歯車](../assets/images/database/artifacts/af/歯車.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [歯車](../artifacts/gear.md) | <span class="rank-s">**S**</span> | 3 | 全ての**アーティファクト**のクールタイム-20%[^1] | アンドロイド、スチームパンク、ウォーマシン |
+| ![砂時計](../assets/images/database/artifacts/af/砂時計.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [砂時計](../artifacts/hourglass.md) | <span class="rank-a">**A**</span> | 7 | 全ての魔法のクールタイム-6% | クロノス |
+| ![フォースフィールド](../assets/images/database/artifacts/af/フォースフィールド.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [力場](../artifacts/force-field.md) | <span class="rank-s">**S**</span> | 2 | 受けたダメージを無効化し、3秒間無敵になる(クールタイム:60秒) | パラディン |
+| ![トーテム](../assets/images/database/artifacts/af/トーテム.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | トーテム | E | × | [つむじ風](../magic/cyclone.md)のダメージ+30%、クールタイム-10% | 習熟（つむじ風） |
+| ![四つ葉のクローバー](../assets/images/database/artifacts/af/四つ葉のクローバー.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [四つ葉のクローバー](../artifacts/four-leaf-clover.md) | C | 3 | 同じ敵が5回ダメージを受けるたびに必ずクリティカルが発生する | トリックスター |
+| ![バラ](../assets/images/database/artifacts/af/バラ.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [バラ](../artifacts/rose.md) | B | 9 | HP75%以上の敵に10%の追加ダメージを与える | スナイパー、ブローカー |
+| ![学士帽](../assets/images/database/artifacts/af/学士帽.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [学士帽](../artifacts/graduation-cap.md) | D | 1 | 魔法の選択肢が4つになる確率+33% | ジーニアス |
+| ![変異因子](../assets/images/database/artifacts/af/変異因子.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [変異因子](../artifacts/mutagen.md) | C | 2 | 大型モンスターの最大体力−15% |  |
+| ![十字架](../assets/images/database/artifacts/af/十字架.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [十字架](../artifacts/cross.md) | <span class="rank-a">**A**</span> | 8 | 受けるダメージ量-12%、1秒当たりのHP回復率+0.3% | アークエンジェル、ゴッドハンド |
+| ![ランタン](../assets/images/database/artifacts/af/ランタン.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [ランタン](../artifacts/lantern.md) | <span class="rank-a">**A**</span> | 9 | マナオーブ獲得量[^2]+10%、アイテム獲得範囲+20% | ネクロマンサー |
+| ![ドラゴンの鱗](../assets/images/database/artifacts/af/ドラゴンの鱗.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [ドラゴンの鱗](../artifacts/dragon-scale.md) | <span class="rank-a">**A**</span> | 2 | 受けるダメージ量-30% | レッドドラゴン |
+| ![マナシールド](../assets/images/database/artifacts/af/マナシールド.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [マナシールド](../artifacts/mana-shield.md) | <span class="rank-a">**A**</span> | 1 | 現在のマナ比率の50%分だけ受けるダメージ量が減少する | パラディン |
+| ![生体シールド](../assets/images/database/artifacts/af/生体シールド.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [生体シールド](../artifacts/bio-shield.md) | <span class="rank-s">**S**</span> | 1 | ライフオーブ獲得時に超過回復分のHPが追加される、追加HPの最大値は元の最大HP量と等しい | ホムンクルス、ヒーリングファクター |
+| ![オーロラ](../assets/images/database/artifacts/af/オーロラ.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [オーロラ](../artifacts/aurora.md) | B | 7 | マナ獲得量+15% | ジン |
+| ![ゴーレムの核](../assets/images/database/artifacts/af/ゴーレムの核.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [ゴーレムの核](../artifacts/golem-core.md) | B | 3 | 瀕死状態になっても画面が赤くならなくなる。　HP+50% | アーキテクト、ウォーマシン |
+| ![魔術の弾丸](../assets/images/database/artifacts/af/魔術の弾丸.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | 魔術の弾丸 | E | × | [魔力弾](../magic/magic-bolt.md)のダメージ+30%、数+1 | 習熟（魔力弾） |
+| ![天体カレンダー](../assets/images/database/artifacts/af/天体カレンダー.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | 天体カレンダー | E | × | [隕石落下](../magic/meteor.md)が3回発生するたび、次の隕石落下のダメージ量が1.5倍上昇 | 習熟（隕石落下） |
+| ![バッテリー](../assets/images/database/artifacts/af/バッテリー.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | バッテリー | E | × | [感電地帯](../magic/electric-zone.md)のダメージ+30%、ダメージ間隔-15% | 習熟（感電地帯） |
+| ![魔法工学モジュール](../assets/images/database/artifacts/af/魔法工学モジュール.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | 魔法工学モジュール | E | × | [エネルギー弾](../magic/energy-bolt.md)が22%の確率で2個に分裂する | 習熟（エネルギー弾） |
+| ![古木の杖](../assets/images/database/artifacts/af/古木の杖.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [古木の杖](../artifacts/ancient-staff.md) | <span class="rank-a">**A**</span> | 10 | [魔法陣](../magic/magic-circle.md)のクールタイム-25% | 第5元素 |
+| ![ハーモニー](../assets/images/database/artifacts/af/ハーモニー.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [ハーモニー](../artifacts/harmony.md) | <span class="rank-a">**A**</span> | 5 | 全ての魔法のクールタイム-3%、持続時間+12% | カオス |
+| ![マナフレイム](../assets/images/database/artifacts/af/マナフレイム.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [マナフレイム](../artifacts/mana-flame.md) | B | 5 | 全ての魔法ダメージ+15% | アービター |
+| ![呪文のマント](../assets/images/database/artifacts/af/呪文のマント.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [呪文のマント](../artifacts/spell-cloak.md) | B | 8 | 攻撃力+18% | ドミナス |
+| ![そよ風](../assets/images/database/artifacts/af/そよ風.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [そよ風](../artifacts/breeze.md) | <span class="rank-a">**A**</span> | 3 | 回避率、移動速度+8% | ゼロバック |
+| ![爆弾](../assets/images/database/artifacts/af/爆弾.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [爆弾](../artifacts/bomb.md) | B | 4 | 攻撃力、全ての魔法のサイズ+8% | ニュークリア |
+| ![レーダー](../assets/images/database/artifacts/af/レーダー.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [レーダー](../artifacts/radar.md) | B | 6 | クリティカル率+9% | スナイパー |
+| ![聖杯](../assets/images/database/artifacts/af/聖杯.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | 聖杯 | B | 2 | 1秒当たりのHP回復率+0.5% | アヴァロン、ゴッドハンド |
+| ![舞踏会の仮面](../assets/images/database/artifacts/af/舞踏会の仮面.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [舞踏会の仮面](../artifacts/masquerade-mask.md) | B | 1 | クリティカル率、回避率+5% | ハートブレイカー |
+| ![ステンドグラス](../assets/images/database/artifacts/af/ステンドグラス.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [ステンドグラス](../artifacts/stained-glass.md) | <span class="rank-a">**A**</span> | 6 | [ルーン](glossary.md)の効果持続時間+25% | アークエンジェル |
+| ![ミミック](../assets/images/database/artifacts/af/ミミック.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [ミミック](../artifacts/mimic.md) | D | 2 | 宝箱獲得時、爆発を起こして敵を攻撃し、周囲に10個のランダムアイテムを生成する | トレジャーハンター |
+| ![手裏剣](../assets/images/database/artifacts/af/手裏剣.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | 手裏剣 | E | × | [魔力弾](../magic/magic-bolt.md)、[精霊](../magic/spirit.md)のクリティカル率+15% | 習熟（魔力弾、精霊） |
+| ![サラマンダー](../assets/images/database/artifacts/af/サラマンダー.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | サラマンダー | E | × | [焼却](../magic/incineration.md)数+5、[溶岩地帯](../magic/lava-zone.md)数+1 | 習熟（焼却、溶岩地帯） |
+| ![フクロウ](../assets/images/database/artifacts/af/フクロウ.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [フクロウ](../artifacts/owl.md) | <span class="rank-a">**A**</span> | 4 | 現在レベル+3、マナ獲得量+10% | オラクル、ジーニアス |
+| ![ダイヤモンド](../assets/images/database/artifacts/af/ダイヤモンド.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [ダイヤモンド](../artifacts/diamond.md) | <span class="rank-a">**A**</span> | 10 | 攻撃力+10%、最大HP+20%、全ての魔法のクールタイム-3% | モナーク |
+| ![ギロチン](../assets/images/database/artifacts/af/ギロチン.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | ギロチン | E | × | HP75%以上の敵に15%追加ダメージ | ナイトメア、スナイパー |
+| ![電磁石](../assets/images/database/artifacts/af/電磁石.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 電磁石 | E | × | 感電地帯、衛星ダメージ+50% | 習熟（衛星、感電地帯） |
+| ![オキュラス](../assets/images/database/artifacts/af/オキュラス.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [オキュラス](../artifacts/oculus.md) | C | 1 | アイテム獲得範囲30%ごとにクリティカル率+1%。　アイテム獲得範囲+30% | AGI |
+| ![カーニバル](../assets/images/database/artifacts/af/カーニバル.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [カーニバル](../artifacts/carnival.md) | <span class="rank-a">**A**</span> | 5 | 回避率3%ごとにクリティカル率+1%。　回避率+5% | ナイトメア、ハートブレイカー |
+| ![魔晶石](../assets/images/database/artifacts/af/魔晶石.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [魔晶石](../artifacts/mana-crystal.md) | C | 2 | 攻撃力+25% | エゴソード、ドミナス |
+| ![タロットカード](../assets/images/database/artifacts/af/タロットカード.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [タロットカード](../artifacts/tarot-card.md) | C | 4 | ランダムな3つの魔法を習得する[^3] | トリックスター |
+| ![重力球](../assets/images/database/artifacts/af/重力球.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [重力球](../artifacts/gravity-orb.md) | <span class="rank-s">**S**</span> | 4 | 波動を形成し、敵の移動速度を一瞬低下させる(クールタイム:20秒) | グラビティ |
+| ![世界樹の葉](../assets/images/database/artifacts/af/世界樹の葉.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [世界樹の葉](../artifacts/world-tree-leaf.md) | <span class="rank-s">**S**</span> | 7 | プレイヤーの近くに世界樹の果実生成(クールタイム:100秒) | アヴァロン、エリクサー |
+| ![ムーンクリスタル](../assets/images/database/artifacts/af/ムーンクリスタル.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [ムーンクリスタル](../artifacts/moon-crystal.md) | <span class="rank-s">**S**</span> | 3 | 1度でも氷結状態になった敵の移動速度-10%。　[霜柱](../magic/frost-nova.md)のダメージ+50% | 習熟（霜柱） |
+| ![懐中時計](../assets/images/database/artifacts/af/懐中時計.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [懐中時計](../artifacts/pocket-watch.md) | <span class="rank-s">**S**</span> | 5[^4] | 全ての魔法の持続時間+24% | スチームパンク |
+| ![パンドラの箱](../assets/images/database/artifacts/af/パンドラの箱.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | パンドラの箱 | E | 1 | つむじ風、津波、隕石落下のうちランダムに1つ発動(クールタイム:5秒) | カオス |
+| ![ゼンマイ](../assets/images/database/artifacts/af/ゼンマイ.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [ゼンマイ装置](../artifacts/clockwork.md) | <span class="rank-s">**S**</span> | 5[^5] | 周囲の敵の動きを2秒間止める(クールタイム:18秒) | スチームパンク |
+| ![クモの巣](../assets/images/database/artifacts/af/クモの巣.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [クモの巣](../artifacts/spider-web.md) | <span class="rank-s">**S**</span> | 2 | すべての敵の移動速度-10% | グラビティ |
+| ![二つ目の心臓](../assets/images/database/artifacts/af/二つ目の心臓.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [二番目の心臓](../artifacts/second-heart.md) | <span class="rank-s">**S**</span> | 6 | 死亡時に復活できる数+1、最大HP+50% | ホムンクルス、ヒーリングファクター |
+| ![ワンド](../assets/images/database/artifacts/af/ワンド.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 魔法のステッキ | E | × | [精霊](../magic/spirit.md)の数1つ毎に[精霊](../magic/spirit.md)のダメージ+10%、[精霊](../magic/spirit.md)の数+2 | 習熟（精霊） |
+| ![鍵束](../assets/images/database/artifacts/af/鍵束.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [鍵束](../artifacts/key-ring.md) | <span class="rank-a">**A**</span> | 9 | 一般宝箱のアーティファクトを交換することができる(3回使用可能) | トレジャーハンター |
+| ![エーテルの矢](../assets/images/database/artifacts/af/エーテルの矢.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | エーテル矢 | E | × | [魔力弾](../magic/magic-bolt.md)、[精霊](../magic/spirit.md)のクールタイム-20% | 習熟（魔力弾、精霊） |
+| ![黒猫](../assets/images/database/artifacts/af/黒猫.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [黒猫](../artifacts/black-cat.md) | <span class="rank-a">**A**</span> | 2 | 全ての魔法のクールタイム-9% | クロノス、ブローカー |
+| ![注視者の目](../assets/images/database/artifacts/af/注視者の目.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [注視者の目](../artifacts/watchers-eye.md) | <span class="rank-a">**A**</span> | 3 | ライフオーブ獲得時に爆発を起こすようになる。　クリティカル倍率+50% | エゴソード、ブラッドムーン |
+| ![童話](../assets/images/database/artifacts/af/童話.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [童話の本](../artifacts/fairy-tale-book.md) | <span class="rank-s">**S**</span> | 1 | プレイヤーのサイズ-25% | ワンダーランド |
+| ![イージス](../assets/images/database/artifacts/af/イージス.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [イージス](../artifacts/aegis.md) | <span class="rank-a">**A**</span> | 7 | 受けるダメージの減少率-10%毎に攻撃力増幅値+3%。　受けるダメージ量-10% | パラディン、メデューサ |
+| ![霊魂](../assets/images/database/artifacts/af/霊魂.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [霊魂](../artifacts/soul.md) | <span class="rank-s">**S**</span> | 1 | あらゆる敵や障害物を通過できるようになる | ネクロマンサー、レクイエム |
+| ![コアエネルギー](../assets/images/database/artifacts/af/コアエネルギー.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | コアエネルギー | E | × | [衛星](../magic/satellite.md)が敵にダメージを与えるたびに爆発を起こす。　[衛星](../magic/satellite.md)の数+2 | 習熟（衛星） |
+| ![異界の触手](../assets/images/database/artifacts/af/異界の触手.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 異界の触手 | E | × | [怪光線](../magic/arcane-ray.md)1本ごとにダメージ+8%。　クールタイム-10% | 習熟（怪光線） |
+| ![攻城ハンマー](../assets/images/database/artifacts/af/攻城ハンマー.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [攻城ハンマー](../artifacts/siege-hammer.md) | D |  | **非クリティカル時**に+20%の追加ダメージを与える。　クリティカル倍率+20% | ウォーマシン |
+| ![大釜](../assets/images/database/artifacts/af/大釜.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 大釜 | E | × | [火炎球](../magic/fireball.md)、[隕石落下](../magic/meteor.md)、[焼却](../magic/incineration.md)、[溶岩地帯](../magic/lava-zone.md)のダメージ量+35% | ニンフ |
+| ![雷](../assets/images/database/artifacts/af/雷.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 雷 | E | 2 | [落雷](../magic/thunderstorm.md)、[電気ショック](../magic/electric-shock.md)、[感電地帯](../magic/electric-zone.md)、[閃光ショック](../magic/flash-shock.md)のダメージ量+35% | ゴッドハンド、ニンフ、習熟（落雷、電気ショック、閃光ショック） |
+| ![気象調節機](../assets/images/database/artifacts/af/気象調節機.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 気象調節器 | E | × | [つむじ風](../magic/cyclone.md)、[吹雪](../magic/blizzard.md)、[津波](../magic/tsunami.md)、[霜柱](../magic/frost-nova.md)のダメージ量+35% | ニンフ、習熟（津波、つむじ風） |
+| ![魔力の宝珠](../assets/images/database/artifacts/af/魔力の宝珠.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 魔力の宝珠 | E | × | [エネルギー弾](../magic/energy-bolt.md)、[怪光線](../magic/arcane-ray.md)、[精霊](../magic/spirit.md)、[衛星](../magic/satellite.md)のダメージ量+35% | ニンフ |
+| ![フェニックスの弓](../assets/images/database/artifacts/af/フェニックスの弓.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | フェニックスの弓 | E | × | [火炎球](../magic/fireball.md)が直撃した敵に+50%の追加ダメージを与える。　貫通する敵の数+1 | 習熟（火炎球） |
+| ![ミョルニル](../assets/images/database/artifacts/af/ミョルニル.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | ミョルニル | E | × | [落雷](../magic/thunderstorm.md)の数+50% | 習熟（落雷） |
+| ![次元の扉](../assets/images/database/artifacts/af/次元の扉.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 次元の扉 | E | × | [隕石落下](../magic/meteor.md)が20%の確率で1回追加発動する。　隕石落下のクールタイム-25% | 習熟（隕石落下） |
+| ![芭蕉扇](../assets/images/database/artifacts/af/芭蕉扇.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 芭蕉扇 | E | × | [つむじ風](../magic/cyclone.md)を5回使うたびに、次に発動するつむじ風のダメージ量とサイズが2倍になる。　つむじ風ダメージ+50% | 習熟（つむじ風） |
+| ![電力ケーブル](../assets/images/database/artifacts/af/電力ケーブル.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 電力ケーブル | E | × | [電気ショック](../magic/electric-shock.md)のダメージ+50%、数+2 | 習熟（電気ショック） |
+| ![機械の腕](../assets/images/database/artifacts/af/機械の腕.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 機械の腕 | E | × | [エネルギー弾](../magic/energy-bolt.md)のダメージ+35%、数+35% | 習熟（エネルギー弾） |
+| ![龍の息吹](../assets/images/database/artifacts/af/龍の息吹.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 龍の息吹 | <span class="rank-s">**S**</span> | × | [焼却](../magic/incineration.md)が同じ敵にダメージを与えるたびに、その敵に焼却が与える追加ダメージ+1%。　焼却のダメージ+50% | 習熟（焼却） |
+| ![雪花の冠](../assets/images/database/artifacts/af/雪花の冠.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 雪の花の王冠 | E | × | [吹雪](../magic/blizzard.md)の数1ごとに吹雪のダメージ+1%。数+30% | 習熟（吹雪） |
+| ![萬波息笛](../assets/images/database/artifacts/af/萬波息笛.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 萬波息笛 | E | × | [津波](../magic/tsunami.md)を発動するたびに津波のダメージ+12%、クールタイム-12%(４回発動でリセット) | 習熟（津波） |
+| ![丸のこ](../assets/images/database/artifacts/af/丸のこ.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 丸のこ | E | × | 敵に[衛星](../magic/satellite.md)ダメージを与えるたび、その敵に[衛星](../magic/satellite.md)追加ダメージ+0.5%(最大50%まで重複可)。　衛星の回転速度50%増加 | 習熟（衛星） |
+| ![硫黄](../assets/images/database/artifacts/af/硫黄.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 硫黄 | E | × | [溶岩地帯](../magic/lava-zone.md)を発動中、[溶岩地帯](../magic/lava-zone.md)のサイズが1秒ごとに+2%。　[溶岩地帯](../magic/lava-zone.md)のダメージ+80% | 習熟（溶岩地帯） |
+| ![ゲイ・ボルグ](../assets/images/database/artifacts/af/ゲイ・ボルグ.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | ゲイ・ボルグ | E | × | [閃光ショック](../magic/flash-shock.md)のダメージ量+100% | 習熟（閃光ショック） |
+| ![燭台](../assets/images/database/artifacts/af/燭台.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 燭台 | E | × | [火炎球](../magic/fireball.md)、[隕石落下](../magic/meteor.md)の数+1 | 習熟（火炎球、隕石落下） |
+| ![千里眼](../assets/images/database/artifacts/af/千里眼.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [千里眼](../artifacts/clairvoyance.md) | B | 1 | プレイヤーの視野半径+10%、アイテム獲得半径+100% | コズミックホラー |
+| ![烙印](../assets/images/database/artifacts/af/烙印.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [烙印](../artifacts/brand.md) | B | 2 | 5秒以上生存した敵に15%の追加ダメージを与える | エゴソード、ファナティック |
+| ![マナ回路](../assets/images/database/artifacts/af/マナ回路.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [マナ回路](../artifacts/mana-circuit.md) | C | 3 | マナオーブを獲得する毎に攻撃力増幅+1%(5秒でリセット) | コンフラックス |
+| ![鏡](../assets/images/database/artifacts/af/鏡.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 鏡 | E | × | [エネルギー弾](../magic/energy-bolt.md)、[怪光線](../magic/arcane-ray.md)、[精霊](../magic/spirit.md)、[衛星](../magic/satellite.md)の数+1 | 習熟（エネルギー弾、怪光線） |
+| ![ピラミッド](../assets/images/database/artifacts/af/ピラミッド.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [ピラミッド](../artifacts/pyramid.md) | <span class="rank-a">**A**</span> | 1 | 有効なシナジー1つにつき攻撃力が3%増幅される | オラクル、マグナムオプス |
+| ![戦争の旗](../assets/images/database/artifacts/af/戦争の旗.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 戦争の旗 | E | × | 移動していない時、毎秒攻撃力増幅+2%(最大20%) | ウォーマシン |
+| ![エクソシズム](../assets/images/database/artifacts/af/エクソシズム.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | エクソシズム | E | × | 全ての敵の最大HP-3%、敵を倒すことで得られるマナ+20% | レクイエム |
+| ![インプ](../assets/images/database/artifacts/af/インプ.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | インプ |  |  | 全ボスウェーブモンスターの最大体力10%減少。通常ウェーブモンスターの最大体力10%増加 | エゴソード、カオス |
+| ![魔法使いの帽子](../assets/images/database/artifacts/af/魔法使いの帽子.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [魔法使いの帽子](../artifacts/wizard-hat.md) | <span class="rank-a">**A**</span> | 4 | 全ての魔法のクールタイム-2%ごとに攻撃力+1% | クロノス |
+| ![ロボット](../assets/images/database/artifacts/af/ロボット.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | ロボット | E | × | 感電地帯がキャラクターレベルごとに0.5%追加ダメージ | 習熟（感電地帯） |
+| ![マーキュリー](../assets/images/database/artifacts/af/マーキュリー.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [マーキュリー](../artifacts/mercury.md) | <span class="rank-a">**A**</span> | 6 | マナオーブ獲得量[^2]+20% | ジン |
+| ![魔力の泉](../assets/images/database/artifacts/af/魔力の泉.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [魔力の泉](../artifacts/mana-fountain.md) | B | 2 | 所持中のマナオーブ200ごとに攻撃力+1%(最大20%重複可) | ジン |
+| ![キメラ](../assets/images/database/artifacts/af/キメラ.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | キメラ | E | × | 閃光ショック、溶岩地帯、津波のクールタイム-15% | 習熟（津波、溶岩地帯、閃光ショック） |
+| ![魔弾の射手](../assets/images/database/artifacts/af/魔弾の射手.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 魔弾の射手 | E | × | 魔力弾のダメージ+100% | 習熟（魔力弾） |
+| ![コイン](../assets/images/database/artifacts/af/コイン.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [コイン](../artifacts/coin.md) | C | 5 | マナオーブ通貨を獲得 | ギルガメッシュ |
+| ![ユニコーン](../assets/images/database/artifacts/af/ユニコーン.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [ユニコーン](../artifacts/unicorn.md) | <span class="rank-a">**A**</span> | 8 | 特殊パッシブ魔法の選択肢獲得 | ワンダーランド |
+| ![スカディ](../assets/images/database/artifacts/af/スカディ.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | スカディ |  |  | 吹雪、霜柱のダメージ量50%増加 | 習熟(霜柱、吹雪) |
+| ![スターライト](../assets/images/database/artifacts/af/スターライト.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | スターライト |  |  | 攻撃力、攻撃力増幅、全ての魔法のダメージ量7%増加 | マトリックス、ゴッドハンド |
+| ![ASI](../assets/images/database/artifacts/af/ASI.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [ASI](../artifacts/asi.md) | C | 3 | 攻撃力+30% | AGI、コンフラックス |
+| ![アンデッド](../assets/images/database/artifacts/af/アンデッド.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [アンデッド](../artifacts/undead.md) | <span class="rank-s">**S**</span> | 10 | 復活回数+2、最大HP<span style="color: #F54738">-25%</span>[^6] | ネクロマンサー |
+| ![暗殺](../assets/images/database/artifacts/af/暗殺.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [暗殺](../artifacts/assassination.md) | C | 4 | 敵が初めて受けるダメージが必ずクリティカルになる。　クリティカル倍率+25% | ハートブレイカー |
+| ![賢者の石](../assets/images/database/artifacts/af/賢者の石.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [賢者の石](../artifacts/philosophers-stone.md) | D | 2 | 大量のマナオーブ(大)を生成 | マグナムオプス、ホムンクルス、ブローカー |
+| ![増幅器](../assets/images/database/artifacts/af/増幅器.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [増幅器](../artifacts/amplifier.md) | <span class="rank-s">**S**</span> | 6 | 全ての魔法のサイズ×1.28 | ニュークリア、グラビティ |
+| ![エーテル](../assets/images/database/artifacts/af/エーテル.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [エーテル](../artifacts/ether.md) | <span class="rank-a">**A**</span> | 3 | 1秒あたり1%のマナを獲得する | 第5元素、マグナムオプス |
+| ![死の鐘](../assets/images/database/artifacts/af/死の鐘.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [死の鐘](../artifacts/death-bell.md) | <span class="rank-a">**A**</span> | 7 | マナオーブ444個獲得時、周囲の敵を消滅させる | レクイエム |
+| ![結界](../assets/images/database/artifacts/af/結界.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [結界](../artifacts/barrier.md) | <span class="rank-s">**S**</span> | 1 | 1度に受けるダメージ量を最大HPの30%までに制限する | アーキテクト、パラディン |
+| ![時空間回路](../assets/images/database/artifacts/af/時空間回路.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [時空間回路](../artifacts/spacetime-circuit.md) | <span class="rank-s">**S**</span> | 0 | 時間が24%速く進む。　獲得以降のゴールド獲得量+24% |  |
+| ![ヒドラ](../assets/images/database/artifacts/af/ヒドラ.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [ヒドラ](../artifacts/hydra.md) | D | × | 敵にダメージを与えるたび、敵の現在体力を1%減少させる。(各敵ごとに最大20回発動) | メデューサ |
+| ![マーリンのマント](../assets/images/database/artifacts/af/マーリンのマント.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [マーリンのマント](../artifacts/merlins-cloak.md) | C | 5 | 現在のマナ比率25%分攻撃力増幅 | アヴァロン |
+| ![ネクロノミコン](../assets/images/database/artifacts/af/ネクロノミコン.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [ネクロノミコン](../artifacts/necronomicon.md) | E | × | <span style="color: #F54738">現在のHPが最大HPの50%を超えない</span>。　攻撃力50%増幅 | コズミックホラー、ファナティック |
+| ![特異点](../assets/images/database/artifacts/af/特異点.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [特異点](../artifacts/singularity.md) | B | 1 | 全てのマナの玉(小)が(中)に変換される | マグナムオプス、AGI |
+| ![幾何学](../assets/images/database/artifacts/af/幾何学.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [幾何学](../artifacts/geometry.md) | D | 5 | マナ回収の効果量が常に100%になるが、連続して使用できる回数が<span style="color: #F54738">1回減る(3回→2回)</span> | アーキテクト、ジーニアス |
+| ![おもちゃの城](../assets/images/database/artifacts/af/おもちゃの城.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [おもちゃの城](../artifacts/toy-castle.md) | <span class="rank-s">**S**</span> | 2 | エリート敵の最大体力とサイズ-15% | ワンダーランド |
+| ![狩人](../assets/images/database/artifacts/af/狩人.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [狩人](../artifacts/hunter.md) | <span class="rank-s">**S**</span> | 3 | 敵を100体倒す毎に攻撃力増幅+1%(25%に達するとリセット) | ブラッドムーン、ブッチャー |
+| ![宝の地図](../assets/images/database/artifacts/af/宝の地図.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [宝の地図](../artifacts/treasure-map.md) | <span class="rank-a">**A**</span> | 4 | ランダムな地点に通常宝箱を2つ生成する。　アイテム獲得半径+30% | トレジャーハンター |
+| ![サイボーグ](../assets/images/database/artifacts/af/サイボーグ.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [サイボーグ](../artifacts/cyborg.md) | E | × | 生命のオーブで体力を回復できなくなる。攻撃力50%増加 | アンドロイド |
+| ![権能の領域](../assets/images/database/artifacts/af/権能の領域.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [権能の領域](../artifacts/domain-of-authority.md) | E | 1 | 魔法融合の使用回数+1 | ドミナス |
+| ![フェアリー](../assets/images/database/artifacts/af/フェアリー.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | フェアリー | <span class="rank-s">**S**</span> | 9 | エンチャント効果2倍 | アービター、ワンダーランド |
+| ![人工知能魔法](../assets/images/database/artifacts/af/人工知能魔法.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [人工知能魔法](../artifacts/ai-magic.md) | <span class="rank-s">**S**</span> | 7 | ランダムな4つの魔法を習得する[^7]。　すべての魔法のクールタイム-5% | コンフラックス |
+| ![龍言](../assets/images/database/artifacts/af/龍言.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [用言](../artifacts/predicate.md) | E | 2 | 融合魔法のダメージ+40% | レッドドラゴン、ドミナス |
+| ![ヘイロー](../assets/images/database/artifacts/af/ヘイロー.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [ヘイロー](../artifacts/halo.md) | <span class="rank-a">**A**</span> | 5 | 全ての魔法ダメージ+30% | アークエンジェル |
+| ![バジリスク](../assets/images/database/artifacts/af/バジリスク.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [バジリスク](../artifacts/basilisk.md) | <span class="rank-a">**A**</span> | 8 | 全ての敵の最大体力-10% | ヴェノム |
+| ![冥府](../assets/images/database/artifacts/af/冥府.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [冥府](../artifacts/underworld.md) | <span class="rank-s">**S**</span> | 8 | 100体の敵を倒すごとに発動、次に何らかのダメージを受けた50体の敵を即死させる | レクイエム |
+| ![ウェアウルフ](../assets/images/database/artifacts/af/ウェアウルフ.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [ウェアウルフ](../artifacts/werewolf.md) | <span class="rank-s">**S**</span> | 4 | 敵を2500体倒すごとに狂奔のルーンの効果を発動。　クリティカル率+3% | ブラッドムーン |
+| ![アビス](../assets/images/database/artifacts/af/アビス.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [アビス](../artifacts/abyss.md) | D | 3 | すべてのマナ獲得率が50%だけ攻撃力に**転換**される | マグナムオプス、コズミックホラー |
+| ![黄金のルーレット](../assets/images/database/artifacts/af/黄金のルーレット.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [黄金のルーレット](../artifacts/golden-roulette.md) | <span class="rank-a">**A**</span> | 1 | ランダムなLegendary アーティファクトを1つ獲得する[^8] | ギルガメッシュ |
+| ![ジェットエンジン](../assets/images/database/artifacts/af/ジェットエンジン.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [ジェットエンジン](../artifacts/jet-engine.md) | <span class="rank-s">**S**</span> | 5 | 移動し続けると攻撃力増幅+15%。　移動速度+5% | ゼロバック |
+| ![ロンギヌスの槍](../assets/images/database/artifacts/af/ロンギヌスの槍.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [ロングギヌスの窓](../artifacts/spear-of-longinus.md) | B | 4 | 強力な雷を落とす(クールタイム:12秒) | ゴッドハンド |
+| ![マトリックス](../assets/images/database/artifacts/af/マトリックス.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [マトリックス](../artifacts/matrix.md) | C | 2 | 全ての魔法のサイズ増加率、持続時間増加率、クールタイム減少率の合計値20%ごとに全ての魔法のダメージ+1% | アービター |
+| ![花束](../assets/images/database/artifacts/af/花束.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [花束](../artifacts/bouquet.md) | <span class="rank-a">**A**</span> | 2 | 商人が販売する全商品の販売価格-25% | ブローカー |
+| ![プラズマ](../assets/images/database/artifacts/af/プラズマ.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [プラズマ](../artifacts/plasma.md) | E | × | 攻撃力増幅+40%、全ての魔法のサイズ<span style="color: #F54738">-20%</span>[^9] | アンドロイド |
+| ![オカルト](../assets/images/database/artifacts/af/オカルト.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [オカルト](../artifacts/occult.md) | D | 4 | 全ての敵の最大HP減少率の同量分、最大HP増加。　全ての敵の最大HP-5% | ファナティック、メデューサ |
+| ![ゴブリン](../assets/images/database/artifacts/af/ゴブリン.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | ゴブリン |  |  | 大量のマナオーブ通貨を獲得する。 |  |
+| ![デスペラード](../assets/images/database/artifacts/af/デスペラード.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [デスペラード](../artifacts/desperado.md) | D | 1 | 6秒間、敵に与える全てのダメージ2倍増加(30秒ごとに発動される、歯車の効果は適用されない)。　攻撃力増幅+30％) | デッドアイ |
+| ![創造術](../assets/images/database/artifacts/af/創造術.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [創造術](../artifacts/creation-art.md) | C | 1 | 同じ魔法を5回発動するたびに、次の1回は半分のクールタイムで発動できる。　すべての魔法のダメージ量+50% | 第5元素 |
+| ![ウラニウム](../assets/images/database/artifacts/af/ウラニウム.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [ウラン](../artifacts/uranium.md) | B | 3 | 攻撃力+100%、すべての魔法のサイズ+25%、1秒あたりの体力回復率<span style="color: #F54738">-0.25%</span> | ニュークリア |
+| ![魔剣](../assets/images/database/artifacts/af/魔剣.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [魔剣](../artifacts/demon-sword.md) | <span class="rank-a">**A**</span> | 3[^10] | HPが20%未満になった敵を即死させる | エゴソード |
+| ![金銀財宝](../assets/images/database/artifacts/af/金銀財宝.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [金銀財宝](../artifacts/treasure.md) | <span class="rank-a">**A**</span> | 4 | 周囲に通常宝箱を3つ,遺物箱[^11]を1つ出現させる | ギルガメッシュ |
+| ![アクセラレータ](../assets/images/database/artifacts/af/アクセラレータ.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [アクセラレータ](../artifacts/accelerator.md) | <span class="rank-s">**S**</span> | 2 | 移動速度増加率3%ごとに全ての魔法のクールタイム-1% | ゼロバック |
+| ![超越体](../assets/images/database/artifacts/af/超越体.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [超越体](../artifacts/transcendent.md) | B | 4 | 最大レベルのアクティブ魔法１つごとに全ての魔法のダメージ量+15% | アービター |
+| ![ゲノムマップ](../assets/images/database/artifacts/af/ゲノムマップ.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [ゲノムマップ](../artifacts/genome-map.md) | <span class="rank-a">**A**</span> | 3[^12] | すべての敵の最大HP-20% | ヴェノム |
+| ![死神の鎌](../assets/images/database/artifacts/af/死神の鎌.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [死神の鎌](../artifacts/reapers-scythe.md) | <span class="rank-s">**S**</span> | 5 | 初めて攻撃された敵が8%の確率で即死する。　全ての敵の最大HP-13% | ネクロマンサー |
+| ![アイアンメイデン](../assets/images/database/artifacts/af/アイアンメイデン.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [アイアンメイデン](../artifacts/iron-maiden.md) | D | 3 | 15%の確率で倒した敵が爆発する(爆発ダメージ量は敵の最大HPの75%) | ナイトメア |
+| ![バリスタ](../assets/images/database/artifacts/af/バリスタ.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [バリスタ](../artifacts/ballista.md) | E | 1 | HP75%以上の敵に50%追加ダメージ。　クリティカル倍率+50% | スナイパー |
+| ![処刑者の斧](../assets/images/database/artifacts/af/処刑者の斧.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [処刑者の斧](../artifacts/executioners-axe.md) | C | 4 | クリティカル倍率+100% | ブッチャー |
+| ![アカシックレコード](../assets/images/database/artifacts/af/アカシックレコード.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [アカシックレコード](../artifacts/akashic-records.md) | <span class="rank-s">**S**</span> | 6 | 現在レベル2につき攻撃力増幅+1%。　現在レベル、最大レベル+5 | オラクル |
+| ![DNA](../assets/images/database/artifacts/af/DNA.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [DNA](../artifacts/dna.md) | <span class="rank-a">**A**</span> | 5 | 獲得したオベリスク１つごとに攻撃力増幅と最大HP+8%（適用するたびに効果-15％） | ホムンクルス |
+| ![キューブ](../assets/images/database/artifacts/af/キューブ.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [キューブ](../artifacts/cube.md) | <span class="rank-s">**S**</span> | 4 | 全ての一般強化(パッシブ)魔法の現在レベルと最大レベル+1。　マナ獲得量+25% | オラクル |
+| ![神聖不可侵](../assets/images/database/artifacts/af/神聖不可侵.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [神聖不可侵](../artifacts/sanctuary.md) | <span class="rank-a">**A**</span> | 1 | HPが最大のとき攻撃力増幅+50%、受けるダメージ量-20% | アークエンジェル |
+| ![ドラゴンの魔力](../assets/images/database/artifacts/af/ドラゴンの魔力.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [ドラゴンの魔力](../artifacts/dragon-magic.md) | B | 6 | 攻撃力、攻撃力増幅+40% | レッドドラゴン |
+| ![ジョーカー](../assets/images/database/artifacts/af/ジョーカー.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [ジョーカー](../artifacts/joker.md) | B | 8 | クリティカル発動時、50%の確率でクリティカル倍率が1回重複する[^13] | トリックスター |
+| ![タイタンの権能](../assets/images/database/artifacts/af/タイタンの権能.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [タイタンの権能](../artifacts/titans-authority.md) | B | 1 | 攻撃力増加率×1.5 | アーキテクト |
+| ![ガイア](../assets/images/database/artifacts/af/ガイア.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [ガイア](../artifacts/gaia.md) | <span class="rank-a">**A**</span> | 2 | 最大HP20ごとに攻撃力+3%。　最大HP+50% | アーキテクト |
+| ![契約の箱](../assets/images/database/artifacts/af/契約の箱.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [契約の箱](../artifacts/ark-of-the-covenant.md) | <span class="rank-s">**S**</span> | 1 | ランダムな[ルーン](glossary.md)の効果が発動する(クールタイム:45秒)。　全ての敵のHP-10% | ギルガメッシュ |
+| ![王冠](../assets/images/database/artifacts/af/王冠.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [王冠](../artifacts/crown.md) | B | 2 | 所持中のEpic AF1つにつき攻撃力増幅+1%、Special AF1つにつき攻撃力増幅+5% | モナーク、ギルガメッシュ |
+| ![ウロボロス](../assets/images/database/artifacts/af/ウロボロス.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [ウロボロス](../artifacts/ouroboros.md) | <span class="rank-s">**S**</span> | 3 | すべての魔法のクールタイム-15% | クロノス |
+| ![イクリプス](../assets/images/database/artifacts/af/イクリプス.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [イクリプス](../artifacts/eclipse.md) | <span class="rank-s">**S**</span> | 7 | 敵が失っている体力に比例し最大+50%の追加ダメージを与える[^14] | ブラッドムーン |
+| ![エクスカリバー](../assets/images/database/artifacts/af/エクスカリバー.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [エクスカリバー](../artifacts/excalibur.md) | B | 9 | キャラクターを中心にオーラが生成され、オーラ範囲内の敵に25%の追加ダメージを与える | アヴァロン |
+| ![ネクサス](../assets/images/database/artifacts/af/ネクサス.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [ネクサス](../artifacts/nexus.md) | B | 5 | 攻撃魔法を1つ選択してダメージ量を240%増加 | コンフラックス |
+| ![龍の心](../assets/images/database/artifacts/af/龍の心.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [龍の心](../artifacts/dragon-heart.md) | C | 3 | 攻撃力増幅量×1.3 | レッドドラゴン |
+| ![女伯爵](../assets/images/database/artifacts/af/女伯爵.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [女伯爵](../artifacts/countess.md) | D | 2 | エリートモンスター撃破時爆発発生(爆発ダメージ量は敵最大HPの25%)[^15]    攻撃力増幅+20% | ナイトメア |
+| ![ウィドウメイカー](../assets/images/database/artifacts/af/ウィドウメイカー.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [ウィドウメイカー](../artifacts/widowmaker.md) | B | 7 | クリティカル率1%ごとにクリティカル倍率+1%。　クリティカル率+10% | ハートブレイカー |
 
 ### シナジー
 
@@ -222,52 +223,52 @@ wiki内記事へのご意見・ご要望はdiscordにて受付中です。
 
 | 画像 | 名称 | tier | 優先度 | 効果 | 必要AF |
 | --- | --- | --- | --- | --- | --- |
-| ![えご](../assets/images/database/artifacts/えご.png){ width="30" height="30" } | エゴソード | C | 1 | 体力が25%未満の敵を即死させる | <span class="rarity-legend">魔剣</span>、<span class="rarity-epic">インプ</span>、<span class="rarity-epic">注視者の目</span>、<span class="rarity-epic">魔晶石</span> |
-| ![ない](../assets/images/database/artifacts/ない.png){ width="30" height="30" } | ナイトメア | E | × | 死体爆発のサイズ+15%。　死体爆発の威力が時々大きく強化される | <span class="rarity-legend">アイアンメイデン</span>、<span class="rarity-legend">女伯爵</span>、<span class="rarity-epic">カーニバル</span>、<span class="rarity-epic">ギロチン</span> |
-| ![れど](../assets/images/database/artifacts/れど.png){ width="30" height="30" } | [レッドドラゴン](../synergies/red-dragon.md) | E | × | 攻撃力、攻撃力増幅、すべての魔法ダメージ+40% | <span class="rarity-legend">ドラゴンの魔力</span>、<span class="rarity-legend">龍の心</span>、<span class="rarity-special">用言</span>、<span class="rarity-rare">ドラゴンの鱗</span> |
-| ![ゔぇの](../assets/images/database/artifacts/ゔぇの.png){ width="30" height="30" } | ヴェノム | B | 1 | 敵最大HP減少率×1.15 | <span class="rarity-legend">ゲノムマップ</span>、<span class="rarity-special">バジリスク</span>、<span class="rarity-rare">ウイルス</span>、標本 |
-| ![あゔぁ](../assets/images/database/artifacts/あゔぁ.png){ width="30" height="30" } | アヴァロン | E | × | エクスカリバーの効果が1.5倍増加し、オーラ範囲が広くなる。　HP自動回復率0.1%増加 | <span class="rarity-legend">エクスカリバー</span>、<span class="rarity-special">マーリンのマント</span>、<span class="rarity-epic">世界樹の葉</span>、<span class="rarity-rare">聖杯</span> |
-| ![おら](../assets/images/database/artifacts/おら.png){ width="30" height="30" } | オラクル | <span class="rank-s">**S**</span> | 4 | 通常パッシプ魔法の効果が25%増加する。 | <span class="rarity-legend">アカシックレコード</span>、<span class="rarity-legend">キューブ</span>、<span class="rarity-epic">ピラミッド</span>、<span class="rarity-rare">フクロウ</span> |
-| ![あく](../assets/images/database/artifacts/あく.png){ width="30" height="30" } | [アークエンジェル](../synergies/archangel.md) | <span class="rank-a">**A**</span> | 7 | 復活回数+1、最大HP+100% | <span class="rarity-legend">神聖不可侵</span>、<span class="rarity-special">ヘイロー</span>、<span class="rarity-rare">ステンドグラス</span>、<span class="rarity-rare">十字架</span> |
-| ![だいご](../assets/images/database/artifacts/だいご.png){ width="30" height="30" } | 第5元素 | D | × | 各魔法の5回目の詠唱が50%の追加ダメージを与える。　すべての魔法のダメージ+50% | <span class="rarity-legend">創造術</span>、<span class="rarity-special">エーテル</span>、<span class="rarity-rare">古木の杖</span>、魔法スクロール |
-| ![ねくろ](../assets/images/database/artifacts/ねくろ.png){ width="30" height="30" } | ネクロマンサー | B | 2 | 死神の鎌による即死時、死体爆発発生(75%分) | <span class="rarity-legend">死神の鎌</span>、<span class="rarity-special">アンデッド</span>、<span class="rarity-epic">霊魂</span>、<span class="rarity-rare">ランタン</span> |
-| ![でっど](../assets/images/database/artifacts/でっど.png){ width="30" height="30" } | デッドアイ | E | × | デスペラード発動中は常にクリティカル発生。　クリティカル倍率+50% | <span class="rarity-legend">デスペラード</span>、<span class="rarity-epic">烙印</span>、カラス、ターゲットペーパー |
-| ![とり](../assets/images/database/artifacts/とり.png){ width="30" height="30" } | トリックスター | D | × | 四つ葉のクローバーのクリティカルがジョーカーを発動させる。　クリティカル率7%増加 | <span class="rarity-legend">ジョーカー</span>、<span class="rarity-epic">タロットカード</span>、<span class="rarity-rare">四つ葉のクローバー</span>、虹 |
-| ![すな](../assets/images/database/artifacts/すな.png){ width="30" height="30" } | スナイパー | E | × | 体力が75%以上の敵に25%追加ダメージ | <span class="rarity-legend">バリスタ</span>、<span class="rarity-epic">ギロチン</span>、<span class="rarity-rare">バラ</span>、<span class="rarity-rare">レーダー</span> |
-| ![にゅーくり](../assets/images/database/artifacts/にゅーくり.png){ width="30" height="30" } | ニュークリア | D | × | 全ての魔法のサイズ増加率3%ごとに攻撃力+1%。　すべての魔法のサイズ20%増加 | <span class="rarity-legend">ウラニウム</span>、<span class="rarity-special">増幅器</span>、<span class="rarity-rare">爆弾</span>、火薬 |
-| ![ぜろ](../assets/images/database/artifacts/ぜろ.png){ width="30" height="30" } | ゼロバック | D | 1 | ジェットエンジンの効果量×3 | <span class="rarity-legend">アクセラレータ</span>、<span class="rarity-special">ジェットエンジン</span>、<span class="rarity-rare">そよ風</span>、ほうき |
-| ![あび](../assets/images/database/artifacts/あび.png){ width="30" height="30" } | アービター | D | × | すべての魔法のダメージ増加率×1.25 | <span class="rarity-legend">超越体</span>、<span class="rarity-special">フェアリー</span>、<span class="rarity-epic">スターライト</span>、<span class="rarity-rare">マナフレイム</span> |
-| ![くろ](../assets/images/database/artifacts/くろ.png){ width="30" height="30" } | クロノス | <span class="rank-a">**A**</span> | 4 | すべての魔法のクールタイム減少率3%につき攻撃力増幅+1%、全ての魔法のクールタイム5%減少 | <span class="rarity-legend">ウロボロス</span>、<span class="rarity-epic">魔法使いの帽子</span>、<span class="rarity-epic">黒猫</span>、<span class="rarity-rare">砂時計</span> |
-| ![もな](../assets/images/database/artifacts/もな.png){ width="30" height="30" } | モナーク | D | × | 所持中の通常AF1つにつき攻撃力+1%、Rare AF1つにつき攻撃力+3% | <span class="rarity-legend">王冠</span>、<span class="rarity-epic">ダイヤモンド</span>、サファイア、ルビー |
-|  | アーキテクト | E | × | 攻撃力100%増幅 | <span class="rarity-legend">ガイア</span>、<span class="rarity-legend">タイタンの権能</span>、<span class="rarity-special">幾何学</span>、<span class="rarity-special">結界</span>、<span class="rarity-rare">ゴーレムの核</span> |
-| ![ごはん](../assets/images/database/artifacts/ごはん.png){ width="30" height="30" } | ゴッドハンド | D | 2 | ロンギヌスの窓による雷が1つに統合され、強化される | <span style="color: red">ロンギヌスの窓</span>、<span class="rarity-epic">雷</span>、<span class="rarity-rare">聖杯</span>、<span class="rarity-rare">十字架</span> |
-|  | マグナムオプス | D | × | 全てのシナジーの条件が１満たされる | <span class="rarity-special">賢者の石</span>、<span class="rarity-special">エーテル</span>、<span class="rarity-special">アビス</span>、<span class="rarity-special">特異点</span>、<span class="rarity-epic">ピラミッド</span> |
-| ![ぱら](../assets/images/database/artifacts/ぱら.png){ width="30" height="30" } | パラディン | D | 3 | 無敵状態時、攻撃力増幅+100%。　被ダメージ量-5% | <span class="rarity-special">結界</span>、<span class="rarity-epic">イージス</span>、<span class="rarity-rare">マナシールド</span>、<span class="rarity-rare">フォースシールド</span> |
-| ![あじ](../assets/images/database/artifacts/あじ.png){ width="30" height="30" } | AGI | D | 4 | マトリックスの効果分だけ攻撃力が増加&増幅される | <span class="rarity-special">マトリックス</span>、<span class="rarity-special">特異点</span>、<span class="rarity-special">ASI</span>、<span class="rarity-epic">オキュラス</span> |
-| ![とれ](../assets/images/database/artifacts/とれ.png){ width="30" height="30" } | トレジャーハンター | <span class="rank-a">**A**</span> | 6 | ランダムな地点に通常宝箱を2つ生成する。　アイテム獲得半径+25% | <span class="rarity-special">宝の地図</span>、<span class="rarity-epic">鍵束</span>、<span class="rarity-rare">ミミック</span>、呪文のリュック |
-| ![ぶら](../assets/images/database/artifacts/ぶら.png){ width="30" height="30" } | ブラッドムーン | <span class="rank-s">**S**</span> | 5 | 狂乱のルーンが非活性状態でも効果が適用され、狂乱のルーン発動中はさらに追加ダメージ+25% | <span class="rarity-legend">イクリプス</span>、<span class="rarity-special">ウェアウルフ</span>、<span class="rarity-special">狩人</span>、<span class="rarity-epic">注視者の目</span> |
-| ![はと](../assets/images/database/artifacts/はと.png){ width="30" height="30" } | ハートブレイカー | E | × | クリティカル倍率×1.25 | <span class="rarity-legend">ウィドウメイカー</span>、<span class="rarity-special">暗殺</span>、<span class="rarity-epic">カーニバル</span>、<span class="rarity-rare">舞踏会の仮面</span>、影のマント |
-| ![わんだら](../assets/images/database/artifacts/わんだら.png){ width="30" height="30" } | [ワンダーランド](../synergies/wonderland.md) | <span class="rank-s">**S**</span> | 1 | 全ての敵とキャラクターのサイズ、敵の最大HP-9% | <span class="rarity-special">おもちゃの城</span>、<span class="rarity-special">フェアリー</span>、<span class="rarity-epic">ユニコーン</span>、童話 |
-| ![こずほ](../assets/images/database/artifacts/こずほ.png){ width="30" height="30" } | コズミックホラー | D | × | ネクロノミコンとアビスのデメリットが消滅する | <span class="rarity-special">ネクロノミコン</span>、<span class="rarity-special">アビス</span>、<span class="rarity-epic">千里眼</span> |
-| ![あんど](../assets/images/database/artifacts/あんど.png){ width="30" height="30" } | アンドロイド | E | × | プラズマのデメリットが消滅する。　攻撃力+20% | <span class="rarity-special">プラズマ</span>、<span class="rarity-special">サイボーグ</span>、<span class="rarity-rare">歯車</span> |
-| ![ぐら](../assets/images/database/artifacts/ぐら.png){ width="30" height="30" } | グラビティ | <span class="rank-s">**S**</span> | 6 | 重力球の範囲拡大。　すべての敵の移動速度-5% | <span class="rarity-special">増幅器</span>、<span class="rarity-epic">重力球</span>、<span class="rarity-epic">クモの巣</span> |
-| ![じに](../assets/images/database/artifacts/じに.png){ width="30" height="30" } | ジーニアス | E | × | 成長強化魔法のレベル上限+10。　マナ獲得量+25% | <span class="rarity-special">幾何学</span>、<span class="rarity-rare">フクロウ</span>、<span class="rarity-rare">学士帽</span>、魔法の古書 |
-|  | コンフラックス | E | × | ネクサスの効果が1.5倍増加する | <span class="rarity-legend">ネクサス</span>、<span class="rarity-special">人工知能魔法</span>、<span class="rarity-special">ASI</span>、<span class="rarity-epic">マナ回路</span> |
-|  | ブッチャー | E | × | ボスウェーブモンスターに15%の追加ダメージを与える | <span class="rarity-legend">処刑者の斧</span>、<span class="rarity-special">狩人</span>、<span class="rarity-rare">肉</span>、カラス |
-|  | ギルガメッシュ | E | × | 敵を2500体倒すと強欲のルーン効果が発動する | <span class="rarity-legend">金銀財宝</span>、<span class="rarity-legend">契約の箱</span>、<span class="rarity-legend">王冠</span>、<span class="rarity-special">黄金のルーレット</span>、<span class="rarity-epic">コイン</span> |
-|  | ホムンクルス | <span class="rank-a">**A**</span> | 2 | 死亡時、30%の確率で復活する | <span class="rarity-legend">DNA</span>、<span class="rarity-special">賢者の石</span>、<span class="rarity-epic">二つ目の心臓</span>、<span class="rarity-rare">生体シールド</span> |
-|  | ブローカー | <span class="rank-a">**A**</span> | 3 | 商人の25%割引商品が無料になる | <span class="rarity-special">花束</span>、<span class="rarity-special">賢者の石</span>、<span class="rarity-epic">黒猫</span>、<span class="rarity-rare">バラ</span> |
-|  | レクイエム | C | × | 冥府の効果で即死させた敵が死の鐘のスタックを蓄積する | <span class="rarity-special">死の鐘</span>、<span class="rarity-special">冥府</span>、<span class="rarity-epic">霊魂</span>、<span class="rarity-epic">エクソシズム</span> |
-|  | ファナティック | E | × | 烙印の効果が2倍増加し、発動時間が2倍速くなる | <span class="rarity-special">オカルト</span>、<span class="rarity-special">ネクロノミコン</span>、<span class="rarity-epic">烙印</span> |
-|  | メデューサ | E | × | 対象に適用されたヒドラのスタック数だけ追加ダメージを与える | <span class="rarity-special">ヒドラ</span>、<span class="rarity-special">オカルト</span>、<span class="rarity-epic">イージス</span>、<span class="rarity-rare">変異因子</span> |
-|  | ドミナス | E | × | 有効な組み合わせ魔法1つにつき組み合わせ魔法のダメージ量が25%増加する | <span class="rarity-special">権能の領域</span>、<span class="rarity-special">用言</span>、<span class="rarity-epic">魔晶石</span>、<span class="rarity-rare">呪文のマント</span> |
-| ![えり](../assets/images/database/artifacts/えり.png){ width="30" height="30" } | エリクサー | <span class="rank-a">**A**</span> | 1 | HPポーションの回復が即時行われる。　HPポーションのクールタイム-20秒。　ライフオーブの回復量+50% | <span class="rarity-epic">世界樹の葉</span>、マンドレイク、HPポーション |
-| ![ひりふぁ](../assets/images/database/artifacts/ひりふぁ.png){ width="30" height="30" } | [ヒーリングファクター](../synergies/healing-factor.md) | <span class="rank-s">**S**</span> | 3 | 生体シールドによる追加HPにHP自動回復が適用される。　HP自動回復率+0.5% | <span class="rarity-epic">二つ目の心臓</span>、<span class="rarity-rare">生体シールド</span>、血液パック |
-| ![すちぱん](../assets/images/database/artifacts/すちぱん.png){ width="30" height="30" } | [スチームパンク](../synergies/steampunk.md) | <span class="rank-s">**S**</span> | 2 | すべてのアーティファクトのクールタイム-12%。　すべての魔法の持続時間+12% | <span class="rarity-epic">ゼンマイ</span>、<span class="rarity-epic">懐中時計</span>、<span class="rarity-rare">歯車</span> |
-| ![にん](../assets/images/database/artifacts/にん.png){ width="30" height="30" } | ニンフ | E | × | すべての魔法のダメージ+75% | <span class="rarity-epic">大釜</span>、<span class="rarity-epic">雷</span>、<span class="rarity-epic">気象調節機</span>、<span class="rarity-epic">魔力の宝珠</span> |
-| ![かおす](../assets/images/database/artifacts/かおす.png){ width="30" height="30" } | カオス | E | × | パンドラの箱が発動した魔法の威力2倍 | <span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">ピラミッド</span>、<span class="rarity-rare">ハーモニー</span>、ハープ |
-| ![じん](../assets/images/database/artifacts/じん.png){ width="30" height="30" } | ジン | <span class="rank-a">**A**</span> | 5 | 通常敵がマナオーブ(大)をまれにドロップする。　マナ獲得量+10% | <span class="rarity-epic">魔力の泉</span>、<span class="rarity-epic">マーキュリー</span>、<span class="rarity-rare">オーロラ</span>、サファイア |
-| ![うぉま](../assets/images/database/artifacts/うぉま.png){ width="30" height="30" } | ウォーマシン | E | × | 戦争の旗の効果量が即時最大となる。　攻撃力+15% | <span class="rarity-epic">戦争の旗</span>、<span class="rarity-epic">攻城ハンマー</span>、<span class="rarity-rare">ゴーレムの核</span>、<span class="rarity-rare">歯車</span> |
+| ![エゴソード](../assets/images/database/synergies/エゴソード.png){ width="48" height="60" } | エゴソード | C | 1 | 体力が25%未満の敵を即死させる | <span class="rarity-legend">魔剣</span>、<span class="rarity-epic">インプ</span>、<span class="rarity-epic">注視者の目</span>、<span class="rarity-epic">魔晶石</span> |
+| ![ナイトメア](../assets/images/database/synergies/ナイトメア.png){ width="48" height="60" } | ナイトメア | E | × | 死体爆発のサイズ+15%。　死体爆発の威力が時々大きく強化される | <span class="rarity-legend">アイアンメイデン</span>、<span class="rarity-legend">女伯爵</span>、<span class="rarity-epic">カーニバル</span>、<span class="rarity-epic">ギロチン</span> |
+| ![レッドドラゴン](../assets/images/database/synergies/レッドドラゴン.png){ width="48" height="60" } | [レッドドラゴン](../synergies/red-dragon.md) | E | × | 攻撃力、攻撃力増幅、すべての魔法ダメージ+40% | <span class="rarity-legend">ドラゴンの魔力</span>、<span class="rarity-legend">龍の心</span>、<span style="color: red">用言</span>、<span class="rarity-rare">ドラゴンの鱗</span> |
+| ![ヴェノム](../assets/images/database/synergies/ヴェノム.png){ width="48" height="60" } | ヴェノム | B | 1 | 敵最大HP減少率×1.15 | <span class="rarity-legend">ゲノムマップ</span>、<span style="color: red">バジリスク</span>、<span class="rarity-rare">ウイルス</span>、標本 |
+| ![アヴァロン](../assets/images/database/synergies/アヴァロン.png){ width="48" height="60" } | アヴァロン | E | × | エクスカリバーの効果が1.5倍増加し、オーラ範囲が広くなる。　HP自動回復率0.1%増加 | <span class="rarity-legend">エクスカリバー</span>、<span style="color: red">マーリンのマント</span>、<span class="rarity-epic">世界樹の葉</span>、<span class="rarity-rare">聖杯</span> |
+| ![オラクル](../assets/images/database/synergies/オラクル.png){ width="48" height="60" } | オラクル | <span class="rank-s">**S**</span> | 4 | 通常パッシプ魔法の効果が25%増加する。 | <span class="rarity-legend">アカシックレコード</span>、<span style="color: red">キューブ</span>、<span class="rarity-epic">ピラミッド</span>、<span class="rarity-rare">フクロウ</span> |
+| ![アークエンジェル](../assets/images/database/synergies/アークエンジェル.png){ width="48" height="60" } | [アークエンジェル](../synergies/archangel.md) | <span class="rank-a">**A**</span> | 7 | 復活回数+1、最大HP+100% | <span class="rarity-legend">神聖不可侵</span>、<span style="color: red">ヘイロー</span>、<span class="rarity-rare">ステンドグラス</span>、<span class="rarity-rare">十字架</span> |
+| ![第5元素](../assets/images/database/synergies/第5元素.png){ width="48" height="60" } | 第5元素 | D | × | 各魔法の5回目の詠唱が50%の追加ダメージを与える。　すべての魔法のダメージ+50% | <span class="rarity-legend">創造術</span>、<span style="color: red">エーテル</span>、<span class="rarity-rare">古木の杖</span>、魔法スクロール |
+| ![ネクロマンサー](../assets/images/database/synergies/ネクロマンサー.png){ width="48" height="60" } | ネクロマンサー | B | 2 | 死神の鎌による即死時、死体爆発発生(75%分) | <span class="rarity-legend">死神の鎌</span>、<span style="color: red">アンデッド</span>、<span class="rarity-epic">霊魂</span>、<span class="rarity-rare">ランタン</span> |
+| ![デッドアイ](../assets/images/database/synergies/デッドアイ.png){ width="48" height="60" } | デッドアイ | E | × | デスペラード発動中は常にクリティカル発生。　クリティカル倍率+50% | <span class="rarity-legend">デスペラード</span>、<span class="rarity-epic">烙印</span>、カラス、ターゲットペーパー |
+| ![トリックスター](../assets/images/database/synergies/トリックスター.png){ width="48" height="60" } | トリックスター | D | × | 四つ葉のクローバーのクリティカルがジョーカーを発動させる。　クリティカル率7%増加 | <span class="rarity-legend">ジョーカー</span>、<span class="rarity-epic">タロットカード</span>、<span class="rarity-rare">四つ葉のクローバー</span>、虹 |
+| ![スナイパー](../assets/images/database/synergies/スナイパー.png){ width="48" height="60" } | スナイパー | E | × | 体力が75%以上の敵に25%追加ダメージ | <span class="rarity-legend">バリスタ</span>、<span class="rarity-epic">ギロチン</span>、<span class="rarity-rare">バラ</span>、<span class="rarity-rare">レーダー</span> |
+| ![ニュークリア](../assets/images/database/synergies/ニュークリア.png){ width="48" height="60" } | ニュークリア | D | × | 全ての魔法のサイズ増加率3%ごとに攻撃力+1%。　すべての魔法のサイズ20%増加 | <span class="rarity-legend">ウラニウム</span>、<span style="color: red">増幅器</span>、<span class="rarity-rare">爆弾</span>、火薬 |
+| ![ゼロバック](../assets/images/database/synergies/ゼロバック.png){ width="48" height="60" } | ゼロバック | D | 1 | ジェットエンジンの効果量×3 | <span class="rarity-legend">アクセラレータ</span>、<span style="color: red">ジェットエンジン</span>、<span class="rarity-rare">そよ風</span>、ほうき |
+| ![アービター](../assets/images/database/synergies/アービター.png){ width="48" height="60" } | アービター | D | × | すべての魔法のダメージ増加率×1.25 | <span class="rarity-legend">超越体</span>、<span style="color: red">フェアリー</span>、<span class="rarity-epic">スターライト</span>、<span class="rarity-rare">マナフレイム</span> |
+| ![クロノス](../assets/images/database/synergies/クロノス.png){ width="48" height="60" } | クロノス | <span class="rank-a">**A**</span> | 4 | すべての魔法のクールタイム減少率3%につき攻撃力増幅+1%、全ての魔法のクールタイム5%減少 | <span class="rarity-legend">ウロボロス</span>、<span class="rarity-epic">魔法使いの帽子</span>、<span class="rarity-epic">黒猫</span>、<span class="rarity-rare">砂時計</span> |
+| ![モナーク](../assets/images/database/synergies/モナーク.png){ width="48" height="60" } | モナーク | D | × | 所持中の通常AF1つにつき攻撃力+1%、Rare AF1つにつき攻撃力+3% | <span class="rarity-legend">王冠</span>、<span class="rarity-epic">ダイヤモンド</span>、サファイア、ルビー |
+| ![アーキテクト](../assets/images/database/synergies/アーキテクト.png){ width="48" height="60" } | アーキテクト | E | × | 攻撃力100%増幅 | <span class="rarity-legend">ガイア</span>、<span class="rarity-legend">タイタンの権能</span>、<span style="color: red">幾何学</span>、<span style="color: red">結界</span>、<span class="rarity-rare">ゴーレムの核</span> |
+| ![ゴッドハンド](../assets/images/database/synergies/ゴッドハンド.png){ width="48" height="60" } | ゴッドハンド | D | 2 | ロンギヌスの窓による雷が1つに統合され、強化される | <span style="color: red">ロンギヌスの窓</span>、<span class="rarity-epic">雷</span>、<span class="rarity-rare">聖杯</span>、<span class="rarity-rare">十字架</span> |
+| ![マグナムオプス](../assets/images/database/synergies/マグナムオプス.png){ width="48" height="60" } | マグナムオプス | D | × | 全てのシナジーの条件が１満たされる | <span style="color: red">賢者の石</span>、<span style="color: red">エーテル</span>、<span style="color: red">アビス</span>、<span style="color: red">特異点</span>、<span class="rarity-epic">ピラミッド</span> |
+| ![パラディン](../assets/images/database/synergies/パラディン.png){ width="48" height="60" } | パラディン | D | 3 | 無敵状態時、攻撃力増幅+100%。　被ダメージ量-5% | <span style="color: red">結界</span>、<span class="rarity-epic">イージス</span>、<span class="rarity-rare">マナシールド</span>、<span class="rarity-rare">フォースシールド</span> |
+| ![AGI](../assets/images/database/synergies/AGI.png){ width="48" height="60" } | AGI | D | 4 | マトリックスの効果分だけ攻撃力が増加&増幅される | <span style="color: red">マトリックス</span>、<span style="color: red">特異点</span>、<span style="color: red">ASI</span>、<span class="rarity-epic">オキュラス</span> |
+| ![トレジャーハンター](../assets/images/database/synergies/トレジャーハンター.png){ width="48" height="60" } | トレジャーハンター | <span class="rank-a">**A**</span> | 6 | ランダムな地点に通常宝箱を2つ生成する。　アイテム獲得半径+25% | <span style="color: red">宝の地図</span>、<span class="rarity-epic">鍵束</span>、<span class="rarity-rare">ミミック</span>、呪文のリュック |
+| ![ブラッドムーン](../assets/images/database/synergies/ブラッドムーン.png){ width="48" height="60" } | ブラッドムーン | <span class="rank-s">**S**</span> | 5 | 狂乱のルーンが非活性状態でも効果が適用され、狂乱のルーン発動中はさらに追加ダメージ+25% | <span class="rarity-legend">イクリプス</span>、<span style="color: red">ウェアウルフ</span>、<span style="color: red">狩人</span>、<span class="rarity-epic">注視者の目</span> |
+| ![ハートブレイカー](../assets/images/database/synergies/ハートブレイカー.png){ width="48" height="60" } | ハートブレイカー | E | × | クリティカル倍率×1.25 | <span class="rarity-legend">ウィドウメイカー</span>、<span style="color: red">暗殺</span>、<span class="rarity-epic">カーニバル</span>、<span class="rarity-rare">舞踏会の仮面</span>、影のマント |
+| ![ワンダーランド](../assets/images/database/synergies/ワンダーランド.png){ width="48" height="60" } | [ワンダーランド](../synergies/wonderland.md) | <span class="rank-s">**S**</span> | 1 | 全ての敵とキャラクターのサイズ、敵の最大HP-9% | <span style="color: red">おもちゃの城</span>、<span style="color: red">フェアリー</span>、<span class="rarity-epic">ユニコーン</span>、童話 |
+| ![コズミックホラー](../assets/images/database/synergies/コズミックホラー.png){ width="48" height="60" } | コズミックホラー | D | × | ネクロノミコンとアビスのデメリットが消滅する | <span style="color: red">ネクロノミコン</span>、<span style="color: red">アビス</span>、<span class="rarity-epic">千里眼</span> |
+| ![アンドロイド](../assets/images/database/synergies/アンドロイド.png){ width="48" height="60" } | アンドロイド | E | × | プラズマのデメリットが消滅する。　攻撃力+20% | <span style="color: red">プラズマ</span>、<span style="color: red">サイボーグ</span>、<span class="rarity-rare">歯車</span> |
+| ![グラビティ](../assets/images/database/synergies/グラビティ.png){ width="48" height="60" } | グラビティ | <span class="rank-s">**S**</span> | 6 | 重力球の範囲拡大。　すべての敵の移動速度-5% | <span style="color: red">増幅器</span>、<span class="rarity-epic">重力球</span>、<span class="rarity-epic">クモの巣</span> |
+| ![ジーニアス](../assets/images/database/synergies/ジーニアス.png){ width="48" height="60" } | ジーニアス | E | × | 成長強化魔法のレベル上限+10。　マナ獲得量+25% | <span style="color: red">幾何学</span>、<span class="rarity-rare">フクロウ</span>、<span class="rarity-rare">学士帽</span>、魔法の古書 |
+| ![コンフラックス](../assets/images/database/synergies/コンフラックス.png){ width="48" height="60" } | コンフラックス | E | × | ネクサスの効果が1.5倍増加する | <span class="rarity-legend">ネクサス</span>、<span style="color: red">人工知能魔法</span>、<span style="color: red">ASI</span>、<span class="rarity-epic">マナ回路</span> |
+| ![ブッチャー](../assets/images/database/synergies/ブッチャー.png){ width="48" height="60" } | ブッチャー | E | × | ボスウェーブモンスターに15%の追加ダメージを与える | <span class="rarity-legend">処刑者の斧</span>、<span style="color: red">狩人</span>、<span class="rarity-rare">肉</span>、カラス |
+| ![ギルガメッシュ](../assets/images/database/synergies/ギルガメッシュ.png){ width="48" height="60" } | ギルガメッシュ | E | × | 敵を2500体倒すと強欲のルーン効果が発動する | <span class="rarity-legend">金銀財宝</span>、<span class="rarity-legend">契約の箱</span>、<span class="rarity-legend">王冠</span>、<span style="color: red">黄金のルーレット</span>、<span class="rarity-epic">コイン</span> |
+| ![ホムンクルス](../assets/images/database/synergies/ホムンクルス.png){ width="48" height="60" } | ホムンクルス | <span class="rank-a">**A**</span> | 2 | 死亡時、30%の確率で復活する | <span class="rarity-legend">DNA</span>、<span style="color: red">賢者の石</span>、<span class="rarity-epic">二つ目の心臓</span>、<span class="rarity-rare">生体シールド</span> |
+| ![ブローカー](../assets/images/database/synergies/ブローカー.png){ width="48" height="60" } | ブローカー | <span class="rank-a">**A**</span> | 3 | 商人の25%割引商品が無料になる | <span style="color: red">花束</span>、<span style="color: red">賢者の石</span>、<span class="rarity-epic">黒猫</span>、<span class="rarity-rare">バラ</span> |
+| ![レクイエム](../assets/images/database/synergies/レクイエム.png){ width="48" height="60" } | レクイエム | C | × | 冥府の効果で即死させた敵が死の鐘のスタックを蓄積する | <span style="color: red">死の鐘</span>、<span style="color: red">冥府</span>、<span class="rarity-epic">霊魂</span>、<span class="rarity-epic">エクソシズム</span> |
+| ![ファナティック](../assets/images/database/synergies/ファナティック.png){ width="48" height="60" } | ファナティック | E | × | 烙印の効果が2倍増加し、発動時間が2倍速くなる | <span style="color: red">オカルト</span>、<span style="color: red">ネクロノミコン</span>、<span class="rarity-epic">烙印</span> |
+| ![メデューサ](../assets/images/database/synergies/メデューサ.png){ width="48" height="60" } | メデューサ | E | × | 対象に適用されたヒドラのスタック数だけ追加ダメージを与える | <span style="color: red">ヒドラ</span>、<span style="color: red">オカルト</span>、<span class="rarity-epic">イージス</span>、<span class="rarity-rare">変異因子</span> |
+| ![ドミナス](../assets/images/database/synergies/ドミナス.png){ width="48" height="60" } | ドミナス | E | × | 有効な組み合わせ魔法1つにつき組み合わせ魔法のダメージ量が25%増加する | <span style="color: red">権能の領域</span>、<span style="color: red">用言</span>、<span class="rarity-epic">魔晶石</span>、<span class="rarity-rare">呪文のマント</span> |
+| ![エリクサー](../assets/images/database/synergies/エリクサー.png){ width="48" height="60" } | エリクサー | <span class="rank-a">**A**</span> | 1 | HPポーションの回復が即時行われる。　HPポーションのクールタイム-20秒。　ライフオーブの回復量+50% | <span class="rarity-epic">世界樹の葉</span>、マンドレイク、HPポーション |
+| ![ヒーリングファクター](../assets/images/database/synergies/ヒーリングファクター.png){ width="48" height="60" } | [ヒーリングファクター](../synergies/healing-factor.md) | <span class="rank-s">**S**</span> | 3 | 生体シールドによる追加HPにHP自動回復が適用される。　HP自動回復率+0.5% | <span class="rarity-epic">二つ目の心臓</span>、<span class="rarity-rare">生体シールド</span>、血液パック |
+| ![スチームパンク](../assets/images/database/synergies/スチームパンク.png){ width="48" height="60" } | [スチームパンク](../synergies/steampunk.md) | <span class="rank-s">**S**</span> | 2 | すべてのアーティファクトのクールタイム-12%。　すべての魔法の持続時間+12% | <span class="rarity-epic">ゼンマイ</span>、<span class="rarity-epic">懐中時計</span>、<span class="rarity-rare">歯車</span> |
+| ![ニンフ](../assets/images/database/synergies/ニンフ.png){ width="48" height="60" } | ニンフ | E | × | すべての魔法のダメージ+75% | <span class="rarity-epic">大釜</span>、<span class="rarity-epic">雷</span>、<span class="rarity-epic">気象調節機</span>、<span class="rarity-epic">魔力の宝珠</span> |
+| ![カオス](../assets/images/database/synergies/カオス.png){ width="48" height="60" } | カオス | E | × | パンドラの箱が発動した魔法の威力2倍 | <span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">ピラミッド</span>、<span class="rarity-rare">ハーモニー</span>、ハープ |
+| ![ジン](../assets/images/database/synergies/ジン.png){ width="48" height="60" } | ジン | <span class="rank-a">**A**</span> | 5 | 通常敵がマナオーブ(大)をまれにドロップする。　マナ獲得量+10% | <span class="rarity-epic">魔力の泉</span>、<span class="rarity-epic">マーキュリー</span>、<span class="rarity-rare">オーロラ</span>、サファイア |
+| ![ウォーマシン](../assets/images/database/synergies/ウォーマシン.png){ width="48" height="60" } | ウォーマシン | E | × | 戦争の旗の効果量が即時最大となる。　攻撃力+15% | <span class="rarity-epic">戦争の旗</span>、<span class="rarity-epic">攻城ハンマー</span>、<span class="rarity-rare">ゴーレムの核</span>、<span class="rarity-rare">歯車</span> |
 
 ## デウスエクスマキナ使用時のtier
 
@@ -280,189 +281,190 @@ wiki内記事へのご意見・ご要望はdiscordにて受付中です。
 - ×はEより下、最悪、ゴミという意味です。
 - シナジー、Legendary AFは優先度を表記していませんが、これはマグナムオプスを運用することを前提とした場合、優先度は一意に定まらないためです。
 
-| レア度 | 名称 | tier | 優先度 | 効果 | シナジー |
-| --- | --- | --- | --- | --- | --- |
-| Normal | [血液パック](../artifacts/blood-pack.md) | <span class="rank-a">**A**</span> | 1 | 最大HP+30%、1秒当たりのHP回復率+0.3% | ヒーリングファクター |
-| Normal | [影のマント](../artifacts/shadow-cloak.md) | <span class="rank-a">**A**</span> | 4 | 回避率+10% | ハートブレイカー |
-| Normal | [火薬](../artifacts/gunpowder.md) | C | 1 | 全ての魔法のサイズ+10% | ニュークリア |
-| Normal | [呪文のリュック](../artifacts/spell-backpack.md) | C | 3 | アイテム獲得半径+50% | トレジャーハンター |
-| Normal | [標本](../artifacts/specimen.md) | D | 2 | 敵の最大HP-3% | ヴェノム |
-| Normal | [ルビー](../artifacts/ruby.md) | D | 1 | 攻撃力+12% | モナーク |
-| Normal | [標的紙](../artifacts/target-paper.md) | B | 2 | クリティカル率+6% | デッドアイ |
-| Normal | [HPポーション](../artifacts/hp-potion.md) | <span class="rank-a">**A**</span> | 2 | HPが25%を下回った時、3秒かけてHPを50%回復(クールタイム:50秒) | エリクサー |
-| Normal | [ほうき](../artifacts/broom.md) | <span class="rank-s">**S**</span> | 1 | 移動速度+10% | ゼロバック |
-| Normal | マンドレイク | <span class="rank-a">**A**</span> | 3 | ライフオーブの回復量+50% | エリクサー |
-| Normal | [魔法スクロール](../artifacts/magic-scroll.md) | <span class="rank-a">**A**</span> | 6 | 攻撃力+10%、全ての魔法のクールタイム-3% | 第5元素 |
-| Normal | [虹](../artifacts/rainbow.md) | C | 4 | クリティカル倍率+30% | トリックスター |
-| Normal | 松明 | E | × | [火炎球](../magic/fireball.md)、[焼却](../magic/incineration.md)のクールタイム-15% | 習熟(火炎球、焼却) |
-| Normal | 避雷針 | E | × | [落雷](../magic/thunderstorm.md)、[電気ショック](../magic/electric-shock.md)のクールタイム-15% | 習熟（落雷、電気ショック） |
-| Normal | [雪だるま](../artifacts/snowman.md) | E | × | [吹雪](../magic/blizzard.md)、[霜柱](../magic/frost-nova.md)のクールタイム-15% | 習熟（吹雪、霜柱） |
-| Normal | 蛍 | E | × | [精霊](../magic/spirit.md)の数+2 | 習熟（精霊） |
-| Normal | ガラス玉 | E | × | [衛星](../magic/satellite.md)の数+2 | 習熟（衛星） |
-| Normal | 水晶プリズム | E | × | [怪光線](../magic/arcane-ray.md)の数+2 | 習熟（怪光線） |
-| Normal | [カラス](../artifacts/crow.md) | B | 1 | クリティカル率+3%、クリティカル倍率+25% | デッドアイ、ブッチャー |
-| Normal | [サファイア](../artifacts/sapphire.md) | C | 2 | マナ獲得量+12% | モナーク、ジン |
-| Normal | [ハープ](../artifacts/harp.md) | E | × | 全ての魔法の持続時間+12% | カオス |
-| Normal | [魔法の古書](../artifacts/ancient-grimoire.md) | <span class="rank-a">**A**</span> | 5 | 全ての魔法のクールタイム-5% | ジーニアス |
-| <span class="rarity-rare">Rare</span> | [ウイルス](../artifacts/virus.md) | D | 1 | エリートモンスターの最大HP-10% | ヴェノム |
-| <span class="rarity-rare">Rare</span> | [肉](../artifacts/meat.md) | <span class="rank-s">**S**</span> | 3 | プレイヤーの近くにライフオーブ生成(クールタイム:30秒) | ブッチャー |
-| <span class="rarity-rare">Rare</span> | [歯車](../artifacts/gear.md) | <span class="rank-a">**A**</span> | 5 | 全ての**アーティファクト**のクールタイム-20%[^16] | アンドロイド、スチームパンク、ウォーマシン |
-| <span class="rarity-rare">Rare</span> | [砂時計](../artifacts/hourglass.md) | <span class="rank-a">**A**</span> | 7 | 全ての魔法のクールタイム-6% | クロノス |
-| <span class="rarity-rare">Rare</span> | [力場](../artifacts/force-field.md) | <span class="rank-s">**S**</span> | 2 | 受けたダメージを無効化し、3秒間無敵になる(クールタイム:60秒) | パラディン |
-| <span class="rarity-rare">Rare</span> | トーテム | E | × | [つむじ風](../magic/cyclone.md)のダメージ+30%、クールタイム-10% | 習熟（つむじ風） |
-| <span class="rarity-rare">Rare</span> | [四つ葉のクローバー](../artifacts/four-leaf-clover.md) | C | 3 | 同じ敵が5回ダメージを受けるたびに必ずクリティカルが発生する | トリックスター |
-| <span class="rarity-rare">Rare</span> | [バラ](../artifacts/rose.md) | C | 2 | HP75%以上の敵に10%の追加ダメージを与える | スナイパー、ブローカー |
-| <span class="rarity-rare">Rare</span> | [学士帽](../artifacts/graduation-cap.md) | E | × | 魔法の選択肢が4つになる確率+33% | ジーニアス |
-| <span class="rarity-rare">Rare</span> | [変異因子](../artifacts/mutagen.md) | E | 1 | 大型モンスターの最大体力−15% |  |
-| <span class="rarity-rare">Rare</span> | [十字架](../artifacts/cross.md) | <span class="rank-a">**A**</span> | 4 | 受けるダメージ量-12%、1秒当たりのHP回復率+0.3% | アークエンジェル、ゴッドハンド |
-| <span class="rarity-rare">Rare</span> | [ランタン](../artifacts/lantern.md) | C | 1 | マナオーブ獲得量[^17]+10%、アイテム獲得範囲+20% | ネクロマンサー |
-| <span class="rarity-rare">Rare</span> | [ドラゴンの鱗](../artifacts/dragon-scale.md) | <span class="rank-a">**A**</span> | 3 | 受けるダメージ量-30% | レッドドラゴン |
-| <span class="rarity-rare">Rare</span> | [マナシールド](../artifacts/mana-shield.md) | <span class="rank-a">**A**</span> | 2 | 現在のマナ比率の50%分だけ受けるダメージ量が減少する | パラディン |
-| <span class="rarity-rare">Rare</span> | [生体シールド](../artifacts/bio-shield.md) | <span class="rank-s">**S**</span> | 1 | ライフオーブ獲得時に超過回復分のHPが追加される、追加HPの最大値は元の最大HP量と等しい | ホムンクルス、ヒーリングファクター |
-| <span class="rarity-rare">Rare</span> | [オーロラ](../artifacts/aurora.md) | C | 4 | マナ獲得量+15% | ジン |
-| <span class="rarity-rare">Rare</span> | [ゴーレムの核](../artifacts/golem-core.md) | B | 1 | 瀕死状態になっても画面が赤くならなくなる。　HP+50% | アーキテクト、ウォーマシン |
-| <span class="rarity-rare">Rare</span> | 魔術の弾丸 | E | × | [魔力弾](../magic/magic-bolt.md)のダメージ+30%、数+1 | 習熟（魔力弾） |
-| <span class="rarity-rare">Rare</span> | 天体カレンダー | E | × | [隕石落下](../magic/meteor.md)が3回発生するたび、次の隕石落下のダメージ量が1.5倍上昇 | 習熟（隕石落下） |
-| <span class="rarity-rare">Rare</span> | バッテリー | E | × | [感電地帯](../magic/electric-zone.md)のダメージ+30%、ダメージ間隔-15% | 習熟（感電地帯） |
-| <span class="rarity-rare">Rare</span> | 魔法工学モジュール | E | × | [エネルギー弾](../magic/energy-bolt.md)が22%の確率で2個に分裂する | 習熟（エネルギー弾） |
-| <span class="rarity-rare">Rare</span> | [古木の杖](../artifacts/ancient-staff.md) | E | × | [魔法陣](../magic/magic-circle.md)のクールタイム-25% | 第5元素 |
-| <span class="rarity-rare">Rare</span> | [ハーモニー](../artifacts/harmony.md) | <span class="rank-a">**A**</span> | 8 | 全ての魔法のクールタイム-3%、持続時間+12% | カオス |
-| <span class="rarity-rare">Rare</span> | [マナフレイム](../artifacts/mana-flame.md) | C | 5 | 全ての魔法ダメージ+15% | アービター |
-| <span class="rarity-rare">Rare</span> | [呪文のマント](../artifacts/spell-cloak.md) | C | 7 | 攻撃力+18% | ドミナス |
-| <span class="rarity-rare">Rare</span> | [そよ風](../artifacts/breeze.md) | <span class="rank-s">**S**</span> | 4 | 回避率、移動速度+8% | ゼロバック |
-| <span class="rarity-rare">Rare</span> | [爆弾](../artifacts/bomb.md) | B | 2 | 攻撃力、全ての魔法のサイズ+8% | ニュークリア |
-| <span class="rarity-rare">Rare</span> | [レーダー](../artifacts/radar.md) | B | 3 | クリティカル率+9% | スナイパー |
-| <span class="rarity-rare">Rare</span> | 聖杯 | B | 5 | 1秒当たりのHP回復率+0.5% | アヴァロン、ゴッドハンド |
-| <span class="rarity-rare">Rare</span> | [舞踏会の仮面](../artifacts/masquerade-mask.md) | <span class="rank-a">**A**</span> | 6 | クリティカル率、回避率+5% | ハートブレイカー |
-| <span class="rarity-rare">Rare</span> | [ステンドグラス](../artifacts/stained-glass.md) | B | 4 | [ルーン](glossary.md)の効果持続時間+25% | アークエンジェル |
-| <span class="rarity-rare">Rare</span> | [ミミック](../artifacts/mimic.md) | C | 6 | 宝箱獲得時、爆発を起こして敵を攻撃し、周囲に10個のランダムアイテムを生成する | トレジャーハンター |
-| <span class="rarity-rare">Rare</span> | 手裏剣 | E | × | [魔力弾](../magic/magic-bolt.md)、[精霊](../magic/spirit.md)のクリティカル率+15% | 習熟（魔力弾、精霊） |
-| <span class="rarity-rare">Rare</span> | サラマンダー | E | × | [焼却](../magic/incineration.md)数+5、[溶岩地帯](../magic/lava-zone.md)数+1 | 習熟（焼却、溶岩地帯） |
-| <span class="rarity-rare">Rare</span> | [フクロウ](../artifacts/owl.md) | <span class="rank-a">**A**</span> | 1 | 現在レベル+3、マナ獲得量+10% | オラクル、ジーニアス |
-| <span class="rarity-epic">Epic</span> | [ダイヤモンド](../artifacts/diamond.md) | <span class="rank-a">**A**</span> | 7 | 攻撃力+10%、最大HP+20%、全ての魔法のクールタイム-3% | モナーク |
-| <span class="rarity-epic">Epic</span> | ギロチン | E | × | HP75%以上の敵に15%追加ダメージ | ナイトメア、スナイパー |
-| <span class="rarity-epic">Epic</span> | 電磁石 | E | × | 感電地帯、衛星ダメージ+50% | 習熟（衛星、感電地帯） |
-| <span class="rarity-epic">Epic</span> | [オキュラス](../artifacts/oculus.md) | B | 2 | アイテム獲得範囲30%ごとにクリティカル率+1%。　アイテム獲得範囲+30% | AGI |
-| <span class="rarity-epic">Epic</span> | [カーニバル](../artifacts/carnival.md) | <span class="rank-a">**A**</span> | 1 | 回避率3%ごとにクリティカル率+1%。　回避率+5% | ナイトメア、ハートブレイカー |
-| <span class="rarity-epic">Epic</span> | [魔晶石](../artifacts/mana-crystal.md) | C | 4 | 攻撃力+25% | エゴソード、ドミナス |
-| <span class="rarity-epic">Epic</span> | [タロットカード](../artifacts/tarot-card.md) | B | 1 | ランダムな3つの魔法を習得する[^18] | トリックスター |
-| <span class="rarity-epic">Epic</span> | [重力球](../artifacts/gravity-orb.md) | <span class="rank-s">**S**</span> | 7 | 波動を形成し、敵の移動速度を一瞬低下させる(クールタイム:20秒) | グラビティ |
-| <span class="rarity-epic">Epic</span> | [世界樹の葉](../artifacts/world-tree-leaf.md) | <span class="rank-s">**S**</span> | 8 | プレイヤーの近くに世界樹の果実生成(クールタイム:100秒) | アヴァロン、エリクサー |
-| <span class="rarity-epic">Epic</span> | [ムーンクリスタル](../artifacts/moon-crystal.md) | E | × | 1度でも氷結状態になった敵の移動速度-10%。　[霜柱](../magic/frost-nova.md)のダメージ+50% | 習熟（霜柱） |
-| <span class="rarity-epic">Epic</span> | [懐中時計](../artifacts/pocket-watch.md) | C | 3 | 全ての魔法の持続時間+24% | スチームパンク |
-| <span class="rarity-epic">Epic</span> | パンドラの箱 | E | 1 | つむじ風、津波、隕石落下のうちランダムに1つ発動(クールタイム:5秒) | カオス |
-| <span class="rarity-epic">Epic</span> | [ゼンマイ装置](../artifacts/clockwork.md) | <span class="rank-s">**S**</span> | 9 | 周囲の敵の動きを2秒間止める(クールタイム:18秒) | スチームパンク |
-| <span class="rarity-epic">Epic</span> | [クモの巣](../artifacts/spider-web.md) | <span class="rank-s">**S**</span> | 2 | すべての敵の移動速度-10% | グラビティ |
-| <span class="rarity-epic">Epic</span> | [二番目の心臓](../artifacts/second-heart.md) | <span class="rank-s">**S**</span> | 10 | 死亡時に復活できる数+1、最大HP+50% | ホムンクルス、ヒーリングファクター |
-| <span class="rarity-epic">Epic</span> | 魔法のステッキ | E | × | [精霊](../magic/spirit.md)の数1つ毎に[精霊](../magic/spirit.md)のダメージ+10%、[精霊](../magic/spirit.md)の数+2 | 習熟（精霊） |
-| <span class="rarity-epic">Epic</span> | [鍵束](../artifacts/key-ring.md) | <span class="rank-a">**A**</span> | 2 | 一般宝箱のアーティファクトを交換することができる(3回使用可能) | トレジャーハンター |
-| <span class="rarity-epic">Epic</span> | エーテル矢 | E | × | [魔力弾](../magic/magic-bolt.md)、[精霊](../magic/spirit.md)のクールタイム-20% | 習熟（魔力弾、精霊） |
-| <span class="rarity-epic">Epic</span> | [黒猫](../artifacts/black-cat.md) | <span class="rank-a">**A**</span> | 3 | 全ての魔法のクールタイム-9% | クロノス、ブローカー |
-| <span class="rarity-epic">Epic</span> | [注視者の目](../artifacts/watchers-eye.md) | <span class="rank-s">**S**</span> | 6 | ライフオーブ獲得時に爆発を起こすようになる。　クリティカル倍率+50% | エゴソード、ブラッドムーン |
-| <span class="rarity-epic">Epic</span> | [童話の本](../artifacts/fairy-tale-book.md) | <span class="rank-s">**S**</span> | 5 | プレイヤーのサイズ-25% | ワンダーランド |
-| <span class="rarity-epic">Epic</span> | [イージス](../artifacts/aegis.md) | <span class="rank-a">**A**</span> | 4 | 受けるダメージの減少率-10%毎に攻撃力増幅値+3%。　受けるダメージ量-10% | パラディン、メデューサ |
-| <span class="rarity-epic">Epic</span> | [霊魂](../artifacts/soul.md) | <span class="rank-s">**S**</span> | 1 | あらゆる敵や障害物を通過できるようになる | ネクロマンサー、レクイエム |
-| <span class="rarity-epic">Epic</span> | コアエネルギー | E | × | [衛星](../magic/satellite.md)が敵にダメージを与えるたびに爆発を起こす。　[衛星](../magic/satellite.md)の数+2 | 習熟（衛星） |
-| <span class="rarity-epic">Epic</span> | 異界の触手 | E | × | [怪光線](../magic/arcane-ray.md)1本ごとにダメージ+8%。　クールタイム-10% | 習熟（怪光線） |
-| <span class="rarity-epic">Epic</span> | [攻城ハンマー](../artifacts/siege-hammer.md) | C | 7 | **非クリティカル時**に+20%の追加ダメージを与える。　クリティカル倍率+20% | ウォーマシン |
-| <span class="rarity-epic">Epic</span> | 大釜 | E | × | [火炎球](../magic/fireball.md)、[隕石落下](../magic/meteor.md)、[焼却](../magic/incineration.md)、[溶岩地帯](../magic/lava-zone.md)のダメージ量+35% | ニンフ |
-| <span class="rarity-epic">Epic</span> | 雷 | E | 2 | [落雷](../magic/thunderstorm.md)、[電気ショック](../magic/electric-shock.md)、[感電地帯](../magic/electric-zone.md)、[閃光ショック](../magic/flash-shock.md)のダメージ量+35% | ゴッドハンド、ニンフ、習熟（落雷、電気ショック、閃光ショック） |
-| <span class="rarity-epic">Epic</span> | 気象調節器 | E | × | [つむじ風](../magic/cyclone.md)、[吹雪](../magic/blizzard.md)、[津波](../magic/tsunami.md)、[霜柱](../magic/frost-nova.md)のダメージ量+35% | ニンフ、習熟（津波、つむじ風） |
-| <span class="rarity-epic">Epic</span> | 魔力の宝珠 | E | × | [エネルギー弾](../magic/energy-bolt.md)、[怪光線](../magic/arcane-ray.md)、[精霊](../magic/spirit.md)、[衛星](../magic/satellite.md)のダメージ量+35% | ニンフ |
-| <span class="rarity-epic">Epic</span> | フェニックスの弓 | E | × | [火炎球](../magic/fireball.md)が直撃した敵に+50%の追加ダメージを与える。　貫通する敵の数+1 | 習熟（火炎球） |
-| <span class="rarity-epic">Epic</span> | ミョルニル | E | × | [落雷](../magic/thunderstorm.md)の数+50% | 習熟（落雷） |
-| <span class="rarity-epic">Epic</span> | 次元の扉 | E | × | [隕石落下](../magic/meteor.md)が20%の確率で1回追加発動する。　隕石落下のクールタイム-25% | 習熟（隕石落下） |
-| <span class="rarity-epic">Epic</span> | 芭蕉扇 | E | × | [つむじ風](../magic/cyclone.md)を5回使うたびに、次に発動するつむじ風のダメージ量とサイズが2倍になる。　つむじ風ダメージ+50% | 習熟（つむじ風） |
-| <span class="rarity-epic">Epic</span> | 電力ケーブル | E | × | [電気ショック](../magic/electric-shock.md)のダメージ+50%、数+2 | 習熟（電気ショック） |
-| <span class="rarity-epic">Epic</span> | 機械の腕 | E | × | [エネルギー弾](../magic/energy-bolt.md)のダメージ+35%、数+35% | 習熟（エネルギー弾） |
-| <span class="rarity-epic">Epic</span> | 龍の息吹 | <span class="rank-s">**S**</span> | × | [焼却](../magic/incineration.md)が同じ敵にダメージを与えるたびに、その敵に焼却が与える追加ダメージ+1%。　焼却のダメージ+50% | 習熟（焼却） |
-| <span class="rarity-epic">Epic</span> | 雪の花の王冠 | E | × | [吹雪](../magic/blizzard.md)の数1ごとに吹雪のダメージ+1%。数+30% | 習熟（吹雪） |
-| <span class="rarity-epic">Epic</span> | 萬波息笛 | E | × | [津波](../magic/tsunami.md)を発動するたびに津波のダメージ+12%、クールタイム-12%(４回発動でリセット) | 習熟（津波） |
-| <span class="rarity-epic">Epic</span> | 丸のこ | E | × | 敵に[衛星](../magic/satellite.md)ダメージを与えるたび、その敵に[衛星](../magic/satellite.md)追加ダメージ+0.5%(最大50%まで重複可)。　衛星の回転速度50%増加 | 習熟（衛星） |
-| <span class="rarity-epic">Epic</span> | 硫黄 | E | × | [溶岩地帯](../magic/lava-zone.md)を発動中、[溶岩地帯](../magic/lava-zone.md)のサイズが1秒ごとに+2%。　[溶岩地帯](../magic/lava-zone.md)のダメージ+80% | 習熟（溶岩地帯） |
-| <span class="rarity-epic">Epic</span> | ゲイ・ボルグ | E | × | [閃光ショック](../magic/flash-shock.md)のダメージ量+100% | 習熟（閃光ショック） |
-| <span class="rarity-epic">Epic</span> | 燭台 | E | × | [火炎球](../magic/fireball.md)、[隕石落下](../magic/meteor.md)の数+1 | 習熟（火炎球、隕石落下） |
-| <span class="rarity-epic">Epic</span> | [千里眼](../artifacts/clairvoyance.md) | C | × | プレイヤーの視野半径+10%、アイテム獲得半径+100% | コズミックホラー |
-| <span class="rarity-epic">Epic</span> | [烙印](../artifacts/brand.md) | D | × | 5秒以上生存した敵に15%の追加ダメージを与える | エゴソード、ファナティック |
-| <span class="rarity-epic">Epic</span> | [マナ回路](../artifacts/mana-circuit.md) | C | 2 | マナオーブを獲得する毎に攻撃力増幅+1%(5秒でリセット) | コンフラックス |
-| <span class="rarity-epic">Epic</span> | 鏡 | E | × | [エネルギー弾](../magic/energy-bolt.md)、[怪光線](../magic/arcane-ray.md)、[精霊](../magic/spirit.md)、[衛星](../magic/satellite.md)の数+1 | 習熟（エネルギー弾、怪光線） |
-| <span class="rarity-epic">Epic</span> | [ピラミッド](../artifacts/pyramid.md) | <span class="rank-s">**S**</span> | 3 | 有効なシナジー1つにつき攻撃力が3%増幅される | オラクル、マグナムオプス |
-| <span class="rarity-epic">Epic</span> | 戦争の旗 | E | × | 移動していない時、毎秒攻撃力増幅+2%(最大20%) | ウォーマシン |
-| <span class="rarity-epic">Epic</span> | エクソシズム | E | × | 全ての敵の最大HP-3%、敵を倒すことで得られるマナ+20% | レクイエム |
-| <span class="rarity-epic">Epic</span> | インプ | D | × | 全ボスウェーブモンスターの最大体力10%減少。通常ウェーブモンスターの最大体力10%増加 | エゴソード、カオス |
-| <span class="rarity-epic">Epic</span> | [魔法使いの帽子](../artifacts/wizard-hat.md) | <span class="rank-a">**A**</span> | 6 | 全ての魔法のクールタイム-2%ごとに攻撃力+1% | クロノス |
-| <span class="rarity-epic">Epic</span> | ロボット | E | × | 感電地帯がキャラクターレベルごとに0.5%追加ダメージ | 習熟（感電地帯） |
-| <span class="rarity-epic">Epic</span> | [マーキュリー](../artifacts/mercury.md) | <span class="rank-a">**A**</span> | 5 | マナオーブ獲得量[^2]+20% | ジン |
-| <span class="rarity-epic">Epic</span> | [魔力の泉](../artifacts/mana-fountain.md) | C | 5 | 所持中のマナオーブ200ごとに攻撃力+1%(最大20%重複可) | ジン |
-| <span class="rarity-epic">Epic</span> | キメラ | E | × | 閃光ショック、溶岩地帯、津波のクールタイム-15% | 習熟（津波、溶岩地帯、閃光ショック） |
-| <span class="rarity-epic">Epic</span> | 魔弾の射手 | E | × | 魔力弾のダメージ+100% | 習熟（魔力弾） |
-| <span class="rarity-epic">Epic</span> | [コイン](../artifacts/coin.md) | C | 6 | マナオーブ通貨を獲得 | ギルガメッシュ |
-| <span class="rarity-epic">Epic</span> | [ユニコーン](../artifacts/unicorn.md) | <span class="rank-s">**S**</span> | 4 | 特殊パッシブ魔法の選択肢獲得 | ワンダーランド |
-| <span class="rarity-epic">Epic</span> | スカディ | E | × | 吹雪、霜柱のダメージ量50%増加 | 習熟(霜柱、吹雪) |
-| <span class="rarity-epic">Epic</span> | スターライト | C | 1 | 攻撃力、攻撃力増幅、全ての魔法のダメージ量7%増加 | アービター、ゴッドハンド |
-| <span class="rarity-special">Special</span> | [ASI](../artifacts/asi.md) | C | 3 | 攻撃力+30% | AGI、コンフラックス |
-| <span class="rarity-special">Special</span> | [アンデッド](../artifacts/undead.md) | <span class="rank-a">**A**</span> | × | 復活回数+2、最大HP<span style="color: #F54738">-25%</span>[^19] | ネクロマンサー |
-| <span class="rarity-special">Special</span> | [暗殺](../artifacts/assassination.md) | C | 2 | 敵が初めて受けるダメージが必ずクリティカルになる。　クリティカル倍率+25% | ハートブレイカー |
-| <span class="rarity-special">Special</span> | [賢者の石](../artifacts/philosophers-stone.md) | <span class="rank-s">**S**</span> | 8 | 大量のマナオーブ(大)を生成 | マグナムオプス、ホムンクルス、ブローカー |
-| <span class="rarity-special">Special</span> | [増幅器](../artifacts/amplifier.md) | <span class="rank-a">**A**</span> | 2 | 全ての魔法のサイズ×1.28 | ニュークリア、グラビティ |
-| <span class="rarity-special">Special</span> | [エーテル](../artifacts/ether.md) | <span class="rank-s">**S**</span> | 7 | 1秒あたり1%のマナを獲得する | 第5元素、マグナムオプス |
-| <span class="rarity-special">Special</span> | [死の鐘](../artifacts/death-bell.md) | C | 1 | マナオーブ444個獲得時、周囲の敵を消滅させる | レクイエム |
-| <span class="rarity-special">Special</span> | [結界](../artifacts/barrier.md) | <span class="rank-s">**S**</span> | 1 | 1度に受けるダメージ量を最大HPの30%までに制限する | アーキテクト、パラディン |
-| <span class="rarity-special">Special</span> | [時空間回路](../artifacts/spacetime-circuit.md) | <span class="rank-s">**S**</span> | 0 | 時間が24%速く進む。　獲得以降のゴールド獲得量+24% |  |
-| <span class="rarity-special">Special</span> | [ヒドラ](../artifacts/hydra.md) | D | × | 敵にダメージを与えるたび、敵の現在体力を1%減少させる。(各敵ごとに最大20回発動) | メデューサ |
-| <span class="rarity-special">Special</span> | [マーリンのマント](../artifacts/merlins-cloak.md) | D | 1 | 現在のマナ比率25%分攻撃力増幅 | アヴァロン |
-| <span class="rarity-special">Special</span> | [ネクロノミコン](../artifacts/necronomicon.md) | E | × | <span style="color: #F54738">現在のHPが最大HPの50%を超えない</span>。　攻撃力50%増幅 | コズミックホラー、ファナティック |
-| <span class="rarity-special">Special</span> | [特異点](../artifacts/singularity.md) | <span class="rank-s">**S**</span> | 9 | 全てのマナの玉(小)が(中)に変換される | マグナムオプス、AGI |
-| <span class="rarity-special">Special</span> | [幾何学](../artifacts/geometry.md) | E | × | マナ回収の効果量が常に100%になるが、連続して使用できる回数が<span style="color: #F54738">1回減る(3回→2回)</span> | アーキテクト、ジーニアス |
-| <span class="rarity-special">Special</span> | [おもちゃの城](../artifacts/toy-castle.md) | <span class="rank-s">**S**</span> | 5 | エリート敵の最大体力とサイズ-15% | ワンダーランド |
-| <span class="rarity-special">Special</span> | [狩人](../artifacts/hunter.md) | <span class="rank-s">**S**</span> | 4 | 敵を100体倒す毎に攻撃力増幅+1%(25%に達するとリセット) | ブラッドムーン、ブッチャー |
-| <span class="rarity-special">Special</span> | [宝の地図](../artifacts/treasure-map.md) | <span class="rank-a">**A**</span> | 5 | ランダムな地点に通常宝箱を2つ生成する。　アイテム獲得半径+30% | トレジャーハンター |
-| <span class="rarity-special">Special</span> | [サイボーグ](../artifacts/cyborg.md) | E | × | 生命のオーブで体力を回復できなくなる。攻撃力50%増加 | アンドロイド |
-| <span class="rarity-special">Special</span> | [権能の領域](../artifacts/domain-of-authority.md) | E | × | 魔法融合の使用回数+1 | ドミナス |
-| <span class="rarity-special">Special</span> | フェアリー | <span class="rank-s">**S**</span> | 6 | エンチャント効果2倍 | アービター、ワンダーランド |
-| <span class="rarity-special">Special</span> | [人工知能魔法](../artifacts/ai-magic.md) | <span class="rank-a">**A**</span> | 4 | ランダムな4つの魔法を習得する[^20]。　すべての魔法のクールタイム-5% | コンフラックス |
-| <span class="rarity-special">Special</span> | [用言](../artifacts/predicate.md) | E | 2 | 融合魔法のダメージ+40% | レッドドラゴン、ドミナス |
-| <span class="rarity-special">Special</span> | [ヘイロー](../artifacts/halo.md) | B | 1 | 全ての魔法ダメージ+30% | アークエンジェル |
-| <span class="rarity-special">Special</span> | [バジリスク](../artifacts/basilisk.md) | E | 1 | 全ての敵の最大体力-10% | ヴェノム |
-| <span class="rarity-special">Special</span> | [冥府](../artifacts/underworld.md) | <span class="rank-a">**A**</span> | 3 | 100体の敵を倒すごとに発動、次に何らかのダメージを受けた50体の敵を即死させる | レクイエム |
-| <span class="rarity-special">Special</span> | [ウェアウルフ](../artifacts/werewolf.md) | <span class="rank-s">**S**</span> | 3 | 敵を2500体倒すごとに狂奔のルーンの効果を発動。　クリティカル率+3% | ブラッドムーン |
-| <span class="rarity-special">Special</span> | [アビス](../artifacts/abyss.md) | <span class="rank-s">**S**</span> | 10 | すべてのマナ獲得率が50%だけ攻撃力に**転換**される | マグナムオプス、コズミックホラー |
-| <span class="rarity-special">Special</span> | [黄金のルーレット](../artifacts/golden-roulette.md) | <span class="rank-a">**A**</span> | 6 | ランダムなLegendary アーティファクトを1つ獲得する[^21] | ギルガメッシュ |
-| <span class="rarity-special">Special</span> | [ジェットエンジン](../artifacts/jet-engine.md) | <span class="rank-s">**S**</span> | 2 | 移動し続けると攻撃力増幅+15%。　移動速度+5% | ゼロバック |
-| <span class="rarity-special">Special</span> | [ロングギヌスの窓](../artifacts/spear-of-longinus.md) | C | 4 | 強力な雷を落とす(クールタイム:12秒) | ゴッドハンド |
-| <span class="rarity-special">Special</span> | [マトリックス](../artifacts/matrix.md) | B | 2 | 全ての魔法のサイズ増加率、持続時間増加率、クールタイム減少率の合計値20%ごとに全ての魔法のダメージ+1% | アービター |
-| <span class="rarity-special">Special</span> | [花束](../artifacts/bouquet.md) | <span class="rank-a">**A**</span> | 1 | 商人が販売する全商品の販売価格-25% | ブローカー |
-| <span class="rarity-special">Special</span> | [プラズマ](../artifacts/plasma.md) | E | × | 攻撃力増幅+40%、全ての魔法のサイズ<span style="color: #F54738">-20%</span>[^22] | アンドロイド |
-| <span class="rarity-special">Special</span> | [オカルト](../artifacts/occult.md) | D | 2 | 全ての敵の最大HP減少率の同量分、最大HP増加。　全ての敵の最大HP-5% | ファナティック、メデューサ |
-| <span class="rarity-legend">Legendary</span> | [デスペラード](../artifacts/desperado.md) | D |  | 6秒間、敵に与える全てのダメージ2倍増加(30秒ごとに発動される、歯車の効果は適用されない)。　攻撃力増幅+30％) | デッドアイ |
-| <span class="rarity-legend">Legendary</span> | [創造術](../artifacts/creation-art.md) | E |  | 同じ魔法を5回発動するたびに、次の1回は半分のクールタイムで発動できる。　すべての魔法のダメージ量+50% | 第5元素 |
-| <span class="rarity-legend">Legendary</span> | [ウラン](../artifacts/uranium.md) | <span class="rank-a">**A**</span> |  | 攻撃力+100%、すべての魔法のサイズ+25%、1秒あたりの体力回復率<span style="color: #F54738">-0.25%</span> | ニュークリア |
-| <span class="rarity-legend">Legendary</span> | [魔剣](../artifacts/demon-sword.md) | D |  |  | エゴソード |
-| <span class="rarity-legend">Legendary</span> | [金銀財宝](../artifacts/treasure.md) | C |  | 周囲に通常宝箱を3つ,遺物箱[^23]を1つ出現させる | ギルガメッシュ |
-| <span class="rarity-legend">Legendary</span> | [アクセラレータ](../artifacts/accelerator.md) | <span class="rank-a">**A**</span> |  | 移動速度増加率3%ごとに全ての魔法のクールタイム-1% | ゼロバック |
-| <span class="rarity-legend">Legendary</span> | [超越体](../artifacts/transcendent.md) | C |  | 最大レベルのアクティブ魔法１つごとに全ての魔法のダメージ量+15% | アービター |
-| <span class="rarity-legend">Legendary</span> | [ゲノムマップ](../artifacts/genome-map.md) | C |  | すべての敵の最大HP-20% | ヴェノム |
-| <span class="rarity-legend">Legendary</span> | [死神の鎌](../artifacts/reapers-scythe.md) | D |  | 初めて攻撃された敵が8%の確率で即死する。　全ての敵の最大HP-13% | ネクロマンサー |
-| <span class="rarity-legend">Legendary</span> | [アイアンメイデン](../artifacts/iron-maiden.md) | E |  | 15%の確率で倒した敵が爆発する(爆発ダメージ量は敵の最大HPの75%) | ナイトメア |
-| <span class="rarity-legend">Legendary</span> | [バリスタ](../artifacts/ballista.md) | C |  | HP75%以上の敵に50%追加ダメージ。　クリティカル倍率+50% | スナイパー |
-| <span class="rarity-legend">Legendary</span> | [処刑者の斧](../artifacts/executioners-axe.md) | B |  | クリティカル倍率+100% | ブッチャー |
-| <span class="rarity-legend">Legendary</span> | [アカシックレコード](../artifacts/akashic-records.md) | <span class="rank-s">**S**</span> |  | 現在レベル2につき攻撃力増幅+1%。　現在レベル、最大レベル+5 | オラクル |
-| <span class="rarity-legend">Legendary</span> | [DNA](../artifacts/dna.md) | <span class="rank-a">**A**</span> |  | 獲得したオベリスク１つごとに攻撃力増幅と最大HP+8%（適用するたびに効果-15％） | ホムンクルス |
-| <span class="rarity-legend">Legendary</span> | [キューブ](../artifacts/cube.md) | <span class="rank-s">**S**</span> |  | 全ての一般強化(パッシブ)魔法の現在レベルと最大レベル+1。　マナ獲得量+25% | オラクル |
-| <span class="rarity-legend">Legendary</span> | [神聖不可侵](../artifacts/sanctuary.md) | <span class="rank-a">**A**</span> |  | HPが最大のとき攻撃力増幅+50%、受けるダメージ量-20% | アークエンジェル |
-| <span class="rarity-legend">Legendary</span> | [ドラゴンの魔力](../artifacts/dragon-magic.md) | <span class="rank-a">**A**</span> |  | 攻撃力、攻撃力増幅+40% | レッドドラゴン |
-| <span class="rarity-legend">Legendary</span> | [ジョーカー](../artifacts/joker.md) | <span class="rank-a">**A**</span> |  | クリティカル発動時、50%の確率でクリティカル倍率が1回重複する[^24] | トリックスター |
-| <span class="rarity-legend">Legendary</span> | [タイタンの権能](../artifacts/titans-authority.md) | <span class="rank-a">**A**</span> |  | 攻撃力増加率×1.5 | アーキテクト |
-| <span class="rarity-legend">Legendary</span> | [ガイア](../artifacts/gaia.md) | <span class="rank-a">**A**</span> |  | 最大HP20ごとに攻撃力+3%。　最大HP+50% | アーキテクト |
-| <span class="rarity-legend">Legendary</span> | [契約の箱](../artifacts/ark-of-the-covenant.md) | <span class="rank-a">**A**</span> | 1 | ランダムな[ルーン](glossary.md)の効果が発動する(クールタイム:45秒)。　全ての敵のHP-10% | ギルガメッシュ |
-| <span class="rarity-legend">Legendary</span> | [王冠](../artifacts/crown.md) | B |  | 所持中のEpic AF1つにつき攻撃力増幅+1%、Special AF1つにつき攻撃力増幅+5% | モナーク、ギルガメッシュ |
-| <span class="rarity-legend">Legendary</span> | [ウロボロス](../artifacts/ouroboros.md) | <span class="rank-a">**A**</span> |  | すべての魔法のクールタイム-15% | クロノス |
-| <span class="rarity-legend">Legendary</span> | [イクリプス](../artifacts/eclipse.md) | <span class="rank-s">**S**</span> |  | 敵が失っている体力に比例し最大+50%の追加ダメージを与える[^25] | ブラッドムーン |
-| <span class="rarity-legend">Legendary</span> | [エクスカリバー](../artifacts/excalibur.md) | D |  | キャラクターを中心にオーラが生成され、オーラ範囲内の敵に25%の追加ダメージを与える | アヴァロン |
-| <span class="rarity-legend">Legendary</span> | [ネクサス](../artifacts/nexus.md) | <span class="rank-a">**A**</span> |  | 攻撃魔法を1つ選択してダメージ量を240%増加 | コンフラックス |
-| <span class="rarity-legend">Legendary</span> | [龍の心](../artifacts/dragon-heart.md) | <span class="rank-a">**A**</span> |  | 攻撃力増幅量×1.3 | レッドドラゴン |
-| <span class="rarity-legend">Legendary</span> | [女伯爵](../artifacts/countess.md) | D |  | エリートモンスター撃破時爆発発生(爆発ダメージ量は敵最大HPの25%)[^26]    攻撃力増幅+20% | ナイトメア |
-| <span class="rarity-legend">Legendary</span> | [ウィドウメイカー](../artifacts/widowmaker.md) | B |  | クリティカル率1%ごとにクリティカル倍率+1%。　クリティカル率+10% | ハートブレイカー |
+| 画像| レア度 | 名称 | tier | 優先度 | 効果 | シナジー |
+| --- | --- | --- | --- | --- | --- | --- |
+| ![血液パック](../assets/images/database/artifacts/af/血液パック.png){ width="56" height="56" } | Normal | [血液パック](../artifacts/blood-pack.md) | <span class="rank-a">**A**</span> | 1 | 最大HP+30%、1秒当たりのHP回復率+0.3% | ヒーリングファクター |
+| ![影のマント](../assets/images/database/artifacts/af/影のマント.png){ width="56" height="56" } | Normal | [影のマント](../artifacts/shadow-cloak.md) | <span class="rank-a">**A**</span> | 4 | 回避率+10% | ハートブレイカー |
+| ![火薬](../assets/images/database/artifacts/af/火薬.png){ width="56" height="56" } | Normal | [火薬](../artifacts/gunpowder.md) | C | 1 | 全ての魔法のサイズ+10% | ニュークリア |
+| ![呪文のリュック](../assets/images/database/artifacts/af/呪文のリュック.png){ width="56" height="56" } | Normal | [呪文のリュック](../artifacts/spell-backpack.md) | C | 3 | アイテム獲得半径+50% | トレジャーハンター |
+| ![標本](../assets/images/database/artifacts/af/標本.png){ width="56" height="56" } | Normal | [標本](../artifacts/specimen.md) | D | 2 | 敵の最大HP-3% | ヴェノム |
+| ![ルビー](../assets/images/database/artifacts/af/ルビー.png){ width="56" height="56" } | Normal | [ルビー](../artifacts/ruby.md) | D | 1 | 攻撃力+12% | モナーク |
+| ![ターゲットペーパー](../assets/images/database/artifacts/af/ターゲットペーパー.png){ width="56" height="56" } | Normal | [標的紙](../artifacts/target-paper.md) | B | 2 | クリティカル率+6% | デッドアイ |
+| ![HPポーション](../assets/images/database/artifacts/af/HPポーション.png){ width="56" height="56" } | Normal | [HPポーション](../artifacts/hp-potion.md) | <span class="rank-a">**A**</span> | 2 | HPが25%を下回った時、3秒かけてHPを50%回復(クールタイム:50秒) | エリクサー |
+| ![ほうき](../assets/images/database/artifacts/af/ほうき.png){ width="56" height="56" } | Normal | [ほうき](../artifacts/broom.md) | <span class="rank-s">**S**</span> | 1 | 移動速度+10% | ゼロバック |
+| ![マンドレイク](../assets/images/database/artifacts/af/マンドレイク.png){ width="56" height="56" } | Normal | マンドレイク | <span class="rank-a">**A**</span> | 3 | ライフオーブの回復量+50% | エリクサー |
+| ![魔法スクロール](../assets/images/database/artifacts/af/魔法スクロール.png){ width="56" height="56" } | Normal | [魔法スクロール](../artifacts/magic-scroll.md) | <span class="rank-a">**A**</span> | 6 | 攻撃力+10%、全ての魔法のクールタイム-3% | 第5元素 |
+| ![虹](../assets/images/database/artifacts/af/虹.png){ width="56" height="56" } | Normal | [虹](../artifacts/rainbow.md) | C | 4 | クリティカル倍率+30% | トリックスター |
+| ![たいまつ](../assets/images/database/artifacts/af/たいまつ.png){ width="56" height="56" } | Normal | 松明 | E | × | [火炎球](../magic/fireball.md)、[焼却](../magic/incineration.md)のクールタイム-15% | 習熟(火炎球、焼却) |
+| ![避雷針](../assets/images/database/artifacts/af/避雷針.png){ width="56" height="56" } | Normal | 避雷針 | E | × | [落雷](../magic/thunderstorm.md)、[電気ショック](../magic/electric-shock.md)のクールタイム-15% | 習熟（落雷、電気ショック） |
+| ![雪だるま](../assets/images/database/artifacts/af/雪だるま.png){ width="56" height="56" } | Normal | [雪だるま](../artifacts/snowman.md) | E | × | [吹雪](../magic/blizzard.md)、[霜柱](../magic/frost-nova.md)のクールタイム-15% | 習熟（吹雪、霜柱） |
+| ![蛍](../assets/images/database/artifacts/af/蛍.png){ width="56" height="56" } | Normal | 蛍 | E | × | [精霊](../magic/spirit.md)の数+2 | 習熟（精霊） |
+| ![ガラス玉](../assets/images/database/artifacts/af/ガラス玉.png){ width="56" height="56" } | Normal | ガラス玉 | E | × | [衛星](../magic/satellite.md)の数+2 | 習熟（衛星） |
+| ![水晶プリズム](../assets/images/database/artifacts/af/水晶プリズム.png){ width="56" height="56" } | Normal | 水晶プリズム | E | × | [怪光線](../magic/arcane-ray.md)の数+2 | 習熟（怪光線） |
+| ![カラス](../assets/images/database/artifacts/af/カラス.png){ width="56" height="56" } | Normal | [カラス](../artifacts/crow.md) | B | 1 | クリティカル率+3%、クリティカル倍率+25% | デッドアイ、ブッチャー |
+| ![サファイア](../assets/images/database/artifacts/af/サファイア.png){ width="56" height="56" } | Normal | [サファイア](../artifacts/sapphire.md) | C | 2 | マナ獲得量+12% | モナーク、ジン |
+| ![ハープ](../assets/images/database/artifacts/af/ハープ.png){ width="56" height="56" } | Normal | [ハープ](../artifacts/harp.md) | E | × | 全ての魔法の持続時間+12% | カオス |
+| ![魔法の古書](../assets/images/database/artifacts/af/魔法の古書.png){ width="56" height="56" } | Normal | [魔法の古書](../artifacts/ancient-grimoire.md) | <span class="rank-a">**A**</span> | 5 | 全ての魔法のクールタイム-5% | ジーニアス |
+| ![ウイルス](../assets/images/database/artifacts/af/ウイルス.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [ウイルス](../artifacts/virus.md) | D | 1 | エリートモンスターの最大HP-10% | ヴェノム |
+| ![肉](../assets/images/database/artifacts/af/肉.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [肉](../artifacts/meat.md) | <span class="rank-s">**S**</span> | 3 | プレイヤーの近くにライフオーブ生成(クールタイム:30秒) | ブッチャー |
+| ![歯車](../assets/images/database/artifacts/af/歯車.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [歯車](../artifacts/gear.md) | <span class="rank-a">**A**</span> | 5 | 全ての**アーティファクト**のクールタイム-20%[^16] | アンドロイド、スチームパンク、ウォーマシン |
+| ![砂時計](../assets/images/database/artifacts/af/砂時計.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [砂時計](../artifacts/hourglass.md) | <span class="rank-a">**A**</span> | 7 | 全ての魔法のクールタイム-6% | クロノス |
+| ![フォースフィールド](../assets/images/database/artifacts/af/フォースフィールド.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [力場](../artifacts/force-field.md) | <span class="rank-s">**S**</span> | 2 | 受けたダメージを無効化し、3秒間無敵になる(クールタイム:60秒) | パラディン |
+| ![トーテム](../assets/images/database/artifacts/af/トーテム.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | トーテム | E | × | [つむじ風](../magic/cyclone.md)のダメージ+30%、クールタイム-10% | 習熟（つむじ風） |
+| ![四つ葉のクローバー](../assets/images/database/artifacts/af/四つ葉のクローバー.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [四つ葉のクローバー](../artifacts/four-leaf-clover.md) | C | 3 | 同じ敵が5回ダメージを受けるたびに必ずクリティカルが発生する | トリックスター |
+| ![バラ](../assets/images/database/artifacts/af/バラ.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [バラ](../artifacts/rose.md) | C | 2 | HP75%以上の敵に10%の追加ダメージを与える | スナイパー、ブローカー |
+| ![学士帽](../assets/images/database/artifacts/af/学士帽.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [学士帽](../artifacts/graduation-cap.md) | E | × | 魔法の選択肢が4つになる確率+33% | ジーニアス |
+| ![変異因子](../assets/images/database/artifacts/af/変異因子.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [変異因子](../artifacts/mutagen.md) | E | 1 | 大型モンスターの最大体力−15% |  |
+| ![十字架](../assets/images/database/artifacts/af/十字架.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [十字架](../artifacts/cross.md) | <span class="rank-a">**A**</span> | 4 | 受けるダメージ量-12%、1秒当たりのHP回復率+0.3% | アークエンジェル、ゴッドハンド |
+| ![ランタン](../assets/images/database/artifacts/af/ランタン.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [ランタン](../artifacts/lantern.md) | C | 1 | マナオーブ獲得量[^17]+10%、アイテム獲得範囲+20% | ネクロマンサー |
+| ![ドラゴンの鱗](../assets/images/database/artifacts/af/ドラゴンの鱗.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [ドラゴンの鱗](../artifacts/dragon-scale.md) | <span class="rank-a">**A**</span> | 3 | 受けるダメージ量-30% | レッドドラゴン |
+| ![マナシールド](../assets/images/database/artifacts/af/マナシールド.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [マナシールド](../artifacts/mana-shield.md) | <span class="rank-a">**A**</span> | 2 | 現在のマナ比率の50%分だけ受けるダメージ量が減少する | パラディン |
+| ![生体シールド](../assets/images/database/artifacts/af/生体シールド.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [生体シールド](../artifacts/bio-shield.md) | <span class="rank-s">**S**</span> | 1 | ライフオーブ獲得時に超過回復分のHPが追加される、追加HPの最大値は元の最大HP量と等しい | ホムンクルス、ヒーリングファクター |
+| ![オーロラ](../assets/images/database/artifacts/af/オーロラ.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [オーロラ](../artifacts/aurora.md) | C | 4 | マナ獲得量+15% | ジン |
+| ![ゴーレムの核](../assets/images/database/artifacts/af/ゴーレムの核.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [ゴーレムの核](../artifacts/golem-core.md) | B | 1 | 瀕死状態になっても画面が赤くならなくなる。　HP+50% | アーキテクト、ウォーマシン |
+| ![魔術の弾丸](../assets/images/database/artifacts/af/魔術の弾丸.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | 魔術の弾丸 | E | × | [魔力弾](../magic/magic-bolt.md)のダメージ+30%、数+1 | 習熟（魔力弾） |
+| ![天体カレンダー](../assets/images/database/artifacts/af/天体カレンダー.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | 天体カレンダー | E | × | [隕石落下](../magic/meteor.md)が3回発生するたび、次の隕石落下のダメージ量が1.5倍上昇 | 習熟（隕石落下） |
+| ![バッテリー](../assets/images/database/artifacts/af/バッテリー.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | バッテリー | E | × | [感電地帯](../magic/electric-zone.md)のダメージ+30%、ダメージ間隔-15% | 習熟（感電地帯） |
+| ![魔法工学モジュール](../assets/images/database/artifacts/af/魔法工学モジュール.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | 魔法工学モジュール | E | × | [エネルギー弾](../magic/energy-bolt.md)が22%の確率で2個に分裂する | 習熟（エネルギー弾） |
+| ![古木の杖](../assets/images/database/artifacts/af/古木の杖.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [古木の杖](../artifacts/ancient-staff.md) | E | × | [魔法陣](../magic/magic-circle.md)のクールタイム-25% | 第5元素 |
+| ![ハーモニー](../assets/images/database/artifacts/af/ハーモニー.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [ハーモニー](../artifacts/harmony.md) | <span class="rank-a">**A**</span> | 8 | 全ての魔法のクールタイム-3%、持続時間+12% | カオス |
+| ![マナフレイム](../assets/images/database/artifacts/af/マナフレイム.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [マナフレイム](../artifacts/mana-flame.md) | C | 5 | 全ての魔法ダメージ+15% | アービター |
+| ![呪文のマント](../assets/images/database/artifacts/af/呪文のマント.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [呪文のマント](../artifacts/spell-cloak.md) | C | 7 | 攻撃力+18% | ドミナス |
+| ![そよ風](../assets/images/database/artifacts/af/そよ風.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [そよ風](../artifacts/breeze.md) | <span class="rank-s">**S**</span> | 4 | 回避率、移動速度+8% | ゼロバック |
+| ![爆弾](../assets/images/database/artifacts/af/爆弾.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [爆弾](../artifacts/bomb.md) | B | 2 | 攻撃力、全ての魔法のサイズ+8% | ニュークリア |
+| ![レーダー](../assets/images/database/artifacts/af/レーダー.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [レーダー](../artifacts/radar.md) | B | 3 | クリティカル率+9% | スナイパー |
+| ![聖杯](../assets/images/database/artifacts/af/聖杯.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | 聖杯 | B | 5 | 1秒当たりのHP回復率+0.5% | アヴァロン、ゴッドハンド |
+| ![舞踏会の仮面](../assets/images/database/artifacts/af/舞踏会の仮面.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [舞踏会の仮面](../artifacts/masquerade-mask.md) | <span class="rank-a">**A**</span> | 6 | クリティカル率、回避率+5% | ハートブレイカー |
+| ![ステンドグラス](../assets/images/database/artifacts/af/ステンドグラス.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [ステンドグラス](../artifacts/stained-glass.md) | B | 4 | [ルーン](glossary.md)の効果持続時間+25% | アークエンジェル |
+| ![ミミック](../assets/images/database/artifacts/af/ミミック.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [ミミック](../artifacts/mimic.md) | C | 6 | 宝箱獲得時、爆発を起こして敵を攻撃し、周囲に10個のランダムアイテムを生成する | トレジャーハンター |
+| ![手裏剣](../assets/images/database/artifacts/af/手裏剣.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | 手裏剣 | E | × | [魔力弾](../magic/magic-bolt.md)、[精霊](../magic/spirit.md)のクリティカル率+15% | 習熟（魔力弾、精霊） |
+| ![サラマンダー](../assets/images/database/artifacts/af/サラマンダー.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | サラマンダー | E | × | [焼却](../magic/incineration.md)数+5、[溶岩地帯](../magic/lava-zone.md)数+1 | 習熟（焼却、溶岩地帯） |
+| ![フクロウ](../assets/images/database/artifacts/af/フクロウ.png){ width="56" height="56" } | <span class="rarity-rare">Rare</span> | [フクロウ](../artifacts/owl.md) | <span class="rank-a">**A**</span> | 1 | 現在レベル+3、マナ獲得量+10% | オラクル、ジーニアス |
+| ![ダイヤモンド](../assets/images/database/artifacts/af/ダイヤモンド.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [ダイヤモンド](../artifacts/diamond.md) | <span class="rank-a">**A**</span> | 7 | 攻撃力+10%、最大HP+20%、全ての魔法のクールタイム-3% | モナーク |
+| ![ギロチン](../assets/images/database/artifacts/af/ギロチン.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | ギロチン | E | × | HP75%以上の敵に15%追加ダメージ | ナイトメア、スナイパー |
+| ![電磁石](../assets/images/database/artifacts/af/電磁石.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 電磁石 | E | × | 感電地帯、衛星ダメージ+50% | 習熟（衛星、感電地帯） |
+| ![オキュラス](../assets/images/database/artifacts/af/オキュラス.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [オキュラス](../artifacts/oculus.md) | B | 2 | アイテム獲得範囲30%ごとにクリティカル率+1%。　アイテム獲得範囲+30% | AGI |
+| ![カーニバル](../assets/images/database/artifacts/af/カーニバル.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [カーニバル](../artifacts/carnival.md) | <span class="rank-a">**A**</span> | 1 | 回避率3%ごとにクリティカル率+1%。　回避率+5% | ナイトメア、ハートブレイカー |
+| ![魔晶石](../assets/images/database/artifacts/af/魔晶石.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [魔晶石](../artifacts/mana-crystal.md) | C | 4 | 攻撃力+25% | エゴソード、ドミナス |
+| ![タロットカード](../assets/images/database/artifacts/af/タロットカード.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [タロットカード](../artifacts/tarot-card.md) | B | 1 | ランダムな3つの魔法を習得する[^18] | トリックスター |
+| ![重力球](../assets/images/database/artifacts/af/重力球.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [重力球](../artifacts/gravity-orb.md) | <span class="rank-s">**S**</span> | 7 | 波動を形成し、敵の移動速度を一瞬低下させる(クールタイム:20秒) | グラビティ |
+| ![世界樹の葉](../assets/images/database/artifacts/af/世界樹の葉.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [世界樹の葉](../artifacts/world-tree-leaf.md) | <span class="rank-s">**S**</span> | 8 | プレイヤーの近くに世界樹の果実生成(クールタイム:100秒) | アヴァロン、エリクサー |
+| ![ムーンクリスタル](../assets/images/database/artifacts/af/ムーンクリスタル.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [ムーンクリスタル](../artifacts/moon-crystal.md) | E | × | 1度でも氷結状態になった敵の移動速度-10%。　[霜柱](../magic/frost-nova.md)のダメージ+50% | 習熟（霜柱） |
+| ![懐中時計](../assets/images/database/artifacts/af/懐中時計.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [懐中時計](../artifacts/pocket-watch.md) | C | 3 | 全ての魔法の持続時間+24% | スチームパンク |
+| ![パンドラの箱](../assets/images/database/artifacts/af/パンドラの箱.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | パンドラの箱 | E | 1 | つむじ風、津波、隕石落下のうちランダムに1つ発動(クールタイム:5秒) | カオス |
+| ![ゼンマイ](../assets/images/database/artifacts/af/ゼンマイ.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [ゼンマイ装置](../artifacts/clockwork.md) | <span class="rank-s">**S**</span> | 9 | 周囲の敵の動きを2秒間止める(クールタイム:18秒) | スチームパンク |
+| ![クモの巣](../assets/images/database/artifacts/af/クモの巣.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [クモの巣](../artifacts/spider-web.md) | <span class="rank-s">**S**</span> | 2 | すべての敵の移動速度-10% | グラビティ |
+| ![二つ目の心臓](../assets/images/database/artifacts/af/二つ目の心臓.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [二番目の心臓](../artifacts/second-heart.md) | <span class="rank-s">**S**</span> | 10 | 死亡時に復活できる数+1、最大HP+50% | ホムンクルス、ヒーリングファクター |
+| ![ワンド](../assets/images/database/artifacts/af/ワンド.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 魔法のステッキ | E | × | [精霊](../magic/spirit.md)の数1つ毎に[精霊](../magic/spirit.md)のダメージ+10%、[精霊](../magic/spirit.md)の数+2 | 習熟（精霊） |
+| ![鍵束](../assets/images/database/artifacts/af/鍵束.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [鍵束](../artifacts/key-ring.md) | <span class="rank-a">**A**</span> | 2 | 一般宝箱のアーティファクトを交換することができる(3回使用可能) | トレジャーハンター |
+| ![エーテルの矢](../assets/images/database/artifacts/af/エーテルの矢.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | エーテル矢 | E | × | [魔力弾](../magic/magic-bolt.md)、[精霊](../magic/spirit.md)のクールタイム-20% | 習熟（魔力弾、精霊） |
+| ![黒猫](../assets/images/database/artifacts/af/黒猫.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [黒猫](../artifacts/black-cat.md) | <span class="rank-a">**A**</span> | 3 | 全ての魔法のクールタイム-9% | クロノス、ブローカー |
+| ![注視者の目](../assets/images/database/artifacts/af/注視者の目.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [注視者の目](../artifacts/watchers-eye.md) | <span class="rank-s">**S**</span> | 6 | ライフオーブ獲得時に爆発を起こすようになる。　クリティカル倍率+50% | エゴソード、ブラッドムーン |
+| ![童話](../assets/images/database/artifacts/af/童話.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [童話の本](../artifacts/fairy-tale-book.md) | <span class="rank-s">**S**</span> | 5 | プレイヤーのサイズ-25% | ワンダーランド |
+| ![イージス](../assets/images/database/artifacts/af/イージス.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [イージス](../artifacts/aegis.md) | <span class="rank-a">**A**</span> | 4 | 受けるダメージの減少率-10%毎に攻撃力増幅値+3%。　受けるダメージ量-10% | パラディン、メデューサ |
+| ![霊魂](../assets/images/database/artifacts/af/霊魂.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [霊魂](../artifacts/soul.md) | <span class="rank-s">**S**</span> | 1 | あらゆる敵や障害物を通過できるようになる | ネクロマンサー、レクイエム |
+| ![コアエネルギー](../assets/images/database/artifacts/af/コアエネルギー.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | コアエネルギー | E | × | [衛星](../magic/satellite.md)が敵にダメージを与えるたびに爆発を起こす。　[衛星](../magic/satellite.md)の数+2 | 習熟（衛星） |
+| ![異界の触手](../assets/images/database/artifacts/af/異界の触手.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 異界の触手 | E | × | [怪光線](../magic/arcane-ray.md)1本ごとにダメージ+8%。　クールタイム-10% | 習熟（怪光線） |
+| ![攻城ハンマー](../assets/images/database/artifacts/af/攻城ハンマー.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [攻城ハンマー](../artifacts/siege-hammer.md) | C | 7 | **非クリティカル時**に+20%の追加ダメージを与える。　クリティカル倍率+20% | ウォーマシン |
+| ![大釜](../assets/images/database/artifacts/af/大釜.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 大釜 | E | × | [火炎球](../magic/fireball.md)、[隕石落下](../magic/meteor.md)、[焼却](../magic/incineration.md)、[溶岩地帯](../magic/lava-zone.md)のダメージ量+35% | ニンフ |
+| ![雷](../assets/images/database/artifacts/af/雷.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 雷 | E | 2 | [落雷](../magic/thunderstorm.md)、[電気ショック](../magic/electric-shock.md)、[感電地帯](../magic/electric-zone.md)、[閃光ショック](../magic/flash-shock.md)のダメージ量+35% | ゴッドハンド、ニンフ、習熟（落雷、電気ショック、閃光ショック） |
+| ![気象調節機](../assets/images/database/artifacts/af/気象調節機.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 気象調節器 | E | × | [つむじ風](../magic/cyclone.md)、[吹雪](../magic/blizzard.md)、[津波](../magic/tsunami.md)、[霜柱](../magic/frost-nova.md)のダメージ量+35% | ニンフ、習熟（津波、つむじ風） |
+| ![魔力の宝珠](../assets/images/database/artifacts/af/魔力の宝珠.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 魔力の宝珠 | E | × | [エネルギー弾](../magic/energy-bolt.md)、[怪光線](../magic/arcane-ray.md)、[精霊](../magic/spirit.md)、[衛星](../magic/satellite.md)のダメージ量+35% | ニンフ |
+| ![フェニックスの弓](../assets/images/database/artifacts/af/フェニックスの弓.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | フェニックスの弓 | E | × | [火炎球](../magic/fireball.md)が直撃した敵に+50%の追加ダメージを与える。　貫通する敵の数+1 | 習熟（火炎球） |
+| ![ミョルニル](../assets/images/database/artifacts/af/ミョルニル.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | ミョルニル | E | × | [落雷](../magic/thunderstorm.md)の数+50% | 習熟（落雷） |
+| ![次元の扉](../assets/images/database/artifacts/af/次元の扉.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 次元の扉 | E | × | [隕石落下](../magic/meteor.md)が20%の確率で1回追加発動する。　隕石落下のクールタイム-25% | 習熟（隕石落下） |
+| ![芭蕉扇](../assets/images/database/artifacts/af/芭蕉扇.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 芭蕉扇 | E | × | [つむじ風](../magic/cyclone.md)を5回使うたびに、次に発動するつむじ風のダメージ量とサイズが2倍になる。　つむじ風ダメージ+50% | 習熟（つむじ風） |
+| ![電力ケーブル](../assets/images/database/artifacts/af/電力ケーブル.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 電力ケーブル | E | × | [電気ショック](../magic/electric-shock.md)のダメージ+50%、数+2 | 習熟（電気ショック） |
+| ![機械の腕](../assets/images/database/artifacts/af/機械の腕.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 機械の腕 | E | × | [エネルギー弾](../magic/energy-bolt.md)のダメージ+35%、数+35% | 習熟（エネルギー弾） |
+| ![龍の息吹](../assets/images/database/artifacts/af/龍の息吹.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 龍の息吹 | <span class="rank-s">**S**</span> | × | [焼却](../magic/incineration.md)が同じ敵にダメージを与えるたびに、その敵に焼却が与える追加ダメージ+1%。　焼却のダメージ+50% | 習熟（焼却） |
+| ![雪花の冠](../assets/images/database/artifacts/af/雪花の冠.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 雪の花の王冠 | E | × | [吹雪](../magic/blizzard.md)の数1ごとに吹雪のダメージ+1%。数+30% | 習熟（吹雪） |
+| ![萬波息笛](../assets/images/database/artifacts/af/萬波息笛.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 萬波息笛 | E | × | [津波](../magic/tsunami.md)を発動するたびに津波のダメージ+12%、クールタイム-12%(４回発動でリセット) | 習熟（津波） |
+| ![丸のこ](../assets/images/database/artifacts/af/丸のこ.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 丸のこ | E | × | 敵に[衛星](../magic/satellite.md)ダメージを与えるたび、その敵に[衛星](../magic/satellite.md)追加ダメージ+0.5%(最大50%まで重複可)。　衛星の回転速度50%増加 | 習熟（衛星） |
+| ![硫黄](../assets/images/database/artifacts/af/硫黄.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 硫黄 | E | × | [溶岩地帯](../magic/lava-zone.md)を発動中、[溶岩地帯](../magic/lava-zone.md)のサイズが1秒ごとに+2%。　[溶岩地帯](../magic/lava-zone.md)のダメージ+80% | 習熟（溶岩地帯） |
+| ![ゲイ・ボルグ](../assets/images/database/artifacts/af/ゲイ・ボルグ.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | ゲイ・ボルグ | E | × | [閃光ショック](../magic/flash-shock.md)のダメージ量+100% | 習熟（閃光ショック） |
+| ![燭台](../assets/images/database/artifacts/af/燭台.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 燭台 | E | × | [火炎球](../magic/fireball.md)、[隕石落下](../magic/meteor.md)の数+1 | 習熟（火炎球、隕石落下） |
+| ![千里眼](../assets/images/database/artifacts/af/千里眼.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [千里眼](../artifacts/clairvoyance.md) | C | × | プレイヤーの視野半径+10%、アイテム獲得半径+100% | コズミックホラー |
+| ![烙印](../assets/images/database/artifacts/af/烙印.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [烙印](../artifacts/brand.md) | D | × | 5秒以上生存した敵に15%の追加ダメージを与える | エゴソード、ファナティック |
+| ![マナ回路](../assets/images/database/artifacts/af/マナ回路.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [マナ回路](../artifacts/mana-circuit.md) | C | 2 | マナオーブを獲得する毎に攻撃力増幅+1%(5秒でリセット) | コンフラックス |
+| ![鏡](../assets/images/database/artifacts/af/鏡.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 鏡 | E | × | [エネルギー弾](../magic/energy-bolt.md)、[怪光線](../magic/arcane-ray.md)、[精霊](../magic/spirit.md)、[衛星](../magic/satellite.md)の数+1 | 習熟（エネルギー弾、怪光線） |
+| ![ピラミッド](../assets/images/database/artifacts/af/ピラミッド.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [ピラミッド](../artifacts/pyramid.md) | <span class="rank-s">**S**</span> | 3 | 有効なシナジー1つにつき攻撃力が3%増幅される | オラクル、マグナムオプス |
+| ![戦争の旗](../assets/images/database/artifacts/af/戦争の旗.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 戦争の旗 | E | × | 移動していない時、毎秒攻撃力増幅+2%(最大20%) | ウォーマシン |
+| ![エクソシズム](../assets/images/database/artifacts/af/エクソシズム.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | エクソシズム | E | × | 全ての敵の最大HP-3%、敵を倒すことで得られるマナ+20% | レクイエム |
+| ![インプ](../assets/images/database/artifacts/af/インプ.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | インプ | D | × | 全ボスウェーブモンスターの最大体力10%減少。通常ウェーブモンスターの最大体力10%増加 | エゴソード、カオス |
+| ![魔法使いの帽子](../assets/images/database/artifacts/af/魔法使いの帽子.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [魔法使いの帽子](../artifacts/wizard-hat.md) | <span class="rank-a">**A**</span> | 6 | 全ての魔法のクールタイム-2%ごとに攻撃力+1% | クロノス |
+| ![ロボット](../assets/images/database/artifacts/af/ロボット.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | ロボット | E | × | 感電地帯がキャラクターレベルごとに0.5%追加ダメージ | 習熟（感電地帯） |
+| ![マーキュリー](../assets/images/database/artifacts/af/マーキュリー.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [マーキュリー](../artifacts/mercury.md) | <span class="rank-a">**A**</span> | 5 | マナオーブ獲得量[^2]+20% | ジン |
+| ![魔力の泉](../assets/images/database/artifacts/af/魔力の泉.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [魔力の泉](../artifacts/mana-fountain.md) | C | 5 | 所持中のマナオーブ200ごとに攻撃力+1%(最大20%重複可) | ジン |
+| ![キメラ](../assets/images/database/artifacts/af/キメラ.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | キメラ | E | × | 閃光ショック、溶岩地帯、津波のクールタイム-15% | 習熟（津波、溶岩地帯、閃光ショック） |
+| ![魔弾の射手](../assets/images/database/artifacts/af/魔弾の射手.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | 魔弾の射手 | E | × | 魔力弾のダメージ+100% | 習熟（魔力弾） |
+| ![コイン](../assets/images/database/artifacts/af/コイン.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [コイン](../artifacts/coin.md) | C | 6 | マナオーブ通貨を獲得 | ギルガメッシュ |
+| ![ユニコーン](../assets/images/database/artifacts/af/ユニコーン.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | [ユニコーン](../artifacts/unicorn.md) | <span class="rank-s">**S**</span> | 4 | 特殊パッシブ魔法の選択肢獲得 | ワンダーランド |
+| ![スカディ](../assets/images/database/artifacts/af/スカディ.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | スカディ | E | × | 吹雪、霜柱のダメージ量50%増加 | 習熟(霜柱、吹雪) |
+| ![スターライト](../assets/images/database/artifacts/af/スターライト.png){ width="56" height="56" } | <span class="rarity-epic">Epic</span> | スターライト | C | 1 | 攻撃力、攻撃力増幅、全ての魔法のダメージ量7%増加 | アービター、ゴッドハンド |
+| ![ASI](../assets/images/database/artifacts/af/ASI.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [ASI](../artifacts/asi.md) | C | 3 | 攻撃力+30% | AGI、コンフラックス |
+| ![アンデッド](../assets/images/database/artifacts/af/アンデッド.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [アンデッド](../artifacts/undead.md) | <span class="rank-a">**A**</span> | × | 復活回数+2、最大HP<span style="color: #F54738">-25%</span>[^19] | ネクロマンサー |
+| ![暗殺](../assets/images/database/artifacts/af/暗殺.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [暗殺](../artifacts/assassination.md) | C | 2 | 敵が初めて受けるダメージが必ずクリティカルになる。　クリティカル倍率+25% | ハートブレイカー |
+| ![賢者の石](../assets/images/database/artifacts/af/賢者の石.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [賢者の石](../artifacts/philosophers-stone.md) | <span class="rank-s">**S**</span> | 8 | 大量のマナオーブ(大)を生成 | マグナムオプス、ホムンクルス、ブローカー |
+| ![増幅器](../assets/images/database/artifacts/af/増幅器.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [増幅器](../artifacts/amplifier.md) | <span class="rank-a">**A**</span> | 2 | 全ての魔法のサイズ×1.28 | ニュークリア、グラビティ |
+| ![エーテル](../assets/images/database/artifacts/af/エーテル.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [エーテル](../artifacts/ether.md) | <span class="rank-s">**S**</span> | 7 | 1秒あたり1%のマナを獲得する | 第5元素、マグナムオプス |
+| ![死の鐘](../assets/images/database/artifacts/af/死の鐘.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [死の鐘](../artifacts/death-bell.md) | C | 1 | マナオーブ444個獲得時、周囲の敵を消滅させる | レクイエム |
+| ![結界](../assets/images/database/artifacts/af/結界.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [結界](../artifacts/barrier.md) | <span class="rank-s">**S**</span> | 1 | 1度に受けるダメージ量を最大HPの30%までに制限する | アーキテクト、パラディン |
+| ![時空間回路](../assets/images/database/artifacts/af/時空間回路.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [時空間回路](../artifacts/spacetime-circuit.md) | <span class="rank-s">**S**</span> | 0 | 時間が24%速く進む。　獲得以降のゴールド獲得量+24% |  |
+| ![ヒドラ](../assets/images/database/artifacts/af/ヒドラ.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [ヒドラ](../artifacts/hydra.md) | D | × | 敵にダメージを与えるたび、敵の現在体力を1%減少させる。(各敵ごとに最大20回発動) | メデューサ |
+| ![マーリンのマント](../assets/images/database/artifacts/af/マーリンのマント.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [マーリンのマント](../artifacts/merlins-cloak.md) | D | 1 | 現在のマナ比率25%分攻撃力増幅 | アヴァロン |
+| ![ネクロノミコン](../assets/images/database/artifacts/af/ネクロノミコン.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [ネクロノミコン](../artifacts/necronomicon.md) | E | × | <span style="color: #F54738">現在のHPが最大HPの50%を超えない</span>。　攻撃力50%増幅 | コズミックホラー、ファナティック |
+| ![特異点](../assets/images/database/artifacts/af/特異点.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [特異点](../artifacts/singularity.md) | <span class="rank-s">**S**</span> | 9 | 全てのマナの玉(小)が(中)に変換される | マグナムオプス、AGI |
+| ![幾何学](../assets/images/database/artifacts/af/幾何学.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [幾何学](../artifacts/geometry.md) | E | × | マナ回収の効果量が常に100%になるが、連続して使用できる回数が<span style="color: #F54738">1回減る(3回→2回)</span> | アーキテクト、ジーニアス |
+| ![おもちゃの城](../assets/images/database/artifacts/af/おもちゃの城.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [おもちゃの城](../artifacts/toy-castle.md) | <span class="rank-s">**S**</span> | 5 | エリート敵の最大体力とサイズ-15% | ワンダーランド |
+| ![狩人](../assets/images/database/artifacts/af/狩人.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [狩人](../artifacts/hunter.md) | <span class="rank-s">**S**</span> | 4 | 敵を100体倒す毎に攻撃力増幅+1%(25%に達するとリセット) | ブラッドムーン、ブッチャー |
+| ![宝の地図](../assets/images/database/artifacts/af/宝の地図.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [宝の地図](../artifacts/treasure-map.md) | <span class="rank-a">**A**</span> | 5 | ランダムな地点に通常宝箱を2つ生成する。　アイテム獲得半径+30% | トレジャーハンター |
+| ![サイボーグ](../assets/images/database/artifacts/af/サイボーグ.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [サイボーグ](../artifacts/cyborg.md) | E | × | 生命のオーブで体力を回復できなくなる。攻撃力50%増加 | アンドロイド |
+| ![権能の領域](../assets/images/database/artifacts/af/権能の領域.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [権能の領域](../artifacts/domain-of-authority.md) | E | × | 魔法融合の使用回数+1 | ドミナス |
+| ![フェアリー](../assets/images/database/artifacts/af/フェアリー.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | フェアリー | <span class="rank-s">**S**</span> | 6 | エンチャント効果2倍 | アービター、ワンダーランド |
+| ![人工知能魔法](../assets/images/database/artifacts/af/人工知能魔法.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [人工知能魔法](../artifacts/ai-magic.md) | <span class="rank-a">**A**</span> | 4 | ランダムな4つの魔法を習得する[^20]。　すべての魔法のクールタイム-5% | コンフラックス |
+| ![龍言](../assets/images/database/artifacts/af/龍言.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [用言](../artifacts/predicate.md) | E | 2 | 融合魔法のダメージ+40% | レッドドラゴン、ドミナス |
+| ![ヘイロー](../assets/images/database/artifacts/af/ヘイロー.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [ヘイロー](../artifacts/halo.md) | B | 1 | 全ての魔法ダメージ+30% | アークエンジェル |
+| ![バジリスク](../assets/images/database/artifacts/af/バジリスク.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [バジリスク](../artifacts/basilisk.md) | E | 1 | 全ての敵の最大体力-10% | ヴェノム |
+| ![冥府](../assets/images/database/artifacts/af/冥府.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [冥府](../artifacts/underworld.md) | <span class="rank-a">**A**</span> | 3 | 100体の敵を倒すごとに発動、次に何らかのダメージを受けた50体の敵を即死させる | レクイエム |
+| ![ウェアウルフ](../assets/images/database/artifacts/af/ウェアウルフ.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [ウェアウルフ](../artifacts/werewolf.md) | <span class="rank-s">**S**</span> | 3 | 敵を2500体倒すごとに狂奔のルーンの効果を発動。　クリティカル率+3% | ブラッドムーン |
+| ![アビス](../assets/images/database/artifacts/af/アビス.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [アビス](../artifacts/abyss.md) | <span class="rank-s">**S**</span> | 10 | すべてのマナ獲得率が50%だけ攻撃力に**転換**される | マグナムオプス、コズミックホラー |
+| ![黄金のルーレット](../assets/images/database/artifacts/af/黄金のルーレット.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [黄金のルーレット](../artifacts/golden-roulette.md) | <span class="rank-a">**A**</span> | 6 | ランダムなLegendary アーティファクトを1つ獲得する[^21] | ギルガメッシュ |
+| ![ジェットエンジン](../assets/images/database/artifacts/af/ジェットエンジン.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [ジェットエンジン](../artifacts/jet-engine.md) | <span class="rank-s">**S**</span> | 2 | 移動し続けると攻撃力増幅+15%。　移動速度+5% | ゼロバック |
+| ![ロンギヌスの槍](../assets/images/database/artifacts/af/ロンギヌスの槍.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [ロングギヌスの窓](../artifacts/spear-of-longinus.md) | C | 4 | 強力な雷を落とす(クールタイム:12秒) | ゴッドハンド |
+| ![マトリックス](../assets/images/database/artifacts/af/マトリックス.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [マトリックス](../artifacts/matrix.md) | B | 2 | 全ての魔法のサイズ増加率、持続時間増加率、クールタイム減少率の合計値20%ごとに全ての魔法のダメージ+1% | アービター |
+| ![花束](../assets/images/database/artifacts/af/花束.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [花束](../artifacts/bouquet.md) | <span class="rank-a">**A**</span> | 1 | 商人が販売する全商品の販売価格-25% | ブローカー |
+| ![プラズマ](../assets/images/database/artifacts/af/プラズマ.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [プラズマ](../artifacts/plasma.md) | E | × | 攻撃力増幅+40%、全ての魔法のサイズ<span style="color: #F54738">-20%</span>[^22] | アンドロイド |
+| ![オカルト](../assets/images/database/artifacts/af/オカルト.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | [オカルト](../artifacts/occult.md) | D | 2 | 全ての敵の最大HP減少率の同量分、最大HP増加。　全ての敵の最大HP-5% | ファナティック、メデューサ |
+| ![ゴブリン](../assets/images/database/artifacts/af/ゴブリン.png){ width="56" height="56" } | <span class="rarity-special">Special</span> | ゴブリン |  |  | 大量のマナオーブ通貨を獲得する。 |  |
+| ![デスペラード](../assets/images/database/artifacts/af/デスペラード.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [デスペラード](../artifacts/desperado.md) | D |  | 6秒間、敵に与える全てのダメージ2倍増加(30秒ごとに発動される、歯車の効果は適用されない)。　攻撃力増幅+30％) | デッドアイ |
+| ![創造術](../assets/images/database/artifacts/af/創造術.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [創造術](../artifacts/creation-art.md) | E |  | 同じ魔法を5回発動するたびに、次の1回は半分のクールタイムで発動できる。　すべての魔法のダメージ量+50% | 第5元素 |
+| ![ウラニウム](../assets/images/database/artifacts/af/ウラニウム.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [ウラン](../artifacts/uranium.md) | <span class="rank-a">**A**</span> |  | 攻撃力+100%、すべての魔法のサイズ+25%、1秒あたりの体力回復率<span style="color: #F54738">-0.25%</span> | ニュークリア |
+| ![魔剣](../assets/images/database/artifacts/af/魔剣.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [魔剣](../artifacts/demon-sword.md) | D |  |  | エゴソード |
+| ![金銀財宝](../assets/images/database/artifacts/af/金銀財宝.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [金銀財宝](../artifacts/treasure.md) | C |  | 周囲に通常宝箱を3つ,遺物箱[^23]を1つ出現させる | ギルガメッシュ |
+| ![アクセラレータ](../assets/images/database/artifacts/af/アクセラレータ.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [アクセラレータ](../artifacts/accelerator.md) | <span class="rank-a">**A**</span> |  | 移動速度増加率3%ごとに全ての魔法のクールタイム-1% | ゼロバック |
+| ![超越体](../assets/images/database/artifacts/af/超越体.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [超越体](../artifacts/transcendent.md) | C |  | 最大レベルのアクティブ魔法１つごとに全ての魔法のダメージ量+15% | アービター |
+| ![ゲノムマップ](../assets/images/database/artifacts/af/ゲノムマップ.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [ゲノムマップ](../artifacts/genome-map.md) | C |  | すべての敵の最大HP-20% | ヴェノム |
+| ![死神の鎌](../assets/images/database/artifacts/af/死神の鎌.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [死神の鎌](../artifacts/reapers-scythe.md) | D |  | 初めて攻撃された敵が8%の確率で即死する。　全ての敵の最大HP-13% | ネクロマンサー |
+| ![アイアンメイデン](../assets/images/database/artifacts/af/アイアンメイデン.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [アイアンメイデン](../artifacts/iron-maiden.md) | E |  | 15%の確率で倒した敵が爆発する(爆発ダメージ量は敵の最大HPの75%) | ナイトメア |
+| ![バリスタ](../assets/images/database/artifacts/af/バリスタ.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [バリスタ](../artifacts/ballista.md) | C |  | HP75%以上の敵に50%追加ダメージ。　クリティカル倍率+50% | スナイパー |
+| ![処刑者の斧](../assets/images/database/artifacts/af/処刑者の斧.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [処刑者の斧](../artifacts/executioners-axe.md) | B |  | クリティカル倍率+100% | ブッチャー |
+| ![アカシックレコード](../assets/images/database/artifacts/af/アカシックレコード.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [アカシックレコード](../artifacts/akashic-records.md) | <span class="rank-s">**S**</span> |  | 現在レベル2につき攻撃力増幅+1%。　現在レベル、最大レベル+5 | オラクル |
+| ![DNA](../assets/images/database/artifacts/af/DNA.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [DNA](../artifacts/dna.md) | <span class="rank-a">**A**</span> |  | 獲得したオベリスク１つごとに攻撃力増幅と最大HP+8%（適用するたびに効果-15％） | ホムンクルス |
+| ![キューブ](../assets/images/database/artifacts/af/キューブ.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [キューブ](../artifacts/cube.md) | <span class="rank-s">**S**</span> |  | 全ての一般強化(パッシブ)魔法の現在レベルと最大レベル+1。　マナ獲得量+25% | オラクル |
+| ![神聖不可侵](../assets/images/database/artifacts/af/神聖不可侵.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [神聖不可侵](../artifacts/sanctuary.md) | <span class="rank-a">**A**</span> |  | HPが最大のとき攻撃力増幅+50%、受けるダメージ量-20% | アークエンジェル |
+| ![ドラゴンの魔力](../assets/images/database/artifacts/af/ドラゴンの魔力.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [ドラゴンの魔力](../artifacts/dragon-magic.md) | <span class="rank-a">**A**</span> |  | 攻撃力、攻撃力増幅+40% | レッドドラゴン |
+| ![ジョーカー](../assets/images/database/artifacts/af/ジョーカー.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [ジョーカー](../artifacts/joker.md) | <span class="rank-a">**A**</span> |  | クリティカル発動時、50%の確率でクリティカル倍率が1回重複する[^24] | トリックスター |
+| ![タイタンの権能](../assets/images/database/artifacts/af/タイタンの権能.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [タイタンの権能](../artifacts/titans-authority.md) | <span class="rank-a">**A**</span> |  | 攻撃力増加率×1.5 | アーキテクト |
+| ![ガイア](../assets/images/database/artifacts/af/ガイア.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [ガイア](../artifacts/gaia.md) | <span class="rank-a">**A**</span> |  | 最大HP20ごとに攻撃力+3%。　最大HP+50% | アーキテクト |
+| ![契約の箱](../assets/images/database/artifacts/af/契約の箱.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [契約の箱](../artifacts/ark-of-the-covenant.md) | <span class="rank-a">**A**</span> | 1 | ランダムな[ルーン](glossary.md)の効果が発動する(クールタイム:45秒)。　全ての敵のHP-10% | ギルガメッシュ |
+| ![王冠](../assets/images/database/artifacts/af/王冠.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [王冠](../artifacts/crown.md) | B |  | 所持中のEpic AF1つにつき攻撃力増幅+1%、Special AF1つにつき攻撃力増幅+5% | モナーク、ギルガメッシュ |
+| ![ウロボロス](../assets/images/database/artifacts/af/ウロボロス.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [ウロボロス](../artifacts/ouroboros.md) | <span class="rank-a">**A**</span> |  | すべての魔法のクールタイム-15% | クロノス |
+| ![イクリプス](../assets/images/database/artifacts/af/イクリプス.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [イクリプス](../artifacts/eclipse.md) | <span class="rank-s">**S**</span> |  | 敵が失っている体力に比例し最大+50%の追加ダメージを与える[^25] | ブラッドムーン |
+| ![エクスカリバー](../assets/images/database/artifacts/af/エクスカリバー.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [エクスカリバー](../artifacts/excalibur.md) | D |  | キャラクターを中心にオーラが生成され、オーラ範囲内の敵に25%の追加ダメージを与える | アヴァロン |
+| ![ネクサス](../assets/images/database/artifacts/af/ネクサス.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [ネクサス](../artifacts/nexus.md) | <span class="rank-a">**A**</span> |  | 攻撃魔法を1つ選択してダメージ量を240%増加 | コンフラックス |
+| ![龍の心](../assets/images/database/artifacts/af/龍の心.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [龍の心](../artifacts/dragon-heart.md) | <span class="rank-a">**A**</span> |  | 攻撃力増幅量×1.3 | レッドドラゴン |
+| ![女伯爵](../assets/images/database/artifacts/af/女伯爵.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [女伯爵](../artifacts/countess.md) | D |  | エリートモンスター撃破時爆発発生(爆発ダメージ量は敵最大HPの25%)[^26]    攻撃力増幅+20% | ナイトメア |
+| ![ウィドウメイカー](../assets/images/database/artifacts/af/ウィドウメイカー.png){ width="56" height="56" } | <span class="rarity-legend">Legendary</span> | [ウィドウメイカー](../artifacts/widowmaker.md) | B |  | クリティカル率1%ごとにクリティカル倍率+1%。　クリティカル率+10% | ハートブレイカー |
 
 ### シナジー
 
@@ -470,52 +472,52 @@ wiki内記事へのご意見・ご要望はdiscordにて受付中です。
 
 | 画像 | 名称 | tier | 優先度 | 効果 | 必要AF |
 | --- | --- | --- | --- | --- | --- |
-| ![えご](../assets/images/database/artifacts/えご.png){ width="30" height="30" } | エゴソード | D | × | 体力が25%未満の敵を即死させる | <span class="rarity-legend">魔剣</span>、<span class="rarity-epic">インプ</span>、<span class="rarity-epic">注視者の目</span>、<span class="rarity-epic">魔晶石</span> |
-| ![ない](../assets/images/database/artifacts/ない.png){ width="30" height="30" } | ナイトメア | E | × | 死体爆発のサイズ+15%。　死体爆発の威力が時々大きく強化される | <span class="rarity-legend">アイアンメイデン</span>、<span class="rarity-legend">女伯爵</span>、<span class="rarity-epic">カーニバル</span>、<span class="rarity-epic">ギロチン</span> |
-| ![れど](../assets/images/database/artifacts/れど.png){ width="30" height="30" } | [レッドドラゴン](../synergies/red-dragon.md) | <span class="rank-a">**A**</span> |  | 攻撃力、攻撃力増幅、すべての魔法ダメージ+40% | <span class="rarity-legend">ドラゴンの魔力</span>、<span class="rarity-legend">龍の心</span>、<span class="rarity-special">用言</span>、<span class="rarity-rare">ドラゴンの鱗</span> |
-| ![ゔぇの](../assets/images/database/artifacts/ゔぇの.png){ width="30" height="30" } | ヴェノム | B |  | 敵最大HP減少率×1.15 | <span class="rarity-legend">ゲノムマップ</span>、<span class="rarity-special">バジリスク</span>、<span class="rarity-rare">ウイルス</span>、標本 |
-| ![あゔぁ](../assets/images/database/artifacts/あゔぁ.png){ width="30" height="30" } | アヴァロン | E | × | エクスカリバーの効果が1.5倍増加し、オーラ範囲が広くなる。　HP自動回復率0.1%増加 | <span class="rarity-legend">エクスカリバー</span>、<span class="rarity-special">マーリンのマント</span>、<span class="rarity-epic">世界樹の葉</span>、<span class="rarity-rare">聖杯</span> |
-| ![おら](../assets/images/database/artifacts/おら.png){ width="30" height="30" } | オラクル | <span class="rank-s">**S**</span> |  | 通常パッシプ魔法の効果が25%増加する。 | <span class="rarity-legend">アカシックレコード</span>、<span class="rarity-legend">キューブ</span>、<span class="rarity-epic">ピラミッド</span>、<span class="rarity-rare">フクロウ</span> |
-| ![あく](../assets/images/database/artifacts/あく.png){ width="30" height="30" } | [アークエンジェル](../synergies/archangel.md) | <span class="rank-a">**A**</span> |  | 復活回数+1、最大HP+100% | <span class="rarity-legend">神聖不可侵</span>、<span class="rarity-special">ヘイロー</span>、<span class="rarity-rare">ステンドグラス</span>、<span class="rarity-rare">十字架</span> |
-| ![だいご](../assets/images/database/artifacts/だいご.png){ width="30" height="30" } | 第5元素 | D | × | 各魔法の5回目の詠唱が50%の追加ダメージを与える。　すべての魔法のダメージ+50% | <span class="rarity-legend">創造術</span>、<span class="rarity-special">エーテル</span>、<span class="rarity-rare">古木の杖</span>、魔法スクロール |
-| ![ねくろ](../assets/images/database/artifacts/ねくろ.png){ width="30" height="30" } | ネクロマンサー | E |  | 死神の鎌による即死時、死体爆発発生(75%分) | <span class="rarity-legend">死神の鎌</span>、<span class="rarity-special">アンデッド</span>、<span class="rarity-epic">霊魂</span>、<span class="rarity-rare">ランタン</span> |
-| ![でっど](../assets/images/database/artifacts/でっど.png){ width="30" height="30" } | デッドアイ | E | × | デスペラード発動中は常にクリティカル発生。　クリティカル倍率+50% | <span class="rarity-legend">デスペラード</span>、<span class="rarity-epic">烙印</span>、カラス、ターゲットペーパー |
-| ![とり](../assets/images/database/artifacts/とり.png){ width="30" height="30" } | トリックスター | <span class="rank-a">**A**</span> |  | 四つ葉のクローバーのクリティカルがジョーカーを発動させる。　クリティカル率7%増加 | <span class="rarity-legend">ジョーカー</span>、<span class="rarity-epic">タロットカード</span>、<span class="rarity-rare">四つ葉のクローバー</span>、虹 |
-| ![すな](../assets/images/database/artifacts/すな.png){ width="30" height="30" } | スナイパー | D | × | 体力が75%以上の敵に25%追加ダメージ | <span class="rarity-legend">バリスタ</span>、<span class="rarity-epic">ギロチン</span>、<span class="rarity-rare">バラ</span>、<span class="rarity-rare">レーダー</span> |
-| ![にゅーくり](../assets/images/database/artifacts/にゅーくり.png){ width="30" height="30" } | ニュークリア | <span class="rank-a">**A**</span> |  | 全ての魔法のサイズ増加率3%ごとに攻撃力+1%。　すべての魔法のサイズ20%増加 | <span class="rarity-legend">ウラニウム</span>、<span class="rarity-special">増幅器</span>、<span class="rarity-rare">爆弾</span>、火薬 |
-| ![ぜろ](../assets/images/database/artifacts/ぜろ.png){ width="30" height="30" } | ゼロバック | D |  | ジェットエンジンの効果量×3 | <span class="rarity-legend">アクセラレータ</span>、<span class="rarity-special">ジェットエンジン</span>、<span class="rarity-rare">そよ風</span>、ほうき |
-| ![あび](../assets/images/database/artifacts/あび.png){ width="30" height="30" } | アービター | C |  | すべての魔法のダメージ増加率×1.25 | <span class="rarity-legend">超越体</span>、<span class="rarity-special">フェアリー</span>、<span class="rarity-epic">スターライト</span>、<span class="rarity-rare">マナフレイム</span> |
-| ![くろ](../assets/images/database/artifacts/くろ.png){ width="30" height="30" } | クロノス | B |  | すべての魔法のクールタイム減少率3%につき攻撃力増幅+1%、全ての魔法のクールタイム5%減少 | <span class="rarity-legend">ウロボロス</span>、<span class="rarity-epic">魔法使いの帽子</span>、<span class="rarity-epic">黒猫</span>、<span class="rarity-rare">砂時計</span> |
-| ![もな](../assets/images/database/artifacts/もな.png){ width="30" height="30" } | モナーク | B |  | 所持中の通常AF1つにつき攻撃力+1%、Rare AF1つにつき攻撃力+3% | <span class="rarity-legend">王冠</span>、<span class="rarity-epic">ダイヤモンド</span>、サファイア、ルビー |
-|  | アーキテクト | <span class="rank-a">**A**</span> |  | 攻撃力100%増幅 | <span class="rarity-legend">ガイア</span>、<span class="rarity-legend">タイタンの権能</span>、<span class="rarity-special">幾何学</span>、<span class="rarity-special">結界</span>、<span class="rarity-rare">ゴーレムの核</span> |
-| ![ごはん](../assets/images/database/artifacts/ごはん.png){ width="30" height="30" } | ゴッドハンド | D |  | ロンギヌスの窓による雷が1つに統合され、強化される | <span style="color: red">ロンギヌスの窓</span>、<span class="rarity-epic">雷</span>、<span class="rarity-rare">聖杯</span>、<span class="rarity-rare">十字架</span> |
-|  | マグナムオプス | <span class="rank-s">**S**</span> |  | 全てのシナジーの条件が１満たされる | <span class="rarity-special">賢者の石</span>、<span class="rarity-special">エーテル</span>、<span class="rarity-special">アビス</span>、<span class="rarity-special">特異点</span>、<span class="rarity-epic">ピラミッド</span> |
-| ![ぱら](../assets/images/database/artifacts/ぱら.png){ width="30" height="30" } | パラディン | D |  | 無敵状態時、攻撃力増幅+100%。　被ダメージ量-5% | <span class="rarity-special">結界</span>、<span class="rarity-epic">イージス</span>、<span class="rarity-rare">マナシールド</span>、<span class="rarity-rare">フォースシールド</span> |
-| ![あじ](../assets/images/database/artifacts/あじ.png){ width="30" height="30" } | AGI | C |  | マトリックスの効果分だけ攻撃力が増加&増幅される | <span class="rarity-special">マトリックス</span>、<span class="rarity-special">特異点</span>、<span class="rarity-special">ASI</span>、<span class="rarity-epic">オキュラス</span> |
-| ![とれ](../assets/images/database/artifacts/とれ.png){ width="30" height="30" } | トレジャーハンター | <span class="rank-a">**A**</span> |  | ランダムな地点に通常宝箱を2つ生成する。　アイテム獲得半径+25% | <span class="rarity-special">宝の地図</span>、<span class="rarity-epic">鍵束</span>、<span class="rarity-rare">ミミック</span>、呪文のリュック |
-| ![ぶら](../assets/images/database/artifacts/ぶら.png){ width="30" height="30" } | ブラッドムーン | <span class="rank-s">**S**</span> |  | 狂乱のルーンが非活性状態でも効果が適用され、狂乱のルーン発動中はさらに追加ダメージ+25% | <span class="rarity-legend">イクリプス</span>、<span class="rarity-special">ウェアウルフ</span>、<span class="rarity-special">狩人</span>、<span class="rarity-epic">注視者の目</span> |
-| ![はと](../assets/images/database/artifacts/はと.png){ width="30" height="30" } | ハートブレイカー | B |  | クリティカル倍率×1.25 | <span class="rarity-legend">ウィドウメイカー</span>、<span class="rarity-special">暗殺</span>、<span class="rarity-epic">カーニバル</span>、<span class="rarity-rare">舞踏会の仮面</span>、影のマント |
-| ![わんだら](../assets/images/database/artifacts/わんだら.png){ width="30" height="30" } | [ワンダーランド](../synergies/wonderland.md) | <span class="rank-s">**S**</span> |  | 全ての敵とキャラクターのサイズ、敵の最大HP-9% | <span class="rarity-special">おもちゃの城</span>、<span class="rarity-special">フェアリー</span>、<span class="rarity-epic">ユニコーン</span>、童話 |
-| ![こずほ](../assets/images/database/artifacts/こずほ.png){ width="30" height="30" } | コズミックホラー | C | × | ネクロノミコンとアビスのデメリットが消滅する | <span class="rarity-special">ネクロノミコン</span>、<span class="rarity-special">アビス</span>、<span class="rarity-epic">千里眼</span> |
-| ![あんど](../assets/images/database/artifacts/あんど.png){ width="30" height="30" } | アンドロイド | C | × | プラズマのデメリットが消滅する。　攻撃力+20% | <span class="rarity-special">プラズマ</span>、<span class="rarity-special">サイボーグ</span>、<span class="rarity-rare">歯車</span> |
-| ![ぐら](../assets/images/database/artifacts/ぐら.png){ width="30" height="30" } | グラビティ | <span class="rank-s">**S**</span> |  | 重力球の範囲拡大。　すべての敵の移動速度-5% | <span class="rarity-special">増幅器</span>、<span class="rarity-epic">重力球</span>、<span class="rarity-epic">クモの巣</span> |
-| ![じに](../assets/images/database/artifacts/じに.png){ width="30" height="30" } | ジーニアス | E | × | 成長強化魔法のレベル上限+10。　マナ獲得量+25% | <span class="rarity-special">幾何学</span>、<span class="rarity-rare">フクロウ</span>、<span class="rarity-rare">学士帽</span>、魔法の古書 |
-|  | コンフラックス | B |  | ネクサスの効果が1.5倍増加する | <span class="rarity-legend">ネクサス</span>、<span class="rarity-special">人工知能魔法</span>、<span class="rarity-special">ASI</span>、<span class="rarity-epic">マナ回路</span> |
-|  | ブッチャー | D | × | ボスウェーブモンスターに15%の追加ダメージを与える | <span class="rarity-legend">処刑者の斧</span>、<span class="rarity-special">狩人</span>、<span class="rarity-rare">肉</span>、カラス |
-|  | ギルガメッシュ | E | × | 敵を2500体倒すと強欲のルーン効果が発動する | <span class="rarity-legend">金銀財宝</span>、<span class="rarity-legend">契約の箱</span>、<span class="rarity-legend">王冠</span>、<span class="rarity-special">黄金のルーレット</span>、<span class="rarity-epic">コイン</span> |
-|  | ホムンクルス | <span class="rank-a">**A**</span> |  | 死亡時、30%の確率で復活する | <span class="rarity-legend">DNA</span>、<span class="rarity-special">賢者の石</span>、<span class="rarity-epic">二つ目の心臓</span>、<span class="rarity-rare">生体シールド</span> |
-|  | ブローカー | <span class="rank-a">**A**</span> |  | 商人の25%割引商品が無料になる | <span class="rarity-special">花束</span>、<span class="rarity-special">賢者の石</span>、<span class="rarity-epic">黒猫</span>、<span class="rarity-rare">バラ</span> |
-|  | レクイエム | C | × | 冥府の効果で即死させた敵が死の鐘のスタックを蓄積する | <span class="rarity-special">死の鐘</span>、<span class="rarity-special">冥府</span>、<span class="rarity-epic">霊魂</span>、<span class="rarity-epic">エクソシズム</span> |
-|  | ファナティック | E | × | 烙印の効果が2倍増加し、発動時間が2倍速くなる | <span class="rarity-special">オカルト</span>、<span class="rarity-special">ネクロノミコン</span>、<span class="rarity-epic">烙印</span> |
-|  | メデューサ | E | × | 対象に適用されたヒドラのスタック数だけ追加ダメージを与える | <span class="rarity-special">ヒドラ</span>、<span class="rarity-special">オカルト</span>、<span class="rarity-epic">イージス</span>、<span class="rarity-rare">変異因子</span> |
-|  | ドミナス | E | × | 有効な組み合わせ魔法1つにつき組み合わせ魔法のダメージ量が25%増加する | <span class="rarity-special">権能の領域</span>、<span class="rarity-special">用言</span>、<span class="rarity-epic">魔晶石</span>、<span class="rarity-rare">呪文のマント</span> |
-| ![えり](../assets/images/database/artifacts/えり.png){ width="30" height="30" } | エリクサー | <span class="rank-a">**A**</span> |  | HPポーションの回復が即時行われる。　HPポーションのクールタイム-20秒。　ライフオーブの回復量+50% | <span class="rarity-epic">世界樹の葉</span>、マンドレイク、HPポーション |
-| ![ひりふぁ](../assets/images/database/artifacts/ひりふぁ.png){ width="30" height="30" } | [ヒーリングファクター](../synergies/healing-factor.md) | <span class="rank-s">**S**</span> |  | 生体シールドによる追加HPにHP自動回復が適用される。　HP自動回復率+0.5% | <span class="rarity-epic">二つ目の心臓</span>、<span class="rarity-rare">生体シールド</span>、血液パック |
-| ![すちぱん](../assets/images/database/artifacts/すちぱん.png){ width="30" height="30" } | [スチームパンク](../synergies/steampunk.md) | <span class="rank-s">**S**</span> |  | すべてのアーティファクトのクールタイム-12%。　すべての魔法の持続時間+12% | <span class="rarity-epic">ゼンマイ</span>、<span class="rarity-epic">懐中時計</span>、<span class="rarity-rare">歯車</span> |
-| ![にん](../assets/images/database/artifacts/にん.png){ width="30" height="30" } | ニンフ | E | × | すべての魔法のダメージ+75% | <span class="rarity-epic">大釜</span>、<span class="rarity-epic">雷</span>、<span class="rarity-epic">気象調節機</span>、<span class="rarity-epic">魔力の宝珠</span> |
-| ![かおす](../assets/images/database/artifacts/かおす.png){ width="30" height="30" } | カオス | E | × | パンドラの箱が発動した魔法の威力2倍 | <span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">ピラミッド</span>、<span class="rarity-rare">ハーモニー</span>、ハープ |
-| ![じん](../assets/images/database/artifacts/じん.png){ width="30" height="30" } | ジン | <span class="rank-a">**A**</span> |  | 通常敵がマナオーブ(大)をまれにドロップする。　マナ獲得量+10% | <span class="rarity-epic">魔力の泉</span>、<span class="rarity-epic">マーキュリー</span>、<span class="rarity-rare">オーロラ</span>、サファイア |
-| ![うぉま](../assets/images/database/artifacts/うぉま.png){ width="30" height="30" } | ウォーマシン | E | × | 戦争の旗の効果量が即時最大となる。　攻撃力+15% | <span class="rarity-epic">戦争の旗</span>、<span class="rarity-epic">攻城ハンマー</span>、<span class="rarity-rare">ゴーレムの核</span>、<span class="rarity-rare">歯車</span> |
+| ![エゴソード](../assets/images/database/synergies/エゴソード.png){ width="48" height="60" } | エゴソード | D | × | 体力が25%未満の敵を即死させる | <span class="rarity-legend">魔剣</span>、<span class="rarity-epic">インプ</span>、<span class="rarity-epic">注視者の目</span>、<span class="rarity-epic">魔晶石</span> |
+| ![ナイトメア](../assets/images/database/synergies/ナイトメア.png){ width="48" height="60" } | ナイトメア | E | × | 死体爆発のサイズ+15%。　死体爆発の威力が時々大きく強化される | <span class="rarity-legend">アイアンメイデン</span>、<span class="rarity-legend">女伯爵</span>、<span class="rarity-epic">カーニバル</span>、<span class="rarity-epic">ギロチン</span> |
+| ![レッドドラゴン](../assets/images/database/synergies/レッドドラゴン.png){ width="48" height="60" } | [レッドドラゴン](../synergies/red-dragon.md) | <span class="rank-a">**A**</span> |  | 攻撃力、攻撃力増幅、すべての魔法ダメージ+40% | <span class="rarity-legend">ドラゴンの魔力</span>、<span class="rarity-legend">龍の心</span>、<span style="color: red">用言</span>、<span class="rarity-rare">ドラゴンの鱗</span> |
+| ![ヴェノム](../assets/images/database/synergies/ヴェノム.png){ width="48" height="60" } | ヴェノム | B |  | 敵最大HP減少率×1.15 | <span class="rarity-legend">ゲノムマップ</span>、<span style="color: red">バジリスク</span>、<span class="rarity-rare">ウイルス</span>、標本 |
+| ![アヴァロン](../assets/images/database/synergies/アヴァロン.png){ width="48" height="60" } | アヴァロン | E | × | エクスカリバーの効果が1.5倍増加し、オーラ範囲が広くなる。　HP自動回復率0.1%増加 | <span class="rarity-legend">エクスカリバー</span>、<span style="color: red">マーリンのマント</span>、<span class="rarity-epic">世界樹の葉</span>、<span class="rarity-rare">聖杯</span> |
+| ![オラクル](../assets/images/database/synergies/オラクル.png){ width="48" height="60" } | オラクル | <span class="rank-s">**S**</span> |  | 通常パッシプ魔法の効果が25%増加する。 | <span class="rarity-legend">アカシックレコード</span>、<span style="color: red">キューブ</span>、<span class="rarity-epic">ピラミッド</span>、<span class="rarity-rare">フクロウ</span> |
+| ![アークエンジェル](../assets/images/database/synergies/アークエンジェル.png){ width="48" height="60" } | [アークエンジェル](../synergies/archangel.md) | <span class="rank-a">**A**</span> |  | 復活回数+1、最大HP+100% | <span class="rarity-legend">神聖不可侵</span>、<span style="color: red">ヘイロー</span>、<span class="rarity-rare">ステンドグラス</span>、<span class="rarity-rare">十字架</span> |
+| ![第5元素](../assets/images/database/synergies/第5元素.png){ width="48" height="60" } | 第5元素 | D | × | 各魔法の5回目の詠唱が50%の追加ダメージを与える。　すべての魔法のダメージ+50% | <span class="rarity-legend">創造術</span>、<span style="color: red">エーテル</span>、<span class="rarity-rare">古木の杖</span>、魔法スクロール |
+| ![ネクロマンサー](../assets/images/database/synergies/ネクロマンサー.png){ width="48" height="60" } | ネクロマンサー | E |  | 死神の鎌による即死時、死体爆発発生(75%分) | <span class="rarity-legend">死神の鎌</span>、<span style="color: red">アンデッド</span>、<span class="rarity-epic">霊魂</span>、<span class="rarity-rare">ランタン</span> |
+| ![デッドアイ](../assets/images/database/synergies/デッドアイ.png){ width="48" height="60" } | デッドアイ | E | × | デスペラード発動中は常にクリティカル発生。　クリティカル倍率+50% | <span class="rarity-legend">デスペラード</span>、<span class="rarity-epic">烙印</span>、カラス、ターゲットペーパー |
+| ![トリックスター](../assets/images/database/synergies/トリックスター.png){ width="48" height="60" } | トリックスター | <span class="rank-a">**A**</span> |  | 四つ葉のクローバーのクリティカルがジョーカーを発動させる。　クリティカル率7%増加 | <span class="rarity-legend">ジョーカー</span>、<span class="rarity-epic">タロットカード</span>、<span class="rarity-rare">四つ葉のクローバー</span>、虹 |
+| ![スナイパー](../assets/images/database/synergies/スナイパー.png){ width="48" height="60" } | スナイパー | D | × | 体力が75%以上の敵に25%追加ダメージ | <span class="rarity-legend">バリスタ</span>、<span class="rarity-epic">ギロチン</span>、<span class="rarity-rare">バラ</span>、<span class="rarity-rare">レーダー</span> |
+| ![ニュークリア](../assets/images/database/synergies/ニュークリア.png){ width="48" height="60" } | ニュークリア | <span class="rank-a">**A**</span> |  | 全ての魔法のサイズ増加率3%ごとに攻撃力+1%。　すべての魔法のサイズ20%増加 | <span class="rarity-legend">ウラニウム</span>、<span style="color: red">増幅器</span>、<span class="rarity-rare">爆弾</span>、火薬 |
+| ![ゼロバック](../assets/images/database/synergies/ゼロバック.png){ width="48" height="60" } | ゼロバック | D |  | ジェットエンジンの効果量×3 | <span class="rarity-legend">アクセラレータ</span>、<span style="color: red">ジェットエンジン</span>、<span class="rarity-rare">そよ風</span>、ほうき |
+| ![アービター](../assets/images/database/synergies/アービター.png){ width="48" height="60" } | アービター | C |  | すべての魔法のダメージ増加率×1.25 | <span class="rarity-legend">超越体</span>、<span style="color: red">フェアリー</span>、<span class="rarity-epic">スターライト</span>、<span class="rarity-rare">マナフレイム</span> |
+| ![クロノス](../assets/images/database/synergies/クロノス.png){ width="48" height="60" } | クロノス | B |  | すべての魔法のクールタイム減少率3%につき攻撃力増幅+1%、全ての魔法のクールタイム5%減少 | <span class="rarity-legend">ウロボロス</span>、<span class="rarity-epic">魔法使いの帽子</span>、<span class="rarity-epic">黒猫</span>、<span class="rarity-rare">砂時計</span> |
+| ![モナーク](../assets/images/database/synergies/モナーク.png){ width="48" height="60" } | モナーク | B |  | 所持中の通常AF1つにつき攻撃力+1%、Rare AF1つにつき攻撃力+3% | <span class="rarity-legend">王冠</span>、<span class="rarity-epic">ダイヤモンド</span>、サファイア、ルビー |
+| ![アーキテクト](../assets/images/database/synergies/アーキテクト.png){ width="48" height="60" } | アーキテクト | <span class="rank-a">**A**</span> |  | 攻撃力100%増幅 | <span class="rarity-legend">ガイア</span>、<span class="rarity-legend">タイタンの権能</span>、<span style="color: red">幾何学</span>、<span style="color: red">結界</span>、<span class="rarity-rare">ゴーレムの核</span> |
+| ![ゴッドハンド](../assets/images/database/synergies/ゴッドハンド.png){ width="48" height="60" } | ゴッドハンド | D |  | ロンギヌスの窓による雷が1つに統合され、強化される | <span style="color: red">ロンギヌスの窓</span>、<span class="rarity-epic">雷</span>、<span class="rarity-rare">聖杯</span>、<span class="rarity-rare">十字架</span> |
+| ![マグナムオプス](../assets/images/database/synergies/マグナムオプス.png){ width="48" height="60" } | マグナムオプス | <span class="rank-s">**S**</span> |  | 全てのシナジーの条件が１満たされる | <span style="color: red">賢者の石</span>、<span style="color: red">エーテル</span>、<span style="color: red">アビス</span>、<span style="color: red">特異点</span>、<span class="rarity-epic">ピラミッド</span> |
+| ![パラディン](../assets/images/database/synergies/パラディン.png){ width="48" height="60" } | パラディン | D |  | 無敵状態時、攻撃力増幅+100%。　被ダメージ量-5% | <span style="color: red">結界</span>、<span class="rarity-epic">イージス</span>、<span class="rarity-rare">マナシールド</span>、<span class="rarity-rare">フォースシールド</span> |
+| ![AGI](../assets/images/database/synergies/AGI.png){ width="48" height="60" } | AGI | C |  | マトリックスの効果分だけ攻撃力が増加&増幅される | <span style="color: red">マトリックス</span>、<span style="color: red">特異点</span>、<span style="color: red">ASI</span>、<span class="rarity-epic">オキュラス</span> |
+| ![トレジャーハンター](../assets/images/database/synergies/トレジャーハンター.png){ width="48" height="60" } | トレジャーハンター | <span class="rank-a">**A**</span> |  | ランダムな地点に通常宝箱を2つ生成する。　アイテム獲得半径+25% | <span style="color: red">宝の地図</span>、<span class="rarity-epic">鍵束</span>、<span class="rarity-rare">ミミック</span>、呪文のリュック |
+| ![ブラッドムーン](../assets/images/database/synergies/ブラッドムーン.png){ width="48" height="60" } | ブラッドムーン | <span class="rank-s">**S**</span> |  | 狂乱のルーンが非活性状態でも効果が適用され、狂乱のルーン発動中はさらに追加ダメージ+25% | <span class="rarity-legend">イクリプス</span>、<span style="color: red">ウェアウルフ</span>、<span style="color: red">狩人</span>、<span class="rarity-epic">注視者の目</span> |
+| ![ハートブレイカー](../assets/images/database/synergies/ハートブレイカー.png){ width="48" height="60" } | ハートブレイカー | B |  | クリティカル倍率×1.25 | <span class="rarity-legend">ウィドウメイカー</span>、<span style="color: red">暗殺</span>、<span class="rarity-epic">カーニバル</span>、<span class="rarity-rare">舞踏会の仮面</span>、影のマント |
+| ![ワンダーランド](../assets/images/database/synergies/ワンダーランド.png){ width="48" height="60" } | [ワンダーランド](../synergies/wonderland.md) | <span class="rank-s">**S**</span> |  | 全ての敵とキャラクターのサイズ、敵の最大HP-9% | <span style="color: red">おもちゃの城</span>、<span style="color: red">フェアリー</span>、<span class="rarity-epic">ユニコーン</span>、童話 |
+| ![コズミックホラー](../assets/images/database/synergies/コズミックホラー.png){ width="48" height="60" } | コズミックホラー | C | × | ネクロノミコンとアビスのデメリットが消滅する | <span style="color: red">ネクロノミコン</span>、<span style="color: red">アビス</span>、<span class="rarity-epic">千里眼</span> |
+| ![アンドロイド](../assets/images/database/synergies/アンドロイド.png){ width="48" height="60" } | アンドロイド | C | × | プラズマのデメリットが消滅する。　攻撃力+20% | <span style="color: red">プラズマ</span>、<span style="color: red">サイボーグ</span>、<span class="rarity-rare">歯車</span> |
+| ![グラビティ](../assets/images/database/synergies/グラビティ.png){ width="48" height="60" } | グラビティ | <span class="rank-s">**S**</span> |  | 重力球の範囲拡大。　すべての敵の移動速度-5% | <span style="color: red">増幅器</span>、<span class="rarity-epic">重力球</span>、<span class="rarity-epic">クモの巣</span> |
+| ![ジーニアス](../assets/images/database/synergies/ジーニアス.png){ width="48" height="60" } | ジーニアス | E | × | 成長強化魔法のレベル上限+10。　マナ獲得量+25% | <span style="color: red">幾何学</span>、<span class="rarity-rare">フクロウ</span>、<span class="rarity-rare">学士帽</span>、魔法の古書 |
+| ![コンフラックス](../assets/images/database/synergies/コンフラックス.png){ width="48" height="60" } | コンフラックス | B |  | ネクサスの効果が1.5倍増加する | <span class="rarity-legend">ネクサス</span>、<span style="color: red">人工知能魔法</span>、<span style="color: red">ASI</span>、<span class="rarity-epic">マナ回路</span> |
+| ![ブッチャー](../assets/images/database/synergies/ブッチャー.png){ width="48" height="60" } | ブッチャー | D | × | ボスウェーブモンスターに15%の追加ダメージを与える | <span class="rarity-legend">処刑者の斧</span>、<span style="color: red">狩人</span>、<span class="rarity-rare">肉</span>、カラス |
+| ![ギルガメッシュ](../assets/images/database/synergies/ギルガメッシュ.png){ width="48" height="60" } | ギルガメッシュ | E | × | 敵を2500体倒すと強欲のルーン効果が発動する | <span class="rarity-legend">金銀財宝</span>、<span class="rarity-legend">契約の箱</span>、<span class="rarity-legend">王冠</span>、<span style="color: red">黄金のルーレット</span>、<span class="rarity-epic">コイン</span> |
+| ![ホムンクルス](../assets/images/database/synergies/ホムンクルス.png){ width="48" height="60" } | ホムンクルス | <span class="rank-a">**A**</span> |  | 死亡時、30%の確率で復活する | <span class="rarity-legend">DNA</span>、<span style="color: red">賢者の石</span>、<span class="rarity-epic">二つ目の心臓</span>、<span class="rarity-rare">生体シールド</span> |
+| ![ブローカー](../assets/images/database/synergies/ブローカー.png){ width="48" height="60" } | ブローカー | <span class="rank-a">**A**</span> |  | 商人の25%割引商品が無料になる | <span style="color: red">花束</span>、<span style="color: red">賢者の石</span>、<span class="rarity-epic">黒猫</span>、<span class="rarity-rare">バラ</span> |
+| ![レクイエム](../assets/images/database/synergies/レクイエム.png){ width="48" height="60" } | レクイエム | C | × | 冥府の効果で即死させた敵が死の鐘のスタックを蓄積する | <span style="color: red">死の鐘</span>、<span style="color: red">冥府</span>、<span class="rarity-epic">霊魂</span>、<span class="rarity-epic">エクソシズム</span> |
+| ![ファナティック](../assets/images/database/synergies/ファナティック.png){ width="48" height="60" } | ファナティック | E | × | 烙印の効果が2倍増加し、発動時間が2倍速くなる | <span style="color: red">オカルト</span>、<span style="color: red">ネクロノミコン</span>、<span class="rarity-epic">烙印</span> |
+| ![メデューサ](../assets/images/database/synergies/メデューサ.png){ width="48" height="60" } | メデューサ | E | × | 対象に適用されたヒドラのスタック数だけ追加ダメージを与える | <span style="color: red">ヒドラ</span>、<span style="color: red">オカルト</span>、<span class="rarity-epic">イージス</span>、<span class="rarity-rare">変異因子</span> |
+| ![ドミナス](../assets/images/database/synergies/ドミナス.png){ width="48" height="60" } | ドミナス | E | × | 有効な組み合わせ魔法1つにつき組み合わせ魔法のダメージ量が25%増加する | <span style="color: red">権能の領域</span>、<span style="color: red">用言</span>、<span class="rarity-epic">魔晶石</span>、<span class="rarity-rare">呪文のマント</span> |
+| ![エリクサー](../assets/images/database/synergies/エリクサー.png){ width="48" height="60" } | エリクサー | <span class="rank-a">**A**</span> |  | HPポーションの回復が即時行われる。　HPポーションのクールタイム-20秒。　ライフオーブの回復量+50% | <span class="rarity-epic">世界樹の葉</span>、マンドレイク、HPポーション |
+| ![ヒーリングファクター](../assets/images/database/synergies/ヒーリングファクター.png){ width="48" height="60" } | [ヒーリングファクター](../synergies/healing-factor.md) | <span class="rank-s">**S**</span> |  | 生体シールドによる追加HPにHP自動回復が適用される。　HP自動回復率+0.5% | <span class="rarity-epic">二つ目の心臓</span>、<span class="rarity-rare">生体シールド</span>、血液パック |
+| ![スチームパンク](../assets/images/database/synergies/スチームパンク.png){ width="48" height="60" } | [スチームパンク](../synergies/steampunk.md) | <span class="rank-s">**S**</span> |  | すべてのアーティファクトのクールタイム-12%。　すべての魔法の持続時間+12% | <span class="rarity-epic">ゼンマイ</span>、<span class="rarity-epic">懐中時計</span>、<span class="rarity-rare">歯車</span> |
+| ![ニンフ](../assets/images/database/synergies/ニンフ.png){ width="48" height="60" } | ニンフ | E | × | すべての魔法のダメージ+75% | <span class="rarity-epic">大釜</span>、<span class="rarity-epic">雷</span>、<span class="rarity-epic">気象調節機</span>、<span class="rarity-epic">魔力の宝珠</span> |
+| ![カオス](../assets/images/database/synergies/カオス.png){ width="48" height="60" } | カオス | E | × | パンドラの箱が発動した魔法の威力2倍 | <span class="rarity-epic">パンドラの箱</span>、<span class="rarity-epic">ピラミッド</span>、<span class="rarity-rare">ハーモニー</span>、ハープ |
+| ![ジン](../assets/images/database/synergies/ジン.png){ width="48" height="60" } | ジン | <span class="rank-a">**A**</span> |  | 通常敵がマナオーブ(大)をまれにドロップする。　マナ獲得量+10% | <span class="rarity-epic">魔力の泉</span>、<span class="rarity-epic">マーキュリー</span>、<span class="rarity-rare">オーロラ</span>、サファイア |
+| ![ウォーマシン](../assets/images/database/synergies/ウォーマシン.png){ width="48" height="60" } | ウォーマシン | E | × | 戦争の旗の効果量が即時最大となる。　攻撃力+15% | <span class="rarity-epic">戦争の旗</span>、<span class="rarity-epic">攻城ハンマー</span>、<span class="rarity-rare">ゴーレムの核</span>、<span class="rarity-rare">歯車</span> |
 
 ## ビルド別必須AF・シナジー
 
@@ -577,25 +579,25 @@ wiki内記事へのご意見・ご要望はdiscordにて受付中です。
 
 その魔法に関連するアーティファクトを集めることで発動する特別なシナジーです。
 
-| 魔法 | 効果 | 必要AF |
-| --- | --- | --- |
-| 魔力弾 | 魔力弾のダメージ量50%増加 | <span class="rarity-epic">魔弾の射手</span>、<span class="rarity-epic">エーテルの矢</span>、<span class="rarity-rare">魔法の弾丸</span>、<span class="rarity-rare">手裏剣</span> |
-| 火炎球 | 火炎球のダメージ量50%増加 | <span class="rarity-epic">フェニックスの弓</span>、<span class="rarity-epic">燭台</span>、たいまつ |
-| 精霊 | 精霊のダメージ量50%増加 | <span class="rarity-epic">ワンド</span>、<span class="rarity-epic">エーテルの矢</span>、<span class="rarity-rare">手裏剣</span>、蛍 |
-| 衛星 | 衛星のダメージ量50%増加 | <span class="rarity-epic">丸のこ</span>、<span class="rarity-epic">コアエネルギー</span>、<span class="rarity-epic">電磁石</span>、ガラス玉 |
-| 霜柱 | 霜柱のダメージ量50%増加 | <span class="rarity-epic">ムーンクリスタル</span>、<span class="rarity-epic">気象調節器</span>、雪だるま |
-| 落雷 | 落雷のダメージ量50%増加 | <span class="rarity-epic">ミョルニル</span>、<span class="rarity-epic">雷</span>、避雷針 |
-| 感電地帯 | 感電地帯のダメージ量50%増加 | <span class="rarity-epic">ロボット</span>、<span class="rarity-epic">電磁石</span>、<span class="rarity-rare">バッテリー</span> |
-| 津波 | 津波のダメージ量50%増加 | <span class="rarity-epic">萬波息笛</span>、<span class="rarity-epic">キメラ</span>、<span class="rarity-epic">気象調節器</span> |
-| 隕石落下 | 隕石落下のダメージ量50%増加 | <span class="rarity-epic">次元の扉</span>、<span class="rarity-epic">燭台</span>、<span class="rarity-rare">天体カレンダー</span> |
-| つむじ風 | つむじ風のダメージ量50%増加 | <span class="rarity-epic">芭蕉扇</span>、<span class="rarity-epic">気象調節器</span>、トーテム |
-| 電気ショック | 電気ショックのダメージ量50%増加 | <span class="rarity-epic">電力ケーブル</span>、<span class="rarity-epic">雷</span>、避雷針 |
-| 焼却 | 焼却のダメージ量50%増加 | <span class="rarity-epic">龍の息吹</span>、<span class="rarity-rare">サラマンダー</span>、たいまつ |
-| エネルギー弾 | エネルギー弾のダメージ量50%増加 | <span class="rarity-epic">機械の腕</span>、<span class="rarity-epic">鏡</span>、魔法工学モジュール |
-| 吹雪 | 吹雪のダメージ量50%増加 | <span class="rarity-epic">雪花の冠</span>、<span class="rarity-epic">気象調節器</span>、雪だるま |
-| 怪光線 | 怪光線のダメージ量50%増加 | <span class="rarity-epic">異界の触手</span>、<span class="rarity-epic">鏡</span>、水晶プリズム |
-| 溶岩地帯 | 溶岩地帯のダメージ量50%増加 | <span class="rarity-epic">硫黄</span>、<span class="rarity-epic">キメラ</span>、<span class="rarity-rare">サラマンダー</span> |
-| 閃光ショック | 閃光ショックのダメージ量50%増加 | <span class="rarity-epic">ゲイ・ボルグ</span>、<span class="rarity-epic">キメラ</span>、<span class="rarity-epic">雷</span> |
+| 画像| 魔法 | 効果 | 必要AF |
+| --- | --- | --- | --- |
+| ![魔力弾](../assets/images/database/synergies/習熟_魔力弾.png){ width="48" height="60" } | 魔力弾 | 魔力弾のダメージ量50%増加 | <span class="rarity-epic">魔弾の射手</span>、<span class="rarity-epic">エーテルの矢</span>、<span class="rarity-rare">魔法の弾丸</span>、<span class="rarity-rare">手裏剣</span> |
+| ![火炎球](../assets/images/database/synergies/習熟_火炎球.png){ width="48" height="60" } | 火炎球 | 火炎球のダメージ量50%増加 | <span class="rarity-epic">フェニックスの弓</span>、<span class="rarity-epic">燭台</span>、たいまつ |
+| ![精霊](../assets/images/database/synergies/習熟_精霊.png){ width="48" height="60" } | 精霊 | 精霊のダメージ量50%増加 | <span class="rarity-epic">ワンド</span>、<span class="rarity-epic">エーテルの矢</span>、<span class="rarity-rare">手裏剣</span>、蛍 |
+| ![衛星](../assets/images/database/synergies/習熟_衛星.png){ width="48" height="60" } | 衛星 | 衛星のダメージ量50%増加 | <span class="rarity-epic">丸のこ</span>、<span class="rarity-epic">コアエネルギー</span>、<span class="rarity-epic">電磁石</span>、ガラス玉 |
+| ![霜柱](../assets/images/database/synergies/習熟_霜柱.png){ width="48" height="60" } | 霜柱 | 霜柱のダメージ量50%増加 | <span class="rarity-epic">ムーンクリスタル</span>、<span class="rarity-epic">気象調節器</span>、雪だるま |
+| ![落雷](../assets/images/database/synergies/習熟_落雷.png){ width="48" height="60" } | 落雷 | 落雷のダメージ量50%増加 | <span class="rarity-epic">ミョルニル</span>、<span class="rarity-epic">雷</span>、避雷針 |
+| ![感電地帯](../assets/images/database/synergies/習熟_感電地帯.png){ width="48" height="60" } | 感電地帯 | 感電地帯のダメージ量50%増加 | <span class="rarity-epic">ロボット</span>、<span class="rarity-epic">電磁石</span>、<span class="rarity-rare">バッテリー</span> |
+| ![津波](../assets/images/database/synergies/習熟_津波.png){ width="48" height="60" } | 津波 | 津波のダメージ量50%増加 | <span class="rarity-epic">萬波息笛</span>、<span class="rarity-epic">キメラ</span>、<span class="rarity-epic">気象調節器</span> |
+| ![隕石落下](../assets/images/database/synergies/習熟_隕石落下.png){ width="48" height="60" } | 隕石落下 | 隕石落下のダメージ量50%増加 | <span class="rarity-epic">次元の扉</span>、<span class="rarity-epic">燭台</span>、<span class="rarity-rare">天体カレンダー</span> |
+| ![つむじ風](../assets/images/database/synergies/習熟_つむじ風.png){ width="48" height="60" } | つむじ風 | つむじ風のダメージ量50%増加 | <span class="rarity-epic">芭蕉扇</span>、<span class="rarity-epic">気象調節器</span>、トーテム |
+| ![電気ショック](../assets/images/database/synergies/習熟_電気ショック.png){ width="48" height="60" } | 電気ショック | 電気ショックのダメージ量50%増加 | <span class="rarity-epic">電力ケーブル</span>、<span class="rarity-epic">雷</span>、避雷針 |
+| ![焼却](../assets/images/database/synergies/習熟_焼却.png){ width="48" height="60" } | 焼却 | 焼却のダメージ量50%増加 | <span class="rarity-epic">龍の息吹</span>、<span class="rarity-rare">サラマンダー</span>、たいまつ |
+| ![エネルギー弾](../assets/images/database/synergies/習熟_エネルギー弾.png){ width="48" height="60" } | エネルギー弾 | エネルギー弾のダメージ量50%増加 | <span class="rarity-epic">機械の腕</span>、<span class="rarity-epic">鏡</span>、魔法工学モジュール |
+| ![吹雪](../assets/images/database/synergies/習熟_吹雪.png){ width="48" height="60" } | 吹雪 | 吹雪のダメージ量50%増加 | <span class="rarity-epic">雪花の冠</span>、<span class="rarity-epic">気象調節器</span>、雪だるま |
+| ![怪光線](../assets/images/database/synergies/習熟_怪光線.png){ width="48" height="60" } | 怪光線 | 怪光線のダメージ量50%増加 | <span class="rarity-epic">異界の触手</span>、<span class="rarity-epic">鏡</span>、水晶プリズム |
+| ![溶岩地帯](../assets/images/database/synergies/習熟_溶岩地帯.png){ width="48" height="60" } | 溶岩地帯 | 溶岩地帯のダメージ量50%増加 | <span class="rarity-epic">硫黄</span>、<span class="rarity-epic">キメラ</span>、<span class="rarity-rare">サラマンダー</span> |
+| ![閃光ショック](../assets/images/database/synergies/習熟_閃光ショック.png){ width="48" height="60" } | 閃光ショック | 閃光ショックのダメージ量50%増加 | <span class="rarity-epic">ゲイ・ボルグ</span>、<span class="rarity-epic">キメラ</span>、<span class="rarity-epic">雷</span> |
 
 [^1]: デスペラードには効果が無い。
 [^2]: 商人との取引に使用するマナオーブの獲得量と、マナオーブからの経験値の獲得量が増加する。
